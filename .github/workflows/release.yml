@@ -97,8 +97,8 @@ jobs:
           APK="app/build/outputs/apk/release/app-release.apk"
           EXPECTED="d6a2d6a85bfaed79a2e8d910f602e788c21e948802d8e953b339c2f93c908fef"
 
-          # The build writes the SDK path into local.properties; ANDROID_HOME isn't always set.
-          SDK="$(sed -n 's/^sdk\.dir=//p' local.properties)"
+          # Let Gradle say where the Android SDK is, so the check uses the same one the build did.
+          SDK="$(./gradlew --no-daemon -q :app:printSdkDir 2>/dev/null | tail -1 || true)"
           SDK="${SDK:-${ANDROID_HOME:-${ANDROID_SDK_ROOT:-}}}"
           [ -n "$SDK" ] || { echo "::error::Can't tell where the Android SDK is."; exit 1; }
 
