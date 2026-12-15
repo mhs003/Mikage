@@ -4,6 +4,7 @@ import android.app.Activity
 import android.content.Context
 import android.content.Intent
 import android.net.Uri
+import dev.alge.mikage.BuildConfig
 import dev.alge.mikage.install.ShellArgs
 
 /** What the Get Lab button does right now. */
@@ -47,7 +48,8 @@ object LabLink {
     }
 
     fun getAction(context: Context): LabGet =
-        getAction(installed(context), Settings(context).installUpdatesInApp, OfficialBuild.isOfficial(context))
+        if (!BuildConfig.LAB_ENABLED) LabGet.OPEN_RELEASE_PAGE
+        else getAction(installed(context), Settings(context).installUpdatesInApp, OfficialBuild.isOfficial(context))
 
     /** Intent that asks Lab to add [packageName]. Aimed at Lab's package only. */
     fun addIntent(packageName: String): Intent {

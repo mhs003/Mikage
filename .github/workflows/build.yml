@@ -2,7 +2,7 @@
 # so a broken change shows up before it gets merged.
 #
 # It deliberately doesn't upload the APK anywhere: the only official downloads
-# are the signed builds on the Releases page.
+# are the release builds I sign and put on the Releases page.
 name: Build
 
 on:

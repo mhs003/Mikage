@@ -26,13 +26,13 @@ class UpdateCheckerTest {
     private val labGood =
         "https://github.com/mhs003/Mikage/releases/download/3.0.0/Mikage_Lab.apk"
 
-    private fun pickTd(r: JsonObject) = UpdateChecker.pickAsset(r, ApkSpecs.MIKAGE.assetName)
+    private fun pickTd(r: JsonObject) = UpdateChecker.pickAsset(r, ApkSpecs.MIKAGE_FOR_TESTS.assetName)
 
     @Test
     fun pickAssetTakesLabWhenBothAreAttached() {
         val r = release("Mikage.apk" to good, "Mikage_Lab.apk" to labGood)
         assertEquals(labGood, UpdateChecker.pickAsset(r, ApkSpecs.LAB.assetName))
-        assertEquals(good, UpdateChecker.pickAsset(r, ApkSpecs.MIKAGE.assetName))
+        assertEquals(good, UpdateChecker.pickAsset(r, ApkSpecs.MIKAGE_FOR_TESTS.assetName))
     }
 
     @Test
@@ -210,7 +210,7 @@ class UpdateCheckerTest {
     fun judgeAcceptsOfficialNewer() {
         assertEquals(
             VerifyResult.Ok,
-            UpdateDownloader.judge(listOf(OfficialBuild.CERT_SHA256), 15, 14L, ApkSpecs.MIKAGE),
+            UpdateDownloader.judge(listOf(OfficialBuild.CERT_FOR_TESTS), 15, 14L, ApkSpecs.MIKAGE_FOR_TESTS),
         )
     }
 
@@ -219,11 +219,11 @@ class UpdateCheckerTest {
         val other = "AB".repeat(32)
         assertEquals(
             VerifyResult.WrongSigner,
-            UpdateDownloader.judge(listOf(other), 15, 14L, ApkSpecs.MIKAGE),
+            UpdateDownloader.judge(listOf(other), 15, 14L, ApkSpecs.MIKAGE_FOR_TESTS),
         )
         assertEquals(
             VerifyResult.WrongSigner,
-            UpdateDownloader.judge(listOf(OfficialBuild.CERT_SHA256, other), 15, 14L, ApkSpecs.MIKAGE),
+            UpdateDownloader.judge(listOf(OfficialBuild.CERT_FOR_TESTS, other), 15, 14L, ApkSpecs.MIKAGE_FOR_TESTS),
         )
     }
 
@@ -231,7 +231,7 @@ class UpdateCheckerTest {
     fun judgeRefusesNoSigner() {
         assertEquals(
             VerifyResult.WrongSigner,
-            UpdateDownloader.judge(emptyList(), 15, 14L, ApkSpecs.MIKAGE),
+            UpdateDownloader.judge(emptyList(), 15, 14L, ApkSpecs.MIKAGE_FOR_TESTS),
         )
     }
 
@@ -239,11 +239,11 @@ class UpdateCheckerTest {
     fun judgeRefusesSameOrOlder() {
         assertEquals(
             VerifyResult.NotNewer,
-            UpdateDownloader.judge(listOf(OfficialBuild.CERT_SHA256), 14, 14L, ApkSpecs.MIKAGE),
+            UpdateDownloader.judge(listOf(OfficialBuild.CERT_FOR_TESTS), 14, 14L, ApkSpecs.MIKAGE_FOR_TESTS),
         )
         assertEquals(
             VerifyResult.NotNewer,
-            UpdateDownloader.judge(listOf(OfficialBuild.CERT_SHA256), 13, 14L, ApkSpecs.MIKAGE),
+            UpdateDownloader.judge(listOf(OfficialBuild.CERT_FOR_TESTS), 13, 14L, ApkSpecs.MIKAGE_FOR_TESTS),
         )
     }
 
@@ -251,25 +251,25 @@ class UpdateCheckerTest {
     fun judgeChecksSignerBeforeVersion() {
         assertEquals(
             VerifyResult.WrongSigner,
-            UpdateDownloader.judge(listOf("AB".repeat(32)), 14, 14L, ApkSpecs.MIKAGE),
+            UpdateDownloader.judge(listOf("AB".repeat(32)), 14, 14L, ApkSpecs.MIKAGE_FOR_TESTS),
         )
     }
 
     @Test
     fun judgeIsCaseInsensitiveAndIgnoresColons() {
-        val lower = OfficialBuild.CERT_SHA256.lowercase()
+        val lower = OfficialBuild.CERT_FOR_TESTS.lowercase()
         assertEquals(
             VerifyResult.Ok,
-            UpdateDownloader.judge(listOf(lower), 15, 14L, ApkSpecs.MIKAGE),
+            UpdateDownloader.judge(listOf(lower), 15, 14L, ApkSpecs.MIKAGE_FOR_TESTS),
         )
-        val colons = OfficialBuild.CERT_SHA256.chunked(2).joinToString(":")
+        val colons = OfficialBuild.CERT_FOR_TESTS.chunked(2).joinToString(":")
         assertEquals(
             VerifyResult.Ok,
-            UpdateDownloader.judge(listOf(colons), 15, 14L, ApkSpecs.MIKAGE),
+            UpdateDownloader.judge(listOf(colons), 15, 14L, ApkSpecs.MIKAGE_FOR_TESTS),
         )
         assertEquals(
             VerifyResult.Ok,
-            UpdateDownloader.judge(listOf(OfficialBuild.CERT_SHA256), 15, 14L, ApkSpecs.MIKAGE.copy(certSha256 = colons.lowercase())),
+            UpdateDownloader.judge(listOf(OfficialBuild.CERT_FOR_TESTS), 15, 14L, ApkSpecs.MIKAGE_FOR_TESTS.copy(certSha256 = colons.lowercase())),
         )
     }
 
@@ -277,7 +277,7 @@ class UpdateCheckerTest {
     fun judgeRefusesEmptyExpected() {
         assertEquals(
             VerifyResult.WrongSigner,
-            UpdateDownloader.judge(listOf(""), 15, 14L, ApkSpecs.MIKAGE.copy(certSha256 = "")),
+            UpdateDownloader.judge(listOf(""), 15, 14L, ApkSpecs.MIKAGE_FOR_TESTS.copy(certSha256 = "")),
         )
     }
 }

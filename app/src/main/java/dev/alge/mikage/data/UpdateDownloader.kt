@@ -157,7 +157,7 @@ object UpdateDownloader {
         return VerifyResult.Ok
     }
 
-    private fun isKnownSpec(spec: ApkSpec) = spec == ApkSpecs.MIKAGE || spec == ApkSpecs.LAB
+    private fun isKnownSpec(spec: ApkSpec) = UpdateChecker.isKnownAsset(spec.assetName)
 
     /** Deletes every cached download (startup only: a dialog must use the spec version). */
     fun cleanup(context: Context) {

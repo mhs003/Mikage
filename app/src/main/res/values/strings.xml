@@ -90,7 +90,7 @@
     <string name="about_desc">Clones are real, separately installed apps: Mikage renames the package, provider authorities and custom permissions inside the APK, applies your name/icon/permission tweaks, then re-signs it. Nothing runs inside Mikage and no root is needed.</string>
     <string name="official_build">Official build</string>
     <string name="unofficial_build">Unofficial build</string>
-    <string name="unofficial_build_desc">This copy isn\'t signed with the official release key, so it didn\'t come from the official GitHub releases. It may be modified.</string>
+    <string name="unofficial_build_desc">This copy is signed with a different key from Mikage\'s, so it isn\'t a Mikage release and may have been changed. Updates inside Mikage stay off.</string>
     <string name="access_all_files">All files access</string>
     <string name="access_install_apps">Install unknown apps</string>
     <string name="access_overlay">Display over other apps</string>

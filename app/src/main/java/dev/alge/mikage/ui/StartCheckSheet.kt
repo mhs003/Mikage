@@ -42,6 +42,7 @@ import androidx.compose.ui.text.font.FontFamily
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import androidx.lifecycle.viewmodel.compose.viewModel
+import dev.alge.mikage.BuildConfig
 import dev.alge.mikage.R
 import dev.alge.mikage.data.IssueKind
 import dev.alge.mikage.engine.CrashCause
@@ -198,7 +199,7 @@ fun StartCheckSheet(vm: MainViewModel, check: StartCheck) {
                     if (suggestions.space) {
                         OutlinedButton(onClick = { pickingSpace = true }) { Text(stringResource(R.string.start_try_space)) }
                     }
-                    if (suggestions.lab) {
+                    if (suggestions.lab && lab.enabled) {
                         // The original app's package, not the clone's.
                         OutlinedButton(onClick = { lab.onClick(check.sourcePackage) }) {
                             Text(stringResource(if (lab.installed) R.string.lab_open_app else R.string.lab_get))

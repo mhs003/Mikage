@@ -78,7 +78,7 @@
     <string name="about_desc">Klone sind echte, separat installierte Apps: Mikage benennt das Paket, die Provider-Authorities und eigene Berechtigungen im APK um, übernimmt deine Änderungen an Name, Symbol und Berechtigungen und signiert es neu. Nichts läuft innerhalb von Mikage, und Root ist nicht nötig.</string>
     <string name="official_build">Offizieller Build</string>
     <string name="unofficial_build">Inoffizieller Build</string>
-    <string name="unofficial_build_desc">Diese Kopie ist nicht mit dem offiziellen Schlüssel signiert, stammt also nicht aus den offiziellen GitHub-Releases. Sie könnte verändert sein.</string>
+    <string name="unofficial_build_desc">Diese Kopie ist mit einem anderen Schlüssel signiert als Mikage, ist also keine Mikage-Version und wurde eventuell verändert. Updates in Mikage bleiben aus.</string>
     <string name="access_all_files">Zugriff auf alle Dateien</string>
     <string name="access_install_apps">Unbekannte Apps installieren</string>
     <string name="access_overlay">Über anderen Apps einblenden</string>

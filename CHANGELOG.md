@@ -1,6 +1,8 @@
 # Changelog
 
-Everything that's changed in TwinnDroid, newest first. You can grab any version's APK from the [Releases](../../releases) page.
+Everything that's changed in Mikage, newest first. You can grab any version's APK from the [Releases](../../releases) page.
+
+The entries below from 3.0.1 down are the history Mikage inherited from [TwinnDroid](https://github.com/starlightjulie/TwinnDroid), the project it's forked from, exactly as that project shipped it. Mikage's own changes start with the next release.
 
 ## 3.0.1
 

@@ -1,5 +1,6 @@
 package dev.alge.mikage.ui
 
+import dev.alge.mikage.BuildConfig
 import dev.alge.mikage.R
 import androidx.compose.ui.res.stringResource
 import androidx.activity.compose.rememberLauncherForActivityResult
@@ -235,10 +236,12 @@ fun EditorScreen(vm: MainViewModel) {
                                 Spacer(Modifier.width(8.dp))
                                 Text(stringResource(R.string.tamper_add_to_sandbox))
                             }
-                            Spacer(Modifier.height(4.dp))
-                            // The source app's package, not the clone's.
-                            OutlinedButton(onClick = { lab.onClick(c.sourcePackage) }) {
-                                Text(stringResource(if (lab.installed) R.string.lab_open_app else R.string.lab_get))
+                            if (lab.enabled) {
+                                Spacer(Modifier.height(4.dp))
+                                // The source app's package, not the clone's.
+                                OutlinedButton(onClick = { lab.onClick(c.sourcePackage) }) {
+                                    Text(stringResource(if (lab.installed) R.string.lab_open_app else R.string.lab_get))
+                                }
                             }
                             Spacer(Modifier.height(4.dp))
                             TextButton(onClick = { reporting = true }) { Text(stringResource(R.string.report_this_app)) }

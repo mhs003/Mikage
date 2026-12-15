@@ -43,6 +43,8 @@ sealed interface AssetLookup {
  */
 object UpdateChecker {
     const val REPO = "mhs003/Mikage"
+    /** Mikage's own release APK; its key is whatever the installed copy was signed with. */
+    const val MIKAGE_ASSET = "Mikage.apk"
     const val LATEST_RELEASE_URL = "https://github.com/$REPO/releases/latest"
     /** The list of all releases; Lab's APK is only on the release it shipped with, not always the latest. */
     const val RELEASES_URL = "https://github.com/$REPO/releases"
@@ -59,7 +61,7 @@ object UpdateChecker {
                 version = tag,
                 title = json["name"]?.jsonPrimitive?.contentOrNull ?: "Mikage $tag",
                 notes = plainText(json["body"]?.jsonPrimitive?.contentOrNull.orEmpty()),
-                apkUrl = pickAsset(json, ApkSpecs.MIKAGE.assetName),
+                apkUrl = pickAsset(json, MIKAGE_ASSET),
             )
         }.getOrNull()
     }
@@ -122,8 +124,8 @@ object UpdateChecker {
     }
 
     /** Only the two official asset names are ever accepted. */
-    private fun isKnownAsset(assetName: String) =
-        assetName == ApkSpecs.MIKAGE.assetName || assetName == ApkSpecs.LAB.assetName
+    internal fun isKnownAsset(assetName: String) =
+        assetName == MIKAGE_ASSET || assetName == ApkSpecs.LAB.assetName
 
     internal fun isOfficialAssetUrl(url: String, assetName: String): Boolean {
         if (!isKnownAsset(assetName)) return false

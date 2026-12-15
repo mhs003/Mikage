@@ -54,6 +54,7 @@ import androidx.compose.ui.unit.dp
 import androidx.lifecycle.Lifecycle
 import androidx.lifecycle.LifecycleEventObserver
 import androidx.lifecycle.compose.LocalLifecycleOwner
+import dev.alge.mikage.BuildConfig
 import dev.alge.mikage.R
 import dev.alge.mikage.data.ApkSpec
 import dev.alge.mikage.data.AssetLookup
@@ -281,8 +282,8 @@ fun ApkInstallDialog(
     )
 }
 
-/** What a Get Lab button needs: whether Lab is installed and what to do on tap. */
-class LabAccess(val installed: Boolean, val onClick: (packageName: String?) -> Unit)
+/** What a Get Lab button needs: whether Lab is installed, whether to show it at all, and what to do on tap. */
+class LabAccess(val installed: Boolean, val enabled: Boolean, val onClick: (packageName: String?) -> Unit)
 
 /**
  * Shared by the three Get Lab buttons. Opens Lab, installs it in the app (showing [ApkInstallDialog])
@@ -303,7 +304,7 @@ fun rememberLabAccess(): LabAccess {
         lifecycle.lifecycle.addObserver(observer)
         onDispose { lifecycle.lifecycle.removeObserver(observer) }
     }
-    if (opening) {
+    if (opening && BuildConfig.LAB_ENABLED) {
         // Lab targets an old Android version for its engine, so Play Protect warns about it. Say so first.
         ApkInstallDialog(
             ApkSpecs.LAB,
@@ -316,7 +317,7 @@ fun rememberLabAccess(): LabAccess {
             details = { Text(stringResource(R.string.lab_play_protect), style = MaterialTheme.typography.bodySmall) },
         )
     }
-    return LabAccess(installed) { pkg ->
+    return LabAccess(installed, BuildConfig.LAB_ENABLED) { pkg ->
         when (LabLink.getAction(context)) {
             // One dialog at a time, this one or the update dialog.
             LabGet.INSTALL_IN_APP -> if (!opening && !ApkInstallGate.active) opening = true

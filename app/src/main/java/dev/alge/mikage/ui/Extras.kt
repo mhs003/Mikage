@@ -63,6 +63,7 @@ import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.runtime.setValue
+import dev.alge.mikage.data.ApkSpec
 import dev.alge.mikage.data.ApkSpecs
 import dev.alge.mikage.data.OfficialBuild
 import dev.alge.mikage.data.Settings
@@ -136,12 +137,14 @@ private fun CreditLink(icon: @Composable () -> Unit, label: String, onClick: () 
 @Composable
 fun UpdateDialog(update: AppUpdate, onDismiss: () -> Unit) {
     val context = LocalContext.current
+    // Mikage's own key is the one this copy is signed with. Without a readable signer, nothing is installed.
+    val spec: ApkSpec? = remember { ApkSpecs.mikage(context) }
     // Needs the switch, a verified-official asset URL and an official build (a different signer can't update us).
     val inApp = remember(update) {
-        update.apkUrl != null && Settings(context).installUpdatesInApp && OfficialBuild.isOfficial(context)
+        spec != null && update.apkUrl != null && Settings(context).installUpdatesInApp && OfficialBuild.isOfficial(context)
     }
     ApkInstallDialog(
-        spec = ApkSpecs.MIKAGE,
+        spec = spec ?: return,
         title = stringResource(R.string.update_title),
         url = update.apkUrl,
         onDone = { onDismiss() },

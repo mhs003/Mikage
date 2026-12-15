@@ -14,3 +14,5 @@ As allowed by section 7 of the GNU GPL version 3, the following additional terms
 3. **No rights to the name or logo** (section 7(e)). This license doesn't give you any right to use the name "TwinnDroid" or the split-droid logo for a modified version. A modified version you distribute must use a different name and icon, and must be signed with your own key.
 
 These terms don't stop anyone from building, using, studying or sharing the unmodified official releases under the GPL.
+
+Mikage is a modified version of TwinnDroid, maintained separately under its own name, icon and key. The credits above stay in its source, README and About screen, and the About screen and README say clearly that it isn't TwinnDroid's official release.

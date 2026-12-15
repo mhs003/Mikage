@@ -276,8 +276,8 @@ fun SettingsScreen(vm: MainViewModel) {
             if (reporting) ReportSheet(ReportStart(), onDismiss = { reporting = false })
 
             // Mikage Lab is a separate app on purpose: apps in it share its identity, so it must never be Mikage itself.
-            SettingsCard(stringResource(R.string.lab_title)) {
-                val lab = rememberLabAccess()
+            val lab = rememberLabAccess()
+            if (lab.enabled) SettingsCard(stringResource(R.string.lab_title)) {
                 Text(stringResource(R.string.lab_desc), style = MaterialTheme.typography.bodyMedium)
                 Spacer(Modifier.height(12.dp))
                 ButtonRow {

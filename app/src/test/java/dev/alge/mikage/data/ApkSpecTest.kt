@@ -10,20 +10,20 @@ class ApkSpecTest {
 
     @Test
     fun specsHoldTheExpectedValues() {
-        assertEquals(ApkSpec("Mikage.apk", "dev.alge.mikage", OfficialBuild.CERT_SHA256, true), ApkSpecs.MIKAGE)
+        assertEquals(ApkSpec("Mikage.apk", "dev.alge.mikage", OfficialBuild.CERT_FOR_TESTS, true), ApkSpecs.MIKAGE_FOR_TESTS)
         assertEquals(ApkSpec("Mikage_Lab.apk", "com.twinndroid.lab", labCert, false), ApkSpecs.LAB)
     }
 
     @Test
     fun labKeyIsNeverAcceptedForMikage() {
-        assertEquals(VerifyResult.WrongSigner, UpdateDownloader.judge(listOf(labCert), 1, null, ApkSpecs.MIKAGE))
+        assertEquals(VerifyResult.WrongSigner, UpdateDownloader.judge(listOf(labCert), 1, null, ApkSpecs.MIKAGE_FOR_TESTS))
     }
 
     @Test
     fun mikageKeyIsNeverAcceptedForLab() {
         assertEquals(
             VerifyResult.WrongSigner,
-            UpdateDownloader.judge(listOf(OfficialBuild.CERT_SHA256), 1, null, ApkSpecs.LAB),
+            UpdateDownloader.judge(listOf(OfficialBuild.CERT_FOR_TESTS), 1, null, ApkSpecs.LAB),
         )
     }
 
@@ -47,11 +47,11 @@ class ApkSpecTest {
     fun mikageNeedsANewerVersion() {
         assertEquals(
             VerifyResult.NotNewer,
-            UpdateDownloader.judge(listOf(OfficialBuild.CERT_SHA256), 14, 14, ApkSpecs.MIKAGE),
+            UpdateDownloader.judge(listOf(OfficialBuild.CERT_FOR_TESTS), 14, 14, ApkSpecs.MIKAGE_FOR_TESTS),
         )
         assertEquals(
             VerifyResult.Ok,
-            UpdateDownloader.judge(listOf(OfficialBuild.CERT_SHA256), 15, 14, ApkSpecs.MIKAGE),
+            UpdateDownloader.judge(listOf(OfficialBuild.CERT_FOR_TESTS), 15, 14, ApkSpecs.MIKAGE_FOR_TESTS),
         )
     }
 
@@ -59,7 +59,29 @@ class ApkSpecTest {
     fun nullInstalledVersionMeansNothingInstalled() {
         assertEquals(
             VerifyResult.Ok,
-            UpdateDownloader.judge(listOf(OfficialBuild.CERT_SHA256), 15, null, ApkSpecs.MIKAGE),
+            UpdateDownloader.judge(listOf(OfficialBuild.CERT_FOR_TESTS), 15, null, ApkSpecs.MIKAGE_FOR_TESTS),
+        )
+    }
+
+    // Mikage's spec takes its key from the running APK, so the asset's own signer is what decides.
+    @Test
+    fun aLabAssetIsNotAMikageUpdate() {
+        val labCert = "13E9674F4EBCC39822992A4DFEC523CB551E04C72C05C5927AC88493598B300A"
+        assertEquals(
+            VerifyResult.WrongSigner,
+            UpdateDownloader.judge(listOf(labCert), 15, 14, ApkSpecs.MIKAGE_FOR_TESTS),
+        )
+        assertEquals(
+            VerifyResult.WrongSigner,
+            UpdateDownloader.judge(listOf(OfficialBuild.CERT_FOR_TESTS), 15, 14, ApkSpecs.LAB),
+        )
+    }
+
+    @Test
+    fun aMikageAssetIsNotALabInstall() {
+        assertEquals(
+            VerifyResult.WrongSigner,
+            UpdateDownloader.judge(listOf(OfficialBuild.CERT_FOR_TESTS), 1, null, ApkSpecs.LAB),
         )
     }
 

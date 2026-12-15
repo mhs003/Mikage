@@ -14,19 +14,19 @@ class UpdateDownloaderCleanupTest {
 
     @Test fun cleanupForOneSpecLeavesTheOtherAlone() {
         val cache = tmp.newFolder()
-        val twinn = put(cache, ApkSpecs.MIKAGE.assetName)
+        val twinn = put(cache, ApkSpecs.MIKAGE_FOR_TESTS.assetName)
         val lab = put(cache, ApkSpecs.LAB.assetName)
         UpdateDownloader.cleanupIn(cache, ApkSpecs.LAB)
         assertFalse(lab.exists())
         assertTrue(twinn.exists())
-        UpdateDownloader.cleanupIn(cache, ApkSpecs.MIKAGE)
+        UpdateDownloader.cleanupIn(cache, ApkSpecs.MIKAGE_FOR_TESTS)
         assertFalse(twinn.exists())
     }
 
     @Test fun cleanupAlsoRemovesThatSpecsPartFilesOnly() {
         val cache = tmp.newFolder()
         val labPart = put(cache, UpdateDownloader.partName(ApkSpecs.LAB.assetName, "ab12cd34"))
-        val twinnPart = put(cache, UpdateDownloader.partName(ApkSpecs.MIKAGE.assetName, "ef56ab78"))
+        val twinnPart = put(cache, UpdateDownloader.partName(ApkSpecs.MIKAGE_FOR_TESTS.assetName, "ef56ab78"))
         UpdateDownloader.cleanupIn(cache, ApkSpecs.LAB)
         assertFalse(labPart.exists())
         assertTrue(twinnPart.exists())
@@ -38,7 +38,7 @@ class UpdateDownloaderCleanupTest {
         assertTrue(a != b)
         assertTrue(UpdateDownloader.isPartOf(ApkSpecs.LAB.assetName, a))
         assertFalse(UpdateDownloader.isPartOf(ApkSpecs.LAB.assetName, ApkSpecs.LAB.assetName))
-        assertFalse(UpdateDownloader.isPartOf(ApkSpecs.MIKAGE.assetName, a))
+        assertFalse(UpdateDownloader.isPartOf(ApkSpecs.MIKAGE_FOR_TESTS.assetName, a))
     }
 
     @Test fun cleanupWithNothingThereDoesNotThrow() {

@@ -78,7 +78,7 @@
     <string name="about_desc">النسخ دي تطبيقات حقيقية متسطّبة لوحدها: Mikage بيغيّر اسم الباكدج وسلطات المزوّدين والأذونات الخاصة جوه الـ APK، ويطبّق تعديلاتك على الاسم والأيقونة والأذونات، وبعدين يوقّعه تاني. مفيش حاجة بتشتغل جوه Mikage ومش محتاج روت.</string>
     <string name="official_build">نسخة رسمية</string>
     <string name="unofficial_build">نسخة مش رسمية</string>
-    <string name="unofficial_build_desc">النسخة دي مش متوقّعة بالمفتاح الرسمي، يعني ما جاتش من الإصدارات الرسمية على GitHub. ممكن تكون متعدّلة.</string>
+    <string name="unofficial_build_desc">النسخة دي متوقّعة بمفتاح غير مفتاح Mikage، يعني مش إصدار Mikage وممكن تكون اتعدّلت. التحديثات جوه Mikage هتفضل مقفولة.</string>
     <string name="access_all_files">الوصول لكل الملفات</string>
     <string name="access_install_apps">تسطيب تطبيقات مش معروفة</string>
     <string name="access_overlay">الظهور فوق التطبيقات التانية</string>

@@ -18,6 +18,10 @@ android {
         targetSdk = 36
         versionCode = 15
         versionName = "3.0.1"
+
+        // Lab is a separate, experimental project that isn't shipped with Mikage yet. With it off,
+        // the Get Lab / Open in Lab buttons are hidden and nothing can download Lab's APK.
+        buildConfigField("boolean", "LAB_ENABLED", "false")
     }
 
     // Release key: keystore.properties next to the project, in ~/.mikage-signing/, or MIKAGE_KEYSTORE_* env vars.
