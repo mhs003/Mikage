@@ -1,8 +1,6 @@
 # Builds Mikage and runs the unit tests on every push and pull request,
-# so a broken change shows up before it gets merged.
-#
-# It deliberately doesn't upload the APK anywhere: the only official downloads
-# are the release builds I sign and put on the Releases page.
+# so a broken change shows up before it gets merged. It never uploads an APK:
+# the signed release is published by the Release workflow.
 name: Build
 
 on:

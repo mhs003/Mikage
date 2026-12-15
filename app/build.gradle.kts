@@ -90,8 +90,14 @@ android {
     }
 }
 
+// Any JDK 17 or newer may compile (a newer one targeting Java 17 is fine; see compileOptions).
 kotlin {
-    jvmToolchain(17)
+    jvmToolchain {
+        languageVersion.set(JavaLanguageVersion.of(17))
+    }
+    compilerOptions {
+        jvmTarget.set(org.jetbrains.kotlin.gradle.dsl.JvmTarget.JVM_17)
+    }
 }
 
 dependencies {

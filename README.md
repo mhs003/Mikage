@@ -363,6 +363,31 @@ Where things live (under `app/src/main/java/dev/alge/mikage/`):
 
 </details>
 
+<details>
+<summary><b>Releasing</b></summary>
+
+Every push to `main` and every pull request runs the **Build** workflow: it builds a debug APK and runs the tests and lint, and uploads nothing.
+
+A release is made by pushing a version tag. Pushing `v4.0.0` runs the **Release** workflow, which signs `Mikage.apk` with Mikage's release key and publishes it as a GitHub Release:
+
+```bash
+git tag v4.0.0
+git push origin v4.0.0
+```
+
+Bump `versionCode` and `versionName` in `app/build.gradle.kts` first, and add the entry to `CHANGELOG.md`. The workflow refuses to publish an APK unless it's signed with Mikage's key (the SHA-256 in [SECURITY.md](SECURITY.md)), so a misconfigured secret fails loudly instead of shipping a wrong key.
+
+The key is kept out of the repository. Two GitHub repository secrets hold it:
+
+| Secret | What it is |
+|---|---|
+| `MIKAGE_KEYSTORE_BASE64` | `base64 -w0 mikage-release.jks` |
+| `MIKAGE_KEYSTORE_PASSWORD` | the keystore and key password (alias `mikage`) |
+
+You can also run the Release workflow by hand from the Actions tab; it builds and signs the APK and keeps it as a workflow artifact instead of publishing it.
+
+</details>
+
 ## 🤝 Issues and contributions
 
 Bug reports and pull requests are welcome, and so are fixes to the translations. If a clone isn't working, please include the **app name, app version and your Android version** so I can look into it.
