@@ -2,8 +2,8 @@
 <!-- Tamil translation. -->
 <resources>
     <string name="channel_updates">குளோன் புதுப்பிப்புகள்</string>
-    <string name="channel_app_updates">TwinnDroid புதுப்பிப்புகள்</string>
-    <string name="update_notice_title">TwinnDroid %1$s வெளியானது</string>
+    <string name="channel_app_updates">Mikage புதுப்பிப்புகள்</string>
+    <string name="update_notice_title">Mikage %1$s வெளியானது</string>
     <string name="update_notice_text">புதியவற்றைப் பார்த்துப் புதுப்பிக்கத் தட்டவும்.</string>
     <string name="clone_update_one">குளோன் புதுப்பிப்பு உள்ளது</string>
     <string name="clone_update_many">உள்ள குளோன் புதுப்பிப்புகள்: %1$d</string>
@@ -33,41 +33,41 @@
     <string name="tap_to_return">திரும்ப எங்கு வேண்டுமானாலும் தட்டவும்</string>
     <string name="credit_made_by">உருவாக்கியவர்</string>
     <string name="update_title">புதுப்பிப்பு கிடைக்கிறது</string>
-    <string name="update_versions">TwinnDroid %1$s வெளியாகிவிட்டது. உங்களிடம் %2$s உள்ளது.</string>
+    <string name="update_versions">Mikage %1$s வெளியாகிவிட்டது. உங்களிடம் %2$s உள்ளது.</string>
     <string name="update_now">இப்போது புதுப்பி</string>
     <string name="update_dismiss">மூடு</string>
     <string name="update_none">நீங்கள் சமீபத்திய பதிப்பில் உள்ளீர்கள்.</string>
     <string name="settings">அமைப்புகள்</string>
     <string name="language">மொழி</string>
-    <string name="language_desc">TwinnDroid-இன் மொழியைத் தேர்வுசெய்யவும். குளோன்கள் பாதிக்கப்படாது.</string>
+    <string name="language_desc">Mikage-இன் மொழியைத் தேர்வுசெய்யவும். குளோன்கள் பாதிக்கப்படாது.</string>
     <string name="language_system">சிஸ்டம் இயல்புநிலை</string>
     <string name="language_hint">சில மொழிபெயர்ப்புகள் முழுமையாகச் சரியாக இல்லாமல் இருக்கலாம். GitHub-இல் திருத்தங்கள் வரவேற்கப்படுகின்றன.</string>
     <string name="appearance">தோற்றம்</string>
-    <string name="appearance_desc">தீம்கள், தனிப்பயன் நிறங்கள், உரை அளவு மற்றும் TwinnDroid ஆப்ஸ் ஐகான்.</string>
+    <string name="appearance_desc">தீம்கள், தனிப்பயன் நிறங்கள், உரை அளவு மற்றும் Mikage ஆப்ஸ் ஐகான்.</string>
     <string name="appearance_open">தோற்ற அமைப்புகளைத் திற</string>
     <string name="shizuku_title">Shizuku (விருப்பத்தேர்வு)</string>
     <string name="shizuku_ready">✓ தயார் — குளோன்கள் உறுதிப்படுத்தல் இல்லாமல் நிறுவப்படும்.</string>
-    <string name="shizuku_unauthorized">Shizuku இயங்குகிறது, ஆனால் TwinnDroid-க்கு இன்னும் அனுமதி இல்லை.</string>
+    <string name="shizuku_unauthorized">Shizuku இயங்குகிறது, ஆனால் Mikage-க்கு இன்னும் அனுமதி இல்லை.</string>
     <string name="shizuku_not_running">இயங்கவில்லை. கேட்காமல் நிறுவவும் பின்னணியில் தானாகப் புதுப்பிக்கவும் Shizuku-ஐ நிறுவி வயர்லெஸ் பிழைத்திருத்தம் மூலம் தொடங்கவும் (ரூட் தேவையில்லை).</string>
-    <string name="shizuku_authorize">TwinnDroid-க்கு அனுமதி வழங்கு</string>
+    <string name="shizuku_authorize">Mikage-க்கு அனுமதி வழங்கு</string>
     <string name="shizuku_get">Shizuku பெறு</string>
     <string name="shizuku_use">நிறுவ Shizuku-ஐப் பயன்படுத்து</string>
     <string name="shizuku_use_desc">கிடைக்காதபோது Android நிறுவி பயன்படுத்தப்படும்.</string>
     <string name="updates">புதுப்பிப்புகள்</string>
-    <string name="updates_desc">TwinnDroid சில மணிநேரத்துக்கு ஒருமுறை குளோனின் அசல் ஆப்ஸ் புதுப்பிக்கப்பட்டதா எனச் சரிபார்த்து உங்களுக்குத் தெரிவிக்கும். மீண்டும் உருவாக்கினாலும் குளோனின் தரவும் உள்நுழைவும் அப்படியே இருக்கும், ஏனெனில் அதே சாவியால் கையொப்பமிடப்படுகிறது.</string>
+    <string name="updates_desc">Mikage சில மணிநேரத்துக்கு ஒருமுறை குளோனின் அசல் ஆப்ஸ் புதுப்பிக்கப்பட்டதா எனச் சரிபார்த்து உங்களுக்குத் தெரிவிக்கும். மீண்டும் உருவாக்கினாலும் குளோனின் தரவும் உள்நுழைவும் அப்படியே இருக்கும், ஏனெனில் அதே சாவியால் கையொப்பமிடப்படுகிறது.</string>
     <string name="auto_update">பின்னணியில் தானாகப் புதுப்பி</string>
     <string name="auto_update_desc">அமைதியாக மீண்டும் உருவாக்கி நிறுவும். Shizuku தேவை.</string>
-    <string name="check_app_updates">TwinnDroid புதுப்பிப்புகளைச் சரிபார்</string>
+    <string name="check_app_updates">Mikage புதுப்பிப்புகளைச் சரிபார்</string>
     <string name="check_app_updates_desc">ஆப்ஸ் திறக்கும்போது GitHub-இல் புதிய வெளியீட்டைத் தேடும்.</string>
     <string name="check_now">இப்போது சரிபார்</string>
     <string name="signing_key">கையொப்பச் சாவி</string>
-    <string name="signing_key_desc">எல்லா குளோன்களும் இந்தச் சாவியால் கையொப்பமிடப்படுகின்றன. இதை காப்புப்பிரதி எடுக்கவும் — TwinnDroid-ஐ மீண்டும் நிறுவிய பிறகு ஏற்கெனவே உள்ள குளோன்களைப் புதுப்பிக்க இதே சாவி தேவை.</string>
+    <string name="signing_key_desc">எல்லா குளோன்களும் இந்தச் சாவியால் கையொப்பமிடப்படுகின்றன. இதை காப்புப்பிரதி எடுக்கவும் — Mikage-ஐ மீண்டும் நிறுவிய பிறகு ஏற்கெனவே உள்ள குளோன்களைப் புதுப்பிக்க இதே சாவி தேவை.</string>
     <string name="export">ஏற்றுமதி</string>
     <string name="import_">இறக்குமதி</string>
     <string name="export_failed">ஏற்றுமதி தோல்வி: %1$s</string>
-    <string name="key_invalid">சரியான TwinnDroid சாவி அல்ல: %1$s</string>
+    <string name="key_invalid">சரியான Mikage சாவி அல்ல: %1$s</string>
     <string name="backup_title">காப்புப்பிரதி &amp; மீட்டமைப்பு</string>
-    <string name="backup_desc">உங்கள் குளோன் பட்டியல், கையொப்பச் சாவி, இறக்குமதி செய்த APK-கள், ஐகான்கள் மற்றும் அமைப்புகளை ஒரே கோப்பில் சேமிக்கும். TwinnDroid-ஐ மீண்டும் நிறுவிய பின் அல்லது புதிய போனில் இதை மீட்டமைத்தால் உங்கள் குளோன்கள் தொடர்ந்து புதுப்பிக்கப்படும்.</string>
+    <string name="backup_desc">உங்கள் குளோன் பட்டியல், கையொப்பச் சாவி, இறக்குமதி செய்த APK-கள், ஐகான்கள் மற்றும் அமைப்புகளை ஒரே கோப்பில் சேமிக்கும். Mikage-ஐ மீண்டும் நிறுவிய பின் அல்லது புதிய போனில் இதை மீட்டமைத்தால் உங்கள் குளோன்கள் தொடர்ந்து புதுப்பிக்கப்படும்.</string>
     <string name="back_up">காப்புப்பிரதி எடு</string>
     <string name="restore">மீட்டமை</string>
     <string name="backup_saved">காப்புப்பிரதி சேமிக்கப்பட்டது.</string>
@@ -75,18 +75,18 @@
     <string name="backup_restored">காப்புப்பிரதி மீட்டமைக்கப்பட்டது. உங்கள் குளோன்கள் திரும்ப வந்துவிட்டன.</string>
     <string name="restore_failed">மீட்டமைப்பு தோல்வி: %1$s</string>
     <string name="about">அறிமுகம்</string>
-    <string name="about_desc">குளோன்கள் தனியாக நிறுவப்பட்ட உண்மையான ஆப்ஸ்: TwinnDroid APK-க்குள் தொகுப்புப் பெயர், வழங்குநர் authority-கள் மற்றும் தனிப்பயன் அனுமதிகளின் பெயர்களை மாற்றி, உங்கள் பெயர்/ஐகான்/அனுமதி மாற்றங்களைப் பயன்படுத்தி, மீண்டும் கையொப்பமிடும். TwinnDroid-க்குள் எதுவும் இயங்காது, ரூட் தேவையில்லை.</string>
+    <string name="about_desc">குளோன்கள் தனியாக நிறுவப்பட்ட உண்மையான ஆப்ஸ்: Mikage APK-க்குள் தொகுப்புப் பெயர், வழங்குநர் authority-கள் மற்றும் தனிப்பயன் அனுமதிகளின் பெயர்களை மாற்றி, உங்கள் பெயர்/ஐகான்/அனுமதி மாற்றங்களைப் பயன்படுத்தி, மீண்டும் கையொப்பமிடும். Mikage-க்குள் எதுவும் இயங்காது, ரூட் தேவையில்லை.</string>
     <string name="official_build">அதிகாரப்பூர்வ பில்ட்</string>
     <string name="unofficial_build">அதிகாரப்பூர்வமற்ற பில்ட்</string>
     <string name="unofficial_build_desc">இந்த நகல் அதிகாரப்பூர்வ சாவியால் கையொப்பமிடப்படவில்லை, எனவே இது GitHub அதிகாரப்பூர்வ வெளியீடுகளிலிருந்து வரவில்லை. இது மாற்றப்பட்டிருக்கலாம்.</string>
     <string name="access_all_files">எல்லா கோப்புகளுக்கும் அணுகல்</string>
     <string name="access_install_apps">அறியாத ஆப்ஸை நிறுவுதல்</string>
     <string name="access_overlay">பிற ஆப்ஸின் மேல் காட்டுதல்</string>
-    <string name="install_perm_title">ஆப்ஸை நிறுவ TwinnDroid-க்கு அனுமதி தேவை</string>
+    <string name="install_perm_title">ஆப்ஸை நிறுவ Mikage-க்கு அனுமதி தேவை</string>
     <string name="install_perm_desc">ஒருமுறை அனுமதிக்கவும், அல்லது கேட்காமல் நிறுவ அமைப்புகளில் Shizuku-ஐ அமைக்கவும்.</string>
     <string name="remove_clone_title">%1$s-ஐ அகற்றவா?</string>
-    <string name="remove_clone_installed">இது TwinnDroid-இலிருந்து மட்டும் அகற்றும். நிறுவப்பட்ட குளோன் சாதனத்திலேயே இருக்கும்; முழுவதும் நீக்க தனியாக நிறுவல்நீக்கவும்.</string>
-    <string name="remove_clone_desc">இது TwinnDroid-இலிருந்து குளோன் அமைப்புகளை அகற்றும்.</string>
+    <string name="remove_clone_installed">இது Mikage-இலிருந்து மட்டும் அகற்றும். நிறுவப்பட்ட குளோன் சாதனத்திலேயே இருக்கும்; முழுவதும் நீக்க தனியாக நிறுவல்நீக்கவும்.</string>
+    <string name="remove_clone_desc">இது Mikage-இலிருந்து குளோன் அமைப்புகளை அகற்றும்.</string>
     <string name="empty_title">இன்னும் குளோன்கள் இல்லை</string>
     <string name="empty_desc">சொந்த உள்நுழைவு, பெயர், ஐகானுடன் ஒரு ஆப்ஸின் இரண்டாவது நகலை உருவாக்குங்கள்.</string>
     <string name="empty_button">முதல் குளோனை உருவாக்கு</string>
@@ -112,7 +112,7 @@
     <string name="allowed">அனுமதிக்கப்பட்டது</string>
     <string name="not_allowed">இன்னும் அனுமதிக்கப்படவில்லை</string>
     <string name="open_settings">அமைப்புகளைத் திற</string>
-    <string name="access_sheet_tip">குறிப்பு: அமைப்புகளில் Shizuku அனுமதிக்கப்பட்டிருந்தால் TwinnDroid இவற்றை ஒரே தட்டலில் வழங்கும்.</string>
+    <string name="access_sheet_tip">குறிப்பு: அமைப்புகளில் Shizuku அனுமதிக்கப்பட்டிருந்தால் Mikage இவற்றை ஒரே தட்டலில் வழங்கும்.</string>
     <string name="err_package_invalid">சரியான தொகுப்புப் பெயர் அல்ல</string>
     <string name="err_package_same">அசல் தொகுப்பிலிருந்து வேறுபட வேண்டும்</string>
     <string name="err_package_used">வேறொரு குளோன் ஏற்கெனவே இந்தத் தொகுப்பைப் பயன்படுத்துகிறது</string>
@@ -147,7 +147,7 @@
     <string name="advanced">மேம்பட்டவை</string>
     <string name="debuggable">பிழைத்திருத்தக்கூடியது</string>
     <string name="debuggable_desc">adb / Android Studio மூலம் குளோனை ஆய்வு செய்ய அனுமதிக்கும்.</string>
-    <string name="resign_note">குளோன்கள் TwinnDroid சாவியால் மீண்டும் கையொப்பமிடப்படுகின்றன. தங்கள் கையொப்பத்தைச் சரிபார்க்கும் அல்லது Play Integrity பயன்படுத்தும் ஆப்ஸ் (பெரும்பாலான வங்கி ஆப்ஸ், சில கேம்கள், அசல் ஆப்ஸுடன் இணைந்த Google உள்நுழைவு) உள்நுழைவை மறுக்கலாம்.</string>
+    <string name="resign_note">குளோன்கள் Mikage சாவியால் மீண்டும் கையொப்பமிடப்படுகின்றன. தங்கள் கையொப்பத்தைச் சரிபார்க்கும் அல்லது Play Integrity பயன்படுத்தும் ஆப்ஸ் (பெரும்பாலான வங்கி ஆப்ஸ், சில கேம்கள், அசல் ஆப்ஸுடன் இணைந்த Google உள்நுழைவு) உள்நுழைவை மறுக்கலாம்.</string>
     <string name="style">பாணி</string>
     <string name="badge_colour">பேட்ஜ் நிறம்</string>
     <string name="badge_text">பேட்ஜ் உரை (2 எழுத்துகள் வரை)</string>
@@ -179,7 +179,7 @@
     <string name="fmt_merged">இணைக்கப்பட்டது</string>
     <string name="fmt_apk_desc">நிறுவக்கூடிய ஒற்றைக் கோப்பு. split APK இல்லாத ஆப்ஸுக்கு மட்டும்.</string>
     <string name="fmt_merged_desc">split-கள் ஒரே நிறுவக்கூடிய APK ஆக இணைக்கப்படும். மீண்டும் கையொப்பமிடப்படுவதால் அசலைப் புதுப்பிக்க முடியாது.</string>
-    <string name="fmt_apks_desc">அசல் split தொகுப்பு. SAI அல்லது TwinnDroid மூலம் நிறுவவும்.</string>
+    <string name="fmt_apks_desc">அசல் split தொகுப்பு. SAI அல்லது Mikage மூலம் நிறுவவும்.</string>
     <string name="fmt_xapk_desc">ஆப்ஸ் தகவல் மற்றும் ஐகானுடன் APKPure பாணி தொகுப்பு.</string>
     <string name="fmt_apkm_desc">APKMirror பாணி தொகுப்பு (குறியாக்கம் இல்லை).</string>
     <string name="fmt_apk_split_warning">இந்த ஆப்ஸ் split APK-களைப் பயன்படுத்துகிறது, எனவே ஒரு .apk நிறுவப்படாது. இணைக்கப்பட்ட APK-ஐத் தேர்வுசெய்யவும்.</string>
@@ -202,7 +202,7 @@
     <string name="material_you_desc">உங்கள் வால்பேப்பர் நிறங்களைப் பயன்படுத்து</string>
     <string name="presets">முன்னமைவுகள்</string>
     <string name="match_icon">ஆப்ஸ் ஐகானைப் பொருத்து</string>
-    <string name="match_icon_desc">முன்னமைவுடன் TwinnDroid ஐகானையும் மாற்றும்</string>
+    <string name="match_icon_desc">முன்னமைவுடன் Mikage ஐகானையும் மாற்றும்</string>
     <string name="bg_effects">பின்னணி &amp; விளைவுகள்</string>
     <string name="bg_animation">பின்னணி அனிமேஷன்</string>
     <string name="home_header">முகப்புத் தலைப்பு</string>
@@ -221,16 +221,16 @@
     <string name="text_size">உரை அளவு</string>
     <string name="text_size_hint">சிஸ்டம் உரை அளவில் %1$d%%</string>
     <string name="app_icon">ஆப்ஸ் ஐகான்</string>
-    <string name="app_icon_desc">ஆப்ஸ் டிராயரில் தெரியும் TwinnDroid ஐகானைத் தேர்வுசெய்யவும்.</string>
+    <string name="app_icon_desc">ஆப்ஸ் டிராயரில் தெரியும் Mikage ஐகானைத் தேர்வுசெய்யவும்.</string>
     <string name="own_image">உங்கள் சொந்தப் படம்</string>
-    <string name="own_image_desc">Android ஆப்ஸ் தங்கள் உண்மையான ஐகானை எந்தப் படத்தாலும் மாற்ற அனுமதிக்காது, எனவே TwinnDroid உங்கள் படம், பெயருடன் முகப்புத் திரையில் ஒரு குறுக்குவழியைச் சேர்க்கும்.</string>
+    <string name="own_image_desc">Android ஆப்ஸ் தங்கள் உண்மையான ஐகானை எந்தப் படத்தாலும் மாற்ற அனுமதிக்காது, எனவே Mikage உங்கள் படம், பெயருடன் முகப்புத் திரையில் ஒரு குறுக்குவழியைச் சேர்க்கும்.</string>
     <string name="choose_image_short">படத்தைத் தேர்வுசெய்</string>
     <string name="change_image">படத்தை மாற்று</string>
     <string name="shortcut_unsupported">உங்கள் லாஞ்சர் குறுக்குவழிகளைச் சேர்ப்பதை ஆதரிக்கவில்லை.</string>
     <string name="add_home">முகப்புத் திரையில் சேர்</string>
     <string name="switch_icon_title">%1$s ஐகானுக்கு மாற்றவா?</string>
-    <string name="switch_icon_desc">TwinnDroid-ஐ விட்டு வெளியேறும்போது புதிய ஐகான் பயன்படுத்தப்படும். முகப்புத் திரையில் உள்ள TwinnDroid குறுக்குவழி மறையலாம்; ஆப்ஸ் டிராயரிலிருந்து மீண்டும் சேர்க்கவும்.</string>
-    <string name="bg_desc">TwinnDroid திரைகளுக்குப் பின்னால் இயங்கும் அனிமேஷன். TwinnDroid திரையில் இல்லாதபோது இது நிற்கும்.</string>
+    <string name="switch_icon_desc">Mikage-ஐ விட்டு வெளியேறும்போது புதிய ஐகான் பயன்படுத்தப்படும். முகப்புத் திரையில் உள்ள Mikage குறுக்குவழி மறையலாம்; ஆப்ஸ் டிராயரிலிருந்து மீண்டும் சேர்க்கவும்.</string>
+    <string name="bg_desc">Mikage திரைகளுக்குப் பின்னால் இயங்கும் அனிமேஷன். Mikage திரையில் இல்லாதபோது இது நிற்கும்.</string>
     <string name="inspired_morphe">Morphe Patcher-இன் தூண்டுதலில் உருவானது.</string>
     <string name="preview_bg">பின்னணியை முன்னோட்டமிடு</string>
     <string name="parallax_desc">போனைச் சாய்க்கும்போது பின்னணி லேசாக நகரும்</string>
@@ -291,7 +291,7 @@
     <string name="tab_sandbox">சாண்ட்பாக்ஸ்</string>
     <string name="sandbox_title">சாண்ட்பாக்ஸ்</string>
     <string name="sandbox_subtitle">உங்கள் போனில் ஒரு தனி இடம், Android தானே தனியாக வைத்திருக்கிறது.</string>
-    <string name="sandbox_admin_desc">TwinnDroid சாண்ட்பாக்ஸ் பணிச் சுயவிவரத்தை உருவாக்கி நிர்வகிக்க அனுமதிக்கும். உங்கள் போனின் மற்ற பகுதிகள் மீது இதற்குக் கட்டுப்பாடு இல்லை.</string>
+    <string name="sandbox_admin_desc">Mikage சாண்ட்பாக்ஸ் பணிச் சுயவிவரத்தை உருவாக்கி நிர்வகிக்க அனுமதிக்கும். உங்கள் போனின் மற்ற பகுதிகள் மீது இதற்குக் கட்டுப்பாடு இல்லை.</string>
     <string name="sandbox_setup_title">உங்கள் சாண்ட்பாக்ஸை உருவாக்குங்கள்</string>
     <string name="sandbox_setup_desc">சாண்ட்பாக்ஸில் உள்ள ஆப்ஸுக்குச் சொந்த சேமிப்பகம், கணக்குகள், தொடர்புகள் உண்டு; அவை உங்கள் போனின் மற்ற பகுதிகளைப் பார்க்க முடியாது. குளோன் செய்ய முடியாதவை உட்பட எந்த ஆப்ஸையும் மாற்றாமல் சேர்க்கலாம், அனுமதிக்கும் ஆப்ஸுக்கு விரும்பும் அளவு குளோன்களையும் சேர்க்கலாம். Android ஒரு சிறிய அமைப்பில் உங்களை வழிநடத்தும்.</string>
     <string name="sandbox_setup_button">சாண்ட்பாக்ஸை உருவாக்கு</string>
@@ -344,7 +344,7 @@
     <string name="perm_nearby">அருகிலுள்ள சாதனங்கள்</string>
     <string name="perm_sensors">உடல், செயல்பாட்டு சென்சார்கள்</string>
     <string name="sandbox_auto_freeze">தானியங்கி உறைவு</string>
-    <string name="sandbox_auto_freeze_desc">திரை பூட்டப்படும்போது இந்த ஆப்ஸை உறையவைக்கும். TwinnDroid அல்லது குறுக்குவழியில் திறந்தால் மீண்டும் விழிக்கும்.</string>
+    <string name="sandbox_auto_freeze_desc">திரை பூட்டப்படும்போது இந்த ஆப்ஸை உறையவைக்கும். Mikage அல்லது குறுக்குவழியில் திறந்தால் மீண்டும் விழிக்கும்.</string>
     <string name="sandbox_auto_freeze_running">போன் பூட்டப்பட்டதும் சாண்ட்பாக்ஸ் ஆப்ஸை உறையவைக்கக் காத்திருக்கிறது</string>
     <string name="sandbox_skip_playing">ஆடியோ இயங்கும்போது தவிர்</string>
     <string name="sandbox_skip_playing_desc">ஏதாவது இயங்கும்போது பூட்டிய போனிலும் ஆப்ஸை விழிப்பில் வைக்கும்.</string>
@@ -353,7 +353,7 @@
     <string name="sandbox_shortcut">குறுக்குவழி சேர்</string>
     <string name="sandbox_send_files">கோப்புகளை உள்ளே அனுப்பு</string>
     <string name="sandbox_bring_files">கோப்புகளை வெளியே எடு</string>
-    <string name="sandbox_files_saved">சாண்ட்பாக்ஸில் Download/TwinnDroid-இல் சேமிக்கப்பட்டது.</string>
+    <string name="sandbox_files_saved">சாண்ட்பாக்ஸில் Download/Mikage-இல் சேமிக்கப்பட்டது.</string>
     <string name="sandbox_payment">NFC கட்டண ஸ்டப்</string>
     <string name="sandbox_payment_desc">தொடர்பில்லா கட்டண அமைப்பைத் தோன்றச் செய்யும், சாண்ட்பாக்ஸில் உள்ள கட்டண ஆப்ஸ் NFC-ஐப் பயன்படுத்த முடியும்.</string>
     <string name="chip_in_sandbox">சாண்ட்பாக்ஸில்</string>
@@ -362,7 +362,7 @@
     <string name="cell_normal">சாதாரண குளோன்</string>
     <string name="cell_outside">உங்கள் மற்ற ஆப்ஸுடன் நிறுவப்பட்டது</string>
     <string name="cell_in_sandbox">சாண்ட்பாக்ஸில் நிறுவு</string>
-    <string name="cell_in_sandbox_desc">TwinnDroid-இன் பணிச் சுயவிவரத்தில், உங்கள் போனின் மற்ற பகுதிகளிலிருந்து தனியாக இயங்கும்.</string>
+    <string name="cell_in_sandbox_desc">Mikage-இன் பணிச் சுயவிவரத்தில், உங்கள் போனின் மற்ற பகுதிகளிலிருந்து தனியாக இயங்கும்.</string>
     <string name="cell_sandbox_missing">முதலில் சாண்ட்பாக்ஸ் தாவலில் சாண்ட்பாக்ஸை உருவாக்கவும்.</string>
     <string name="cell_harden">இந்த குளோனை வலுவூட்டு</string>
     <string name="cell_harden_desc">இந்த நகலை மற்ற ஆப்ஸிடமிருந்தும் உங்கள் மற்ற குளோன்களிடமிருந்தும் பிரிக்கும். Android இதைச் செயல்படுத்துகிறது, எனவே ஆப்ஸ் தப்ப முடியாது.</string>
@@ -385,7 +385,7 @@
     <string name="cell_reinstall_warning">கையொப்பச் சாவியை மாற்றவோ, குளோனை சாண்ட்பாக்ஸுக்குள் அல்லது வெளியே நகர்த்தவோ புதிய நிறுவல் தேவை. முதலில் பழைய நகலை நிறுவல்நீக்கவும்; அதன் தரவு வராது.</string>
     <string name="tamper_try_sandbox">பதிலாக சாண்ட்பாக்ஸ் தாவலை முயற்சிக்கவும்: அது அசல் ஆப்ஸை மாற்றாமல் இரண்டாம் நகலாக இயக்கும்.</string>
     <string name="sandbox_no_answer">சாண்ட்பாக்ஸ் பதிலளிக்கவில்லை. பணி ஆப்ஸ் இயங்குகின்றனவா எனப் பார்த்து மீண்டும் முயற்சிக்கவும்.</string>
-    <string name="sandbox_files_out">உங்கள் போனில் Download/TwinnDroid-இல் சேமிக்கப்பட்டது.</string>
+    <string name="sandbox_files_out">உங்கள் போனில் Download/Mikage-இல் சேமிக்கப்பட்டது.</string>
     <string name="sandbox_install_blocked">சாண்ட்பாக்ஸுக்கு ஆப்ஸ் நிறுவ அனுமதி தேவை. அதற்கு \"இந்த மூலத்திலிருந்து அனுமதி\" என்பதை இயக்கி மீண்டும் முயற்சிக்கவும்.</string>
     <string name="tamper_add_to_sandbox">அசல் ஆப்ஸை சாண்ட்பாக்ஸில் சேர்</string>
     <string name="cell_tamper_note">வலுவூட்டுவது இந்த ஆப்ஸைச் சரிசெய்யாது. இது மாற்றப்பட்ட எந்த நகலையும் நிராகரிக்கும், குளோன் எப்போதும் மாற்றப்பட்ட நகல்தான். பின்சென்று அசல் ஆப்ஸை சாண்ட்பாக்ஸில் சேர் என்பதைத் தட்டவும்.</string>
@@ -414,8 +414,8 @@
     <string name="sandbox_add_title">சாண்ட்பாக்ஸில் சேர்</string>
     <string name="sandbox_add_app_desc">உங்களிடம் ஏற்கனவே உள்ள ஆப்பின் மாற்றப்படாத நகல்</string>
     <string name="sandbox_add_apk_desc">.apk, .apks, .xapk அல்லது .apkm கோப்பு</string>
-    <string name="sandbox_send_files_desc">சாண்ட்பாக்ஸில் உள்ள Download/TwinnDroid-க்கு கோப்புகளை நகலெடுக்கும்</string>
-    <string name="sandbox_bring_files_desc">சாண்ட்பாக்ஸிலிருந்து உங்கள் Download/TwinnDroid-க்கு கோப்புகளை நகலெடுக்கும்</string>
+    <string name="sandbox_send_files_desc">சாண்ட்பாக்ஸில் உள்ள Download/Mikage-க்கு கோப்புகளை நகலெடுக்கும்</string>
+    <string name="sandbox_bring_files_desc">சாண்ட்பாக்ஸிலிருந்து உங்கள் Download/Mikage-க்கு கோப்புகளை நகலெடுக்கும்</string>
     <string name="spaces_new">புதிய ஸ்பேஸ்</string>
     <string name="spaces_default_name">ஸ்பேஸ் %1$d</string>
     <string name="spaces_create">உருவாக்கு</string>
@@ -431,20 +431,20 @@
     <string name="spaces_full">இந்த போனில் மேலும் ஸ்பேஸ்கள் அனுமதிக்கப்படாது.</string>
     <string name="spaces_failed">அது வேலை செய்யவில்லை: %1$s</string>
     <string name="spaces_add_hint">ஆப்பின் மாற்றப்படாத நகலை இந்த ஸ்பேஸில் சேர்க்கும். அது புதிய தரவுடன் தொடங்கும்.</string>
-    <string name="lab_title">TwinnDroid Lab (சோதனை)</string>
+    <string name="lab_title">Mikage Lab (சோதனை)</string>
     <string name="lab_desc">தனக்குள்ளேயே ஆப்களை இயக்கும் ஒரு தனி ஆப், எண்ணிக்கைக்கு வரம்பு இல்லை. ஆனால் அவற்றைப் பிரித்து வைக்காது: Lab-இல் உள்ள ஆப்கள் ஒன்றின் தரவை மற்றொன்று படிக்கலாம், எனவே முக்கியமான எதையும் அதில் வைக்காதீர்கள். உண்மையான பிரிப்புக்கு சாண்ட்பாக்ஸ் அல்லது ஸ்பேஸ்களைப் பயன்படுத்துங்கள்.</string>
     <string name="lab_open">Lab-ஐத் திற</string>
     <string name="lab_get">Lab-ஐப் பெறு</string>
-    <string name="update_in_app">TwinnDroid-க்குள்ளேயே புதுப்பிப்புகளைப் பதிவிறக்கி நிறுவு</string>
+    <string name="update_in_app">Mikage-க்குள்ளேயே புதுப்பிப்புகளைப் பதிவிறக்கி நிறுவு</string>
     <string name="update_in_app_desc">உலாவி தேவையில்லை. பதிவிறக்கம் முதலில் அதிகாரப்பூர்வ கையொப்ப விசையுடன் சரிபார்க்கப்படும்.</string>
     <string name="update_downloading">புதுப்பிப்பைப் பதிவிறக்குகிறது…</string>
     <string name="update_checking">பதிவிறக்கத்தைச் சரிபார்க்கிறது…</string>
     <string name="update_installing">Android-இடம் ஒப்படைக்கிறது…</string>
     <string name="update_open_page">வெளியீட்டுப் பக்கத்தைத் திற</string>
     <string name="update_err_download">பதிவிறக்கம் முடியவில்லை.</string>
-    <string name="update_err_signer">பதிவிறக்கம் TwinnDroid-இன் அதிகாரப்பூர்வ விசையால் கையொப்பமிடப்படவில்லை, அதனால் நிறுவப்படவில்லை.</string>
+    <string name="update_err_signer">பதிவிறக்கம் Mikage-இன் அதிகாரப்பூர்வ விசையால் கையொப்பமிடப்படவில்லை, அதனால் நிறுவப்படவில்லை.</string>
     <string name="update_err_older">பதிவிறக்கம் உங்களிடம் உள்ள பதிப்பை விடப் புதியது அல்ல.</string>
-    <string name="update_err_unreadable">பதிவிறக்கத்தை TwinnDroid புதுப்பிப்பாகப் படிக்க முடியவில்லை.</string>
+    <string name="update_err_unreadable">பதிவிறக்கத்தை Mikage புதுப்பிப்பாகப் படிக்க முடியவில்லை.</string>
     <string name="update_err_install">Android-ஆல் புதுப்பிப்பை நிறுவ முடியவில்லை.</string>
     <string name="spaces_pause">மறுதொடக்கம் வரை இடைநிறுத்து</string>
     <string name="spaces_resume">ஸ்பேஸைத் தொடரவும்</string>
@@ -460,7 +460,7 @@
         <item quantity="one">%1$d ஸ்பேஸை மீண்டும் உருவாக்கவா?</item>
         <item quantity="other">%1$d ஸ்பேஸ்களை மீண்டும் உருவாக்கவா?</item>
     </plurals>
-    <string name="spaces_restore_desc">இந்தக் காப்புப்பிரதியில் ஸ்பேஸ்கள் இருந்தன. TwinnDroid அவற்றை மீண்டும் உருவாக்கி, இந்த ஃபோனில் நிறுவப்பட்ட ஆப்களைச் சேர்க்க முடியும். அவற்றின் தரவும் உள்நுழைவுகளும் காப்புப்பிரதியில் இல்லை, அதனால் புதிதாகத் தொடங்கும். Shizuku தேவை.</string>
+    <string name="spaces_restore_desc">இந்தக் காப்புப்பிரதியில் ஸ்பேஸ்கள் இருந்தன. Mikage அவற்றை மீண்டும் உருவாக்கி, இந்த ஃபோனில் நிறுவப்பட்ட ஆப்களைச் சேர்க்க முடியும். அவற்றின் தரவும் உள்நுழைவுகளும் காப்புப்பிரதியில் இல்லை, அதனால் புதிதாகத் தொடங்கும். Shizuku தேவை.</string>
     <string name="spaces_restore_skipped">இங்கே நிறுவப்படாததால் விடப்பட்டவை: %1$s</string>
     <plurals name="spaces_restored">
         <item quantity="one">%1$d ஸ்பேஸ் மீண்டும் உருவாக்கப்பட்டது.</item>
@@ -472,9 +472,9 @@
     <string name="help_feedback_desc">பிழை கண்டீர்களா, யோசனை உள்ளதா, அல்லது வேலை செய்யாத ஆப் உள்ளதா? GitHub-இல் என்னிடம் சொல்லுங்கள்.</string>
     <string name="report_title">சிக்கலைப் புகாரளி</string>
     <string name="report_bug">பிழை அறிக்கை</string>
-    <string name="report_bug_desc">TwinnDroid-இல் ஏதோ சரியாக வேலை செய்யவில்லை.</string>
+    <string name="report_bug_desc">Mikage-இல் ஏதோ சரியாக வேலை செய்யவில்லை.</string>
     <string name="report_suggestion">பரிந்துரை</string>
-    <string name="report_suggestion_desc">TwinnDroid-ஐ இன்னும் சிறப்பாக்க ஒரு யோசனை.</string>
+    <string name="report_suggestion_desc">Mikage-ஐ இன்னும் சிறப்பாக்க ஒரு யோசனை.</string>
     <string name="report_app">ஆப் குளோன் ஆகவில்லை அல்லது இயங்கவில்லை</string>
     <string name="report_app_desc">ஒரு குறிப்பிட்ட ஆப் குளோனாக, சாண்ட்பாக்ஸில் அல்லது ஸ்பேஸில் தோல்வியடைகிறது.</string>
     <string name="report_send">அனுப்பு</string>
@@ -497,7 +497,7 @@
     <string name="report_field_tamper">டேம்பர் ஸ்கேன் முடிவு</string>
     <string name="report_field_problem">என்ன தவறாகிறது?</string>
     <string name="report_field_tried">எங்கே முயன்றீர்கள்?</string>
-    <string name="report_field_version">TwinnDroid பதிப்பு</string>
+    <string name="report_field_version">Mikage பதிப்பு</string>
     <string name="report_field_official">இது அதிகாரப்பூர்வ பில்டா?</string>
     <string name="report_field_android">Android பதிப்பு</string>
     <string name="report_field_phone">ஃபோன் மாடல்</string>
@@ -532,13 +532,13 @@
     <string name="start_try_space">ஸ்பேஸில் முயற்சி செய்</string>
     <string name="start_try_sandbox">சாண்ட்பாக்ஸைப் பயன்படுத்து</string>
     <string name="test_launch">சோதனைத் தொடக்கம்</string>
-    <string name="lab_getting">TwinnDroid Lab பெறப்படுகிறது</string>
-    <string name="lab_downloading">TwinnDroid Lab பதிவிறக்கப்படுகிறது…</string>
+    <string name="lab_getting">Mikage Lab பெறப்படுகிறது</string>
+    <string name="lab_downloading">Mikage Lab பதிவிறக்கப்படுகிறது…</string>
     <string name="lab_err_install">Lab-ஐ Android-ஆல் நிறுவ முடியவில்லை.</string>
     <string name="lab_looking">சமீபத்திய Lab தேடப்படுகிறது…</string>
     <string name="lab_not_attached">Lab இன்னும் சமீபத்திய வெளியீட்டில் இணைக்கப்படவில்லை.</string>
     <string name="lab_err_signer">பதிவிறக்கம் Lab-இன் விசையால் கையொப்பமிடப்படவில்லை, அதனால் நிறுவப்படவில்லை.</string>
-    <string name="lab_err_unreadable">பதிவிறக்கத்தை TwinnDroid Lab ஆகப் படிக்க முடியவில்லை.</string>
+    <string name="lab_err_unreadable">பதிவிறக்கத்தை Mikage Lab ஆகப் படிக்க முடியவில்லை.</string>
     <string name="lab_play_protect">Lab, Android-இன் பழைய பதிப்புக்காக உருவாக்கப்பட்டதால், Play Protect அதைப் பாதுகாப்பற்ற ஆப்ஸ் என்று சொல்லக்கூடும். மற்ற ஆப்ஸைத் தனக்குள் இயக்க Lab அப்படி இருக்க வேண்டும். நிறுவ, மேலும் விவரங்கள் என்பதையும் பிறகு பரவாயில்லை, நிறுவு என்பதையும் தட்டவும்.</string>
     <string name="hints_got_it">புரிந்தது</string>
     <string name="hints_skip">குறிப்புகளைத் தவிர்</string>
@@ -557,7 +557,7 @@
     <string name="hint_new_pick_more">இந்த ஃபோனில் நிறுவியுள்ள ஆப்பை குளோன் செய்யலாம், அல்லது மேலே உள்ள பொத்தானால் APK கோப்பிலிருந்து தொடங்கலாம். உருவாக்கப்படுவதற்கு முன் பெயரையும் ஐகானையும் மாற்றலாம்.</string>
     <string name="hint_editor_tamper_title">குளோன் கண்டறிதல்</string>
     <string name="hint_editor_tamper_body">இந்த ஆப் தான் குளோன் என்பதைக் கண்டுபிடித்து இயங்க மறுக்கலாம்.</string>
-    <string name="hint_editor_tamper_more">வங்கி ஆப்களும் சில கேம்களும் தங்களில் மாற்றம் செய்யப்பட்டதா என்று சரிபார்க்கும். குளோனாக இயங்கவில்லை என்றால், அதற்குப் பதிலாக அசலை சாண்ட்பாக்ஸ் அல்லது ஒரு ஸ்பேஸில் சேர்க்கவும், அல்லது TwinnDroid Lab-இல் முயற்சிக்கவும்.</string>
+    <string name="hint_editor_tamper_more">வங்கி ஆப்களும் சில கேம்களும் தங்களில் மாற்றம் செய்யப்பட்டதா என்று சரிபார்க்கும். குளோனாக இயங்கவில்லை என்றால், அதற்குப் பதிலாக அசலை சாண்ட்பாக்ஸ் அல்லது ஒரு ஸ்பேஸில் சேர்க்கவும், அல்லது Mikage Lab-இல் முயற்சிக்கவும்.</string>
     <string name="hint_editor_build_title">குளோனை உருவாக்கு</string>
     <string name="hint_editor_build_body">இது உங்கள் குளோனை உருவாக்கி நிறுவுகிறது.</string>
     <string name="hint_editor_build_more">ஆப்புக்குப் புதிய பேக்கேஜ் பெயரும் கையொப்பமும் கிடைக்கும், அதனால் அசலைத் தொடாது. எப்போது வேண்டுமானாலும் திரும்பி வந்து மாற்றி, மீண்டும் உருவாக்கலாம்.</string>
@@ -600,7 +600,7 @@
     <string name="whats_new_full">முழு மாற்றப் பதிவு</string>
     <string-array name="whats_new_latest">
         <item>இலகுவான ஸ்பேஸ்கள்: புதிய ஸ்பேஸ்களில் YouTube, கேமரா, கேலரி போன்ற ஒவ்வொரு உள்ளமைந்த ஆப்ஸின் நகலும் இனி வராது. பழைய ஸ்பேஸ்களுக்கு, ஸ்பேஸின் மெனுவில் கூடுதல் ஆப்ஸை அகற்று என்பதைப் பயன்படுத்தவும்.</item>
-        <item>புதுப்பிப்பு அறிவிப்பு: TwinnDroid தானே புதுப்பிப்புகளைப் பதிவிறக்க அமைக்கப்படவில்லை என்றால், புதிய பதிப்பு வரும்போது ஒரு அறிவிப்பை அனுப்பும்.</item>
+        <item>புதுப்பிப்பு அறிவிப்பு: Mikage தானே புதுப்பிப்புகளைப் பதிவிறக்க அமைக்கப்படவில்லை என்றால், புதிய பதிப்பு வரும்போது ஒரு அறிவிப்பை அனுப்பும்.</item>
         <item>ஆப்ஸைச் சேர் பட்டியல்: சாண்ட்பாக்ஸில் இப்போது ஒரு பகுதியில் மட்டுமல்ல, எங்கிருந்தும் ஸ்க்ரோல் ஆகும்.</item>
         <item>குளோன் புதுப்பிப்பு அறிவிப்புகள் இப்போது உங்கள் மொழியில் உள்ளன.</item>
     </string-array>
@@ -609,10 +609,10 @@
         <item>ஸ்பேஸ் ஆப்களுக்கான குறுக்குவழிகள்: ஆப்பின் மெனுவிலிருந்து சேர்க்கலாம், அல்லது உங்கள் லாஞ்சரில் சாண்ட்பாக்ஸ் ஆப் என்பதன் கீழிருந்து.</item>
         <item>ஸ்பேஸ்களுக்கு மேலும்: எடிட்டரிலிருந்து அசல் ஆப்பை ஒரு ஸ்பேஸில் நிறுவலாம், ஒரு ஸ்பேஸை மறுதொடக்கம் வரை இடைநிறுத்தலாம்.</item>
         <item>சிக்கலைப் புகாரளி: அமைப்புகள் → உதவி மற்றும் கருத்து, உங்கள் ஆப், பதிப்பு மற்றும் ஃபோன் ஏற்கனவே நிரப்பப்பட்ட GitHub படிவத்தைத் திறக்கும். GitHub-இல் நீங்கள் சமர்ப்பிக்கும் வரை எதுவும் அனுப்பப்படாது.</item>
-        <item>ஆப்புக்குள் புதுப்பிப்புகள்: இயல்பாக அணைந்திருக்கும். அமைப்புகள் → புதுப்பிப்புகள் இல் இயக்கினால் TwinnDroid அதிகாரப்பூர்வ புதுப்பிப்பைப் பதிவிறக்கி, அது என் விசையால் கையொப்பமிடப்பட்டதா என்று சரிபார்த்து, பிறகு Android உங்களிடம் கேட்கும்.</item>
+        <item>ஆப்புக்குள் புதுப்பிப்புகள்: இயல்பாக அணைந்திருக்கும். அமைப்புகள் → புதுப்பிப்புகள் இல் இயக்கினால் Mikage அதிகாரப்பூர்வ புதுப்பிப்பைப் பதிவிறக்கி, அது என் விசையால் கையொப்பமிடப்பட்டதா என்று சரிபார்த்து, பிறகு Android உங்களிடம் கேட்கும்.</item>
         <item>ஆப்பிலேயே Lab பெறு: ஆப்புக்குள் புதுப்பிப்புகளின் அதே சுவிட்சைப் பயன்படுத்தும், மேலும் Android-இன் நிறுவி திறக்கும் முன் Lab-இன் சொந்த விசையைச் சரிபார்க்கும்.</item>
         <item>ஏன் தொடங்கவில்லை? இது ஒரு குளோனின் மெனுவிலும், உருவாக்கத்திற்குப் பிறகு சோதனைத் தொடக்கத்திலும் உள்ளது. இது குளோனை சில வினாடிகள் இயக்கி, அது ஏன் மூடப்பட்டது என்பதை எளிய சொற்களில் சொல்லும்.</item>
-        <item>TwinnDroid Lab: ஒரு சோதனை துணை ஆப் மற்றும் தனிப் பதிவிறக்கம், Lab-இல் திற இணைப்புடன்.</item>
+        <item>Mikage Lab: ஒரு சோதனை துணை ஆப் மற்றும் தனிப் பதிவிறக்கம், Lab-இல் திற இணைப்புடன்.</item>
         <item>முதல்முறை குறிப்புகள்: புதிய நிறுவலில் ஒவ்வொரு திரையிலும் ஒருமுறை தோன்றும். எப்போது வேண்டுமானாலும் தவிர்க்கலாம், அமைப்புகள் → உதவி மற்றும் கருத்து → குறிப்புகளை மீண்டும் காட்டு மூலம் திரும்பப் பெறலாம்.</item>
         <item>தொடக்க அனிமேஷன்: உங்கள் தீம் நிறங்களில் ஒரு சிறிய அறிமுகம். தோற்றம் பகுதியிலோ முதன்மை அமைப்புகள் திரையிலோ முடக்கம், வேகம் அல்லது இயல்புநிலை எனத் தேர்ந்தெடுக்கவும்.</item>
         <item>புதியவை என்ன: இந்தப் பட்டியல், அமைப்புகளிலேயே.</item>

@@ -1,5 +1,5 @@
 name: Bug report
-description: Something in TwinnDroid isn't working
+description: Something in Mikage isn't working
 title: "[Bug]: "
 labels: ["bug"]
 body:
@@ -20,9 +20,9 @@ body:
       label: Steps to reproduce
       description: What did you tap, in order?
   - type: input
-    id: twinndroid-version
+    id: mikage-version
     attributes:
-      label: TwinnDroid version
+      label: Mikage version
   - type: dropdown
     id: official-build
     attributes:

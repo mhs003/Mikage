@@ -1,5 +1,5 @@
 name: Suggestion
-description: An idea to make TwinnDroid better
+description: An idea to make Mikage better
 title: "[Suggestion]: "
 labels: ["enhancement"]
 body:
@@ -7,6 +7,6 @@ body:
     id: description
     attributes:
       label: Your idea
-      description: What would you like TwinnDroid to do?
+      description: What would you like Mikage to do?
     validations:
       required: true

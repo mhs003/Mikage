@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!-- English source strings. Translations live in values-*/strings.xml. -->
 <resources>
-    <string name="app_name" translatable="false">TwinnDroid</string>
+    <string name="app_name" translatable="false">Mikage</string>
     <string name="channel_updates">Clone updates</string>
-    <string name="channel_app_updates">TwinnDroid updates</string>
-    <string name="update_notice_title">TwinnDroid %1$s is out</string>
+    <string name="channel_app_updates">Mikage updates</string>
+    <string name="update_notice_title">Mikage %1$s is out</string>
     <string name="update_notice_text">Tap to see what\'s new and update.</string>
     <string name="clone_update_one">Clone update available</string>
     <string name="clone_update_many">Clone updates available: %1$d</string>
@@ -34,52 +34,52 @@
     <string name="tap_to_return">Tap anywhere to return</string>
     <string name="credit_made_by">Made by</string>
     <string name="update_title">Update available</string>
-    <string name="update_versions">TwinnDroid %1$s is out. You have %2$s.</string>
+    <string name="update_versions">Mikage %1$s is out. You have %2$s.</string>
     <string name="update_now">Update now</string>
     <string name="update_dismiss">Dismiss</string>
-    <string name="update_in_app">Download and install updates in TwinnDroid</string>
+    <string name="update_in_app">Download and install updates in Mikage</string>
     <string name="update_in_app_desc">Skips the browser. The download is checked against the official signing key first. Also used for Get Lab.</string>
     <string name="update_downloading">Downloading the update…</string>
     <string name="update_checking">Checking the download…</string>
     <string name="update_installing">Handing it to Android…</string>
     <string name="update_open_page">Open release page</string>
     <string name="update_err_download">The download didn\'t finish.</string>
-    <string name="update_err_signer">The download isn\'t signed with the official TwinnDroid key, so it was not installed.</string>
+    <string name="update_err_signer">The download isn\'t signed with the official Mikage key, so it was not installed.</string>
     <string name="update_err_older">The download isn\'t newer than the version you have.</string>
-    <string name="update_err_unreadable">The download couldn\'t be read as a TwinnDroid update.</string>
+    <string name="update_err_unreadable">The download couldn\'t be read as a Mikage update.</string>
     <string name="update_err_install">Android couldn\'t install the update.</string>
     <string name="update_none">You\'re on the latest version.</string>
     <string name="settings">Settings</string>
     <string name="language">Language</string>
-    <string name="language_desc">Choose the language TwinnDroid uses. Clones aren\'t affected.</string>
+    <string name="language_desc">Choose the language Mikage uses. Clones aren\'t affected.</string>
     <string name="language_system">System default</string>
     <string name="language_hint">Some translations may be imperfect. Fixes are welcome on GitHub.</string>
     <string name="appearance">Appearance</string>
-    <string name="appearance_desc">Themes, custom colours, text size and the TwinnDroid app icon.</string>
+    <string name="appearance_desc">Themes, custom colours, text size and the Mikage app icon.</string>
     <string name="appearance_open">Open appearance settings</string>
     <string name="shizuku_title">Shizuku (optional)</string>
     <string name="shizuku_ready">✓ Ready — clones install without a confirmation dialog.</string>
-    <string name="shizuku_unauthorized">Shizuku is running but TwinnDroid isn\'t authorized yet.</string>
+    <string name="shizuku_unauthorized">Shizuku is running but Mikage isn\'t authorized yet.</string>
     <string name="shizuku_not_running">Not running. Install Shizuku and start it with Wireless debugging (no root needed) for prompt-free installs and background auto-updates.</string>
-    <string name="shizuku_authorize">Authorize TwinnDroid</string>
+    <string name="shizuku_authorize">Authorize Mikage</string>
     <string name="shizuku_get">Get Shizuku</string>
     <string name="shizuku_use">Use Shizuku for installs</string>
     <string name="shizuku_use_desc">Falls back to Android\'s installer when unavailable.</string>
     <string name="updates">Updates</string>
-    <string name="updates_desc">TwinnDroid checks every few hours whether the original of a clone was updated, and notifies you. Rebuilding keeps the clone\'s data and login because it\'s signed with the same key.</string>
+    <string name="updates_desc">Mikage checks every few hours whether the original of a clone was updated, and notifies you. Rebuilding keeps the clone\'s data and login because it\'s signed with the same key.</string>
     <string name="auto_update">Auto-update in background</string>
     <string name="auto_update_desc">Rebuilds and installs silently. Requires Shizuku.</string>
-    <string name="check_app_updates">Check for TwinnDroid updates</string>
+    <string name="check_app_updates">Check for Mikage updates</string>
     <string name="check_app_updates_desc">Asks GitHub for a new release when the app starts.</string>
     <string name="check_now">Check now</string>
     <string name="signing_key">Signing key</string>
-    <string name="signing_key_desc">All clones are signed with this key. Back it up — after reinstalling TwinnDroid you need the same key to update existing clones.</string>
+    <string name="signing_key_desc">All clones are signed with this key. Back it up — after reinstalling Mikage you need the same key to update existing clones.</string>
     <string name="export">Export</string>
     <string name="import_">Import</string>
     <string name="export_failed">Export failed: %1$s</string>
-    <string name="key_invalid">Not a valid TwinnDroid key: %1$s</string>
+    <string name="key_invalid">Not a valid Mikage key: %1$s</string>
     <string name="backup_title">Backup &amp; restore</string>
-    <string name="backup_desc">Saves your clone list, signing key, imported APKs, icons and settings to one file. Restore it after reinstalling TwinnDroid or on a new phone and your clones keep updating.</string>
+    <string name="backup_desc">Saves your clone list, signing key, imported APKs, icons and settings to one file. Restore it after reinstalling Mikage or on a new phone and your clones keep updating.</string>
     <string name="back_up">Back up</string>
     <string name="restore">Restore</string>
     <string name="backup_saved">Backup saved.</string>
@@ -87,18 +87,18 @@
     <string name="backup_restored">Backup restored. Your clones are back.</string>
     <string name="restore_failed">Restore failed: %1$s</string>
     <string name="about">About</string>
-    <string name="about_desc">Clones are real, separately installed apps: TwinnDroid renames the package, provider authorities and custom permissions inside the APK, applies your name/icon/permission tweaks, then re-signs it. Nothing runs inside TwinnDroid and no root is needed.</string>
+    <string name="about_desc">Clones are real, separately installed apps: Mikage renames the package, provider authorities and custom permissions inside the APK, applies your name/icon/permission tweaks, then re-signs it. Nothing runs inside Mikage and no root is needed.</string>
     <string name="official_build">Official build</string>
     <string name="unofficial_build">Unofficial build</string>
     <string name="unofficial_build_desc">This copy isn\'t signed with the official release key, so it didn\'t come from the official GitHub releases. It may be modified.</string>
     <string name="access_all_files">All files access</string>
     <string name="access_install_apps">Install unknown apps</string>
     <string name="access_overlay">Display over other apps</string>
-    <string name="install_perm_title">TwinnDroid needs permission to install apps</string>
+    <string name="install_perm_title">Mikage needs permission to install apps</string>
     <string name="install_perm_desc">Allow it once, or set up Shizuku in Settings for prompt-free installs.</string>
     <string name="remove_clone_title">Remove %1$s?</string>
-    <string name="remove_clone_installed">This removes it from TwinnDroid only. The installed clone stays on your device; uninstall it separately if you want it gone.</string>
-    <string name="remove_clone_desc">This removes the clone settings from TwinnDroid.</string>
+    <string name="remove_clone_installed">This removes it from Mikage only. The installed clone stays on your device; uninstall it separately if you want it gone.</string>
+    <string name="remove_clone_desc">This removes the clone settings from Mikage.</string>
     <string name="empty_title">No clones yet</string>
     <string name="empty_desc">Make a second copy of an app with its own login, name and icon.</string>
     <string name="empty_button">Make your first clone</string>
@@ -124,7 +124,7 @@
     <string name="allowed">Allowed</string>
     <string name="not_allowed">Not allowed yet</string>
     <string name="open_settings">Open settings</string>
-    <string name="access_sheet_tip">Tip: with Shizuku authorized in Settings, TwinnDroid can grant these in one tap.</string>
+    <string name="access_sheet_tip">Tip: with Shizuku authorized in Settings, Mikage can grant these in one tap.</string>
     <string name="err_package_invalid">Not a valid package name</string>
     <string name="err_package_same">Must differ from the original package</string>
     <string name="err_package_used">Another clone already uses this package</string>
@@ -159,7 +159,7 @@
     <string name="advanced">Advanced</string>
     <string name="debuggable">Debuggable</string>
     <string name="debuggable_desc">Lets you inspect the clone with adb / Android Studio.</string>
-    <string name="resign_note">Clones are re-signed with TwinnDroid\'s key. Apps that check their own signature or use Play Integrity (most banking apps, some games, Google Sign-In tied to the original) may refuse to log in.</string>
+    <string name="resign_note">Clones are re-signed with Mikage\'s key. Apps that check their own signature or use Play Integrity (most banking apps, some games, Google Sign-In tied to the original) may refuse to log in.</string>
     <string name="style">Style</string>
     <string name="badge_colour">Badge colour</string>
     <string name="badge_text">Badge text (up to 2 characters)</string>
@@ -195,7 +195,7 @@
     <string name="fmt_apkm" translatable="false">APKM</string>
     <string name="fmt_apk_desc">Single installable file. Only for apps without split APKs.</string>
     <string name="fmt_merged_desc">Splits combined into one installable APK. Re-signed, so it can\'t update the original.</string>
-    <string name="fmt_apks_desc">Original split set. Install with SAI or TwinnDroid.</string>
+    <string name="fmt_apks_desc">Original split set. Install with SAI or Mikage.</string>
     <string name="fmt_xapk_desc">APKPure-style bundle with app info and icon.</string>
     <string name="fmt_apkm_desc">APKMirror-style bundle (unencrypted).</string>
     <string name="fmt_apk_split_warning">This app uses split APKs, so a single .apk won\'t install. Choose Merged APK instead.</string>
@@ -219,7 +219,7 @@
     <string name="material_you_desc">Use colours from your wallpaper</string>
     <string name="presets">Presets</string>
     <string name="match_icon">Match app icon</string>
-    <string name="match_icon_desc">Switch TwinnDroid\'s own icon along with the preset</string>
+    <string name="match_icon_desc">Switch Mikage\'s own icon along with the preset</string>
     <string name="bg_effects">Background &amp; effects</string>
     <string name="bg_animation">Background animation</string>
     <string name="home_header">Home header</string>
@@ -238,16 +238,16 @@
     <string name="text_size">Text size</string>
     <string name="text_size_hint">%1$d%% of your system text size</string>
     <string name="app_icon">App icon</string>
-    <string name="app_icon_desc">Choose the TwinnDroid icon shown in your app drawer.</string>
+    <string name="app_icon_desc">Choose the Mikage icon shown in your app drawer.</string>
     <string name="own_image">Your own image</string>
-    <string name="own_image_desc">Android doesn\'t let apps swap their real icon for any picture, so TwinnDroid adds a home-screen shortcut with your image and name instead.</string>
+    <string name="own_image_desc">Android doesn\'t let apps swap their real icon for any picture, so Mikage adds a home-screen shortcut with your image and name instead.</string>
     <string name="choose_image_short">Choose image</string>
     <string name="change_image">Change image</string>
     <string name="shortcut_unsupported">Your launcher doesn\'t support adding shortcuts.</string>
     <string name="add_home">Add to home screen</string>
     <string name="switch_icon_title">Switch to %1$s icon?</string>
-    <string name="switch_icon_desc">The new icon is applied when you leave TwinnDroid. A TwinnDroid shortcut on your home screen may disappear; add it again from the app drawer.</string>
-    <string name="bg_desc">The animation that plays behind TwinnDroid\'s screens. It pauses whenever TwinnDroid isn\'t on screen.</string>
+    <string name="switch_icon_desc">The new icon is applied when you leave Mikage. A Mikage shortcut on your home screen may disappear; add it again from the app drawer.</string>
+    <string name="bg_desc">The animation that plays behind Mikage\'s screens. It pauses whenever Mikage isn\'t on screen.</string>
     <string name="inspired_morphe">Inspired by Morphe Patcher.</string>
     <string name="preview_bg">Preview background</string>
     <string name="parallax_desc">The background shifts gently when you tilt your phone</string>
@@ -309,8 +309,8 @@
     <string name="tab_sandbox">Sandbox</string>
     <string name="sandbox_title">Sandbox</string>
     <string name="sandbox_subtitle">A separate space on your phone, kept apart by Android itself.</string>
-    <string name="sandbox_admin_desc">Lets TwinnDroid create and manage its sandbox work profile. It has no control over the rest of your phone.</string>
-    <string name="sandbox_profile_name" translatable="false">TwinnDroid Sandbox</string>
+    <string name="sandbox_admin_desc">Lets Mikage create and manage its sandbox work profile. It has no control over the rest of your phone.</string>
+    <string name="sandbox_profile_name" translatable="false">Mikage Sandbox</string>
     <string name="sandbox_setup_title">Create your sandbox</string>
     <string name="sandbox_setup_desc">Apps in the sandbox get their own storage, accounts and contacts, and can\'t see the rest of your phone. You can add any app without changing it, even ones that can\'t be cloned, plus as many clones as you like of apps that allow it. Android will walk you through a short setup.</string>
     <string name="sandbox_setup_button">Create sandbox</string>
@@ -363,7 +363,7 @@
     <string name="perm_nearby">Nearby devices</string>
     <string name="perm_sensors">Body and activity sensors</string>
     <string name="sandbox_auto_freeze">Auto-freeze</string>
-    <string name="sandbox_auto_freeze_desc">Freezes this app when your screen locks. Opening it from TwinnDroid or a shortcut wakes it again.</string>
+    <string name="sandbox_auto_freeze_desc">Freezes this app when your screen locks. Opening it from Mikage or a shortcut wakes it again.</string>
     <string name="sandbox_auto_freeze_running">Waiting to freeze sandbox apps when you lock your phone</string>
     <string name="sandbox_skip_playing">Skip while audio plays</string>
     <string name="sandbox_skip_playing_desc">Keeps auto-freeze apps awake on a locked phone while something is playing.</string>
@@ -372,7 +372,7 @@
     <string name="sandbox_shortcut">Add shortcut</string>
     <string name="sandbox_send_files">Send files in</string>
     <string name="sandbox_bring_files">Bring files out</string>
-    <string name="sandbox_files_saved">Saved to Download/TwinnDroid in the sandbox.</string>
+    <string name="sandbox_files_saved">Saved to Download/Mikage in the sandbox.</string>
     <string name="sandbox_payment">NFC payment stub</string>
     <string name="sandbox_payment_desc">Makes the contactless payments setting appear, so payment apps in the sandbox can use NFC.</string>
     <string name="chip_in_sandbox">In sandbox</string>
@@ -381,7 +381,7 @@
     <string name="cell_normal">Normal clone</string>
     <string name="cell_outside">Installed next to your other apps</string>
     <string name="cell_in_sandbox">Install in the sandbox</string>
-    <string name="cell_in_sandbox_desc">Runs inside TwinnDroid\'s work profile, apart from the rest of your phone.</string>
+    <string name="cell_in_sandbox_desc">Runs inside Mikage\'s work profile, apart from the rest of your phone.</string>
     <string name="cell_sandbox_missing">Create the sandbox first, from the Sandbox tab.</string>
     <string name="cell_harden">Harden this clone</string>
     <string name="cell_harden_desc">Walls this copy off from other apps, including your other clones. Android enforces it, so the app can\'t get around it.</string>
@@ -404,7 +404,7 @@
     <string name="cell_reinstall_warning">Changing the signing key, or moving a clone in or out of the sandbox, needs a fresh install. Uninstall the old copy first; its data can\'t come with it.</string>
     <string name="tamper_try_sandbox">Try the Sandbox tab instead: it runs the original app unchanged, as a second copy.</string>
     <string name="sandbox_no_answer">The sandbox didn\'t answer. Make sure work apps are on, then try again.</string>
-    <string name="sandbox_files_out">Saved to Download/TwinnDroid on your phone.</string>
+    <string name="sandbox_files_out">Saved to Download/Mikage on your phone.</string>
     <string name="sandbox_install_blocked">The sandbox needs permission to install apps. Turn on \"Allow from this source\" for it, then try again.</string>
     <string name="tamper_add_to_sandbox">Add original to sandbox</string>
     <string name="cell_tamper_note">Hardening won\'t fix this app. It rejects any changed copy, and a clone is always a changed copy. Go back and tap Add original to sandbox.</string>
@@ -433,8 +433,8 @@
     <string name="sandbox_add_title">Add to the sandbox</string>
     <string name="sandbox_add_app_desc">An unchanged copy of an app you already have</string>
     <string name="sandbox_add_apk_desc">.apk, .apks, .xapk or .apkm file</string>
-    <string name="sandbox_send_files_desc">Copies files into Download/TwinnDroid in the sandbox</string>
-    <string name="sandbox_bring_files_desc">Copies files from the sandbox into your Download/TwinnDroid</string>
+    <string name="sandbox_send_files_desc">Copies files into Download/Mikage in the sandbox</string>
+    <string name="sandbox_bring_files_desc">Copies files from the sandbox into your Download/Mikage</string>
     <string name="spaces_new">New space</string>
     <string name="spaces_default_name">Space %1$d</string>
     <string name="spaces_create">Create</string>
@@ -464,34 +464,34 @@
         <item quantity="one">Recreate %1$d space?</item>
         <item quantity="other">Recreate %1$d spaces?</item>
     </plurals>
-    <string name="spaces_restore_desc">This backup listed spaces. TwinnDroid can make them again and add the apps that are installed on this phone. Their data and logins aren\'t in the backup, so they start fresh. Needs Shizuku.</string>
+    <string name="spaces_restore_desc">This backup listed spaces. Mikage can make them again and add the apps that are installed on this phone. Their data and logins aren\'t in the backup, so they start fresh. Needs Shizuku.</string>
     <string name="spaces_restore_skipped">Left out because they\'re not installed here: %1$s</string>
     <plurals name="spaces_restored">
         <item quantity="one">Recreated %1$d space.</item>
         <item quantity="other">Recreated %1$d spaces.</item>
     </plurals>
     <string name="spaces_recreate">Recreate</string>
-    <string name="lab_title">TwinnDroid Lab (experimental)</string>
+    <string name="lab_title">Mikage Lab (experimental)</string>
     <string name="lab_desc">A separate app that runs apps inside itself, with no limit on how many. It doesn\'t keep them apart: apps in Lab can read each other\'s data, so don\'t put anything sensitive in it. For real separation, use the sandbox or spaces.</string>
     <string name="lab_open">Open Lab</string>
     <string name="lab_get">Get Lab</string>
     <string name="lab_open_app">Open in Lab</string>
-    <string name="lab_getting">Getting TwinnDroid Lab</string>
-    <string name="lab_downloading">Downloading TwinnDroid Lab…</string>
+    <string name="lab_getting">Getting Mikage Lab</string>
+    <string name="lab_downloading">Downloading Mikage Lab…</string>
     <string name="lab_err_install">Android couldn\'t install Lab.</string>
     <string name="lab_looking">Looking for the latest Lab…</string>
     <string name="lab_not_attached">Lab isn\'t attached to the latest release yet.</string>
     <string name="lab_err_signer">The download isn\'t signed with Lab\'s key, so it was not installed.</string>
-    <string name="lab_err_unreadable">The download couldn\'t be read as TwinnDroid Lab.</string>
+    <string name="lab_err_unreadable">The download couldn\'t be read as Mikage Lab.</string>
     <string name="lab_play_protect">Play Protect will probably call Lab an unsafe app, because it\'s built for an older version of Android. Lab has to be, to run other apps inside itself. To install it, tap More details, then Install anyway.</string>
 
     <string name="help_feedback">Help and feedback</string>
     <string name="help_feedback_desc">Found a bug, have an idea, or an app that won\'t work? Tell me about it on GitHub.</string>
     <string name="report_title">Report an issue</string>
     <string name="report_bug">Bug report</string>
-    <string name="report_bug_desc">Something in TwinnDroid isn\'t working right.</string>
+    <string name="report_bug_desc">Something in Mikage isn\'t working right.</string>
     <string name="report_suggestion">Suggestion</string>
-    <string name="report_suggestion_desc">An idea to make TwinnDroid better.</string>
+    <string name="report_suggestion_desc">An idea to make Mikage better.</string>
     <string name="report_app">App won\'t clone or run</string>
     <string name="report_app_desc">A specific app fails as a clone, in the sandbox or in a space.</string>
     <string name="report_send">Send</string>
@@ -514,7 +514,7 @@
     <string name="report_field_tamper">Tamper scan result</string>
     <string name="report_field_problem">What goes wrong?</string>
     <string name="report_field_tried">Where did you try it?</string>
-    <string name="report_field_version">TwinnDroid version</string>
+    <string name="report_field_version">Mikage version</string>
     <string name="report_field_official">Is this the official build?</string>
     <string name="report_field_android">Android version</string>
     <string name="report_field_phone">Phone model</string>
@@ -550,7 +550,7 @@
     <string name="hint_new_pick_more">You can clone an app that\'s installed on this phone, or start from an APK file with the button at the top. Next you can change the name and icon before it gets built.</string>
     <string name="hint_editor_tamper_title">Clone detection</string>
     <string name="hint_editor_tamper_body">This app may notice it\'s a clone and refuse to run.</string>
-    <string name="hint_editor_tamper_more">Banking apps and some games check whether they\'ve been changed. If it won\'t run as a clone, add the original to the Sandbox or a space instead, or try it in TwinnDroid Lab.</string>
+    <string name="hint_editor_tamper_more">Banking apps and some games check whether they\'ve been changed. If it won\'t run as a clone, add the original to the Sandbox or a space instead, or try it in Mikage Lab.</string>
     <string name="hint_editor_build_title">Build the clone</string>
     <string name="hint_editor_build_body">This builds your clone and installs it.</string>
     <string name="hint_editor_build_more">The app gets a new package name and signature, so it won\'t touch the original. You can come back and change things any time, then build again.</string>
@@ -621,7 +621,7 @@
     <string name="whats_new_base_version" translatable="false">3.0.0</string>
     <string-array name="whats_new_latest">
         <item>Leaner spaces: new spaces no longer come with a copy of every built-in app, like YouTube, Camera and Gallery. For older spaces, use Remove extra apps in the space\'s menu.</item>
-        <item>Update ping: if TwinnDroid isn\'t set to download updates itself, it sends one notification when a new version is out.</item>
+        <item>Update ping: if Mikage isn\'t set to download updates itself, it sends one notification when a new version is out.</item>
         <item>Add app list: in the sandbox it now scrolls from anywhere on it, not just one part.</item>
         <item>Clone update notifications are now in your language.</item>
     </string-array>
@@ -630,10 +630,10 @@
         <item>Shortcuts to space apps: add one from the app\'s menu, or from your launcher under Sandbox app.</item>
         <item>More for spaces: install the original app into a space from the editor, and pause a space until restart.</item>
         <item>Report an issue: Settings → Help and feedback opens a GitHub form already filled in with your app, version and phone. Nothing is sent until you submit it on GitHub.</item>
-        <item>In-app updates: off by default. Turn it on in Settings → Updates and TwinnDroid downloads the official update, checks it\'s signed with my key, then Android asks you.</item>
+        <item>In-app updates: off by default. Turn it on in Settings → Updates and Mikage downloads the official update, checks it\'s signed with my key, then Android asks you.</item>
         <item>Get Lab in the app: uses the same switch as in-app updates, and checks Lab\'s own key before Android\'s installer opens.</item>
         <item>Why won\'t it start? It\'s in a clone\'s menu, and on Test launch after a build. It runs the clone for a few seconds and tells you in plain words why it closed.</item>
-        <item>TwinnDroid Lab: an experimental companion app and a separate download, with an Open in Lab link.</item>
+        <item>Mikage Lab: an experimental companion app and a separate download, with an Open in Lab link.</item>
         <item>First-time hints: shown once per screen on a fresh install. Skip them any time, and bring them back from Settings → Help and feedback → Show hints again.</item>
         <item>Opening animation: a short intro in your theme colours. Pick Off, Fast or Default in Appearance or on the main Settings screen.</item>
         <item>What\'s new: this list, right here in Settings.</item>

@@ -2,8 +2,8 @@
 <!-- Telugu translation. -->
 <resources>
     <string name="channel_updates">క్లోన్ అప్‌డేట్‌లు</string>
-    <string name="channel_app_updates">TwinnDroid అప్‌డేట్‌లు</string>
-    <string name="update_notice_title">TwinnDroid %1$s వచ్చింది</string>
+    <string name="channel_app_updates">Mikage అప్‌డేట్‌లు</string>
+    <string name="update_notice_title">Mikage %1$s వచ్చింది</string>
     <string name="update_notice_text">కొత్తవి చూసి అప్‌డేట్ చేయడానికి నొక్కండి.</string>
     <string name="clone_update_one">క్లోన్ అప్‌డేట్ అందుబాటులో ఉంది</string>
     <string name="clone_update_many">అందుబాటులో ఉన్న క్లోన్ అప్‌డేట్‌లు: %1$d</string>
@@ -33,41 +33,41 @@
     <string name="tap_to_return">తిరిగి వెళ్లడానికి ఎక్కడైనా ట్యాప్ చేయండి</string>
     <string name="credit_made_by">రూపొందించినవారు</string>
     <string name="update_title">అప్‌డేట్ అందుబాటులో ఉంది</string>
-    <string name="update_versions">TwinnDroid %1$s విడుదలైంది. మీ దగ్గర %2$s ఉంది.</string>
+    <string name="update_versions">Mikage %1$s విడుదలైంది. మీ దగ్గర %2$s ఉంది.</string>
     <string name="update_now">ఇప్పుడే అప్‌డేట్ చేయి</string>
     <string name="update_dismiss">మూసివేయి</string>
     <string name="update_none">మీరు తాజా వెర్షన్‌లో ఉన్నారు.</string>
     <string name="settings">సెట్టింగ్‌లు</string>
     <string name="language">భాష</string>
-    <string name="language_desc">TwinnDroid భాషను ఎంచుకోండి. క్లోన్‌లపై దీని ప్రభావం ఉండదు.</string>
+    <string name="language_desc">Mikage భాషను ఎంచుకోండి. క్లోన్‌లపై దీని ప్రభావం ఉండదు.</string>
     <string name="language_system">సిస్టమ్ డిఫాల్ట్</string>
     <string name="language_hint">కొన్ని అనువాదాలు పూర్తిగా సరిగ్గా ఉండకపోవచ్చు. GitHub లో సవరణలకు స్వాగతం.</string>
     <string name="appearance">రూపం</string>
-    <string name="appearance_desc">థీమ్‌లు, అనుకూల రంగులు, టెక్స్ట్ పరిమాణం మరియు TwinnDroid యాప్ ఐకాన్.</string>
+    <string name="appearance_desc">థీమ్‌లు, అనుకూల రంగులు, టెక్స్ట్ పరిమాణం మరియు Mikage యాప్ ఐకాన్.</string>
     <string name="appearance_open">రూపం సెట్టింగ్‌లు తెరువు</string>
     <string name="shizuku_title">Shizuku (ఐచ్ఛికం)</string>
     <string name="shizuku_ready">✓ సిద్ధం — క్లోన్‌లు నిర్ధారణ డైలాగ్ లేకుండా ఇన్‌స్టాల్ అవుతాయి.</string>
-    <string name="shizuku_unauthorized">Shizuku రన్ అవుతోంది, కానీ TwinnDroid కి ఇంకా అనుమతి లేదు.</string>
+    <string name="shizuku_unauthorized">Shizuku రన్ అవుతోంది, కానీ Mikage కి ఇంకా అనుమతి లేదు.</string>
     <string name="shizuku_not_running">రన్ అవ్వడం లేదు. అడగకుండా ఇన్‌స్టాల్ మరియు బ్యాక్‌గ్రౌండ్ ఆటో-అప్‌డేట్ కోసం Shizuku ఇన్‌స్టాల్ చేసి వైర్‌లెస్ డీబగ్గింగ్‌తో ప్రారంభించండి (రూట్ అవసరం లేదు).</string>
-    <string name="shizuku_authorize">TwinnDroid కి అనుమతి ఇవ్వు</string>
+    <string name="shizuku_authorize">Mikage కి అనుమతి ఇవ్వు</string>
     <string name="shizuku_get">Shizuku పొందు</string>
     <string name="shizuku_use">ఇన్‌స్టాల్‌కు Shizuku వాడు</string>
     <string name="shizuku_use_desc">అందుబాటులో లేకపోతే Android ఇన్‌స్టాలర్ వాడబడుతుంది.</string>
     <string name="updates">అప్‌డేట్‌లు</string>
-    <string name="updates_desc">TwinnDroid ప్రతి కొన్ని గంటలకు క్లోన్ యొక్క అసలు యాప్ అప్‌డేట్ అయిందో లేదో చూసి మీకు తెలియజేస్తుంది. మళ్లీ బిల్డ్ చేసినా క్లోన్ డేటా, లాగిన్ అలాగే ఉంటాయి, ఎందుకంటే అది అదే కీతో సైన్ అవుతుంది.</string>
+    <string name="updates_desc">Mikage ప్రతి కొన్ని గంటలకు క్లోన్ యొక్క అసలు యాప్ అప్‌డేట్ అయిందో లేదో చూసి మీకు తెలియజేస్తుంది. మళ్లీ బిల్డ్ చేసినా క్లోన్ డేటా, లాగిన్ అలాగే ఉంటాయి, ఎందుకంటే అది అదే కీతో సైన్ అవుతుంది.</string>
     <string name="auto_update">బ్యాక్‌గ్రౌండ్‌లో ఆటో-అప్‌డేట్</string>
     <string name="auto_update_desc">నిశ్శబ్దంగా మళ్లీ బిల్డ్ చేసి ఇన్‌స్టాల్ చేస్తుంది. Shizuku అవసరం.</string>
-    <string name="check_app_updates">TwinnDroid అప్‌డేట్‌లు చూడు</string>
+    <string name="check_app_updates">Mikage అప్‌డేట్‌లు చూడు</string>
     <string name="check_app_updates_desc">యాప్ తెరిచినప్పుడు GitHub లో కొత్త విడుదల కోసం చూస్తుంది.</string>
     <string name="check_now">ఇప్పుడే చూడు</string>
     <string name="signing_key">సైనింగ్ కీ</string>
-    <string name="signing_key_desc">అన్ని క్లోన్‌లు ఈ కీతో సైన్ అవుతాయి. దీన్ని బ్యాకప్ చేయండి — TwinnDroid మళ్లీ ఇన్‌స్టాల్ చేశాక ఉన్న క్లోన్‌లను అప్‌డేట్ చేయడానికి ఇదే కీ కావాలి.</string>
+    <string name="signing_key_desc">అన్ని క్లోన్‌లు ఈ కీతో సైన్ అవుతాయి. దీన్ని బ్యాకప్ చేయండి — Mikage మళ్లీ ఇన్‌స్టాల్ చేశాక ఉన్న క్లోన్‌లను అప్‌డేట్ చేయడానికి ఇదే కీ కావాలి.</string>
     <string name="export">ఎగుమతి</string>
     <string name="import_">దిగుమతి</string>
     <string name="export_failed">ఎగుమతి విఫలమైంది: %1$s</string>
-    <string name="key_invalid">చెల్లుబాటు అయ్యే TwinnDroid కీ కాదు: %1$s</string>
+    <string name="key_invalid">చెల్లుబాటు అయ్యే Mikage కీ కాదు: %1$s</string>
     <string name="backup_title">బ్యాకప్ &amp; పునరుద్ధరణ</string>
-    <string name="backup_desc">మీ క్లోన్ జాబితా, సైనింగ్ కీ, దిగుమతి చేసిన APK లు, ఐకాన్‌లు మరియు సెట్టింగ్‌లను ఒకే ఫైల్‌లో సేవ్ చేస్తుంది. TwinnDroid మళ్లీ ఇన్‌స్టాల్ చేశాక లేదా కొత్త ఫోన్‌లో దీన్ని పునరుద్ధరించండి, మీ క్లోన్‌లు అప్‌డేట్ అవుతూనే ఉంటాయి.</string>
+    <string name="backup_desc">మీ క్లోన్ జాబితా, సైనింగ్ కీ, దిగుమతి చేసిన APK లు, ఐకాన్‌లు మరియు సెట్టింగ్‌లను ఒకే ఫైల్‌లో సేవ్ చేస్తుంది. Mikage మళ్లీ ఇన్‌స్టాల్ చేశాక లేదా కొత్త ఫోన్‌లో దీన్ని పునరుద్ధరించండి, మీ క్లోన్‌లు అప్‌డేట్ అవుతూనే ఉంటాయి.</string>
     <string name="back_up">బ్యాకప్ చేయి</string>
     <string name="restore">పునరుద్ధరించు</string>
     <string name="backup_saved">బ్యాకప్ సేవ్ అయింది.</string>
@@ -75,18 +75,18 @@
     <string name="backup_restored">బ్యాకప్ పునరుద్ధరించబడింది. మీ క్లోన్‌లు తిరిగి వచ్చాయి.</string>
     <string name="restore_failed">పునరుద్ధరణ విఫలమైంది: %1$s</string>
     <string name="about">గురించి</string>
-    <string name="about_desc">క్లోన్‌లు విడిగా ఇన్‌స్టాల్ అయిన నిజమైన యాప్‌లు: TwinnDroid APK లోపల ప్యాకేజీ పేరు, ప్రొవైడర్ authority లు మరియు అనుకూల అనుమతుల పేర్లు మారుస్తుంది, మీ పేరు/ఐకాన్/అనుమతి మార్పులను వర్తింపజేసి, మళ్లీ సైన్ చేస్తుంది. TwinnDroid లోపల ఏదీ రన్ అవ్వదు, రూట్ అవసరం లేదు.</string>
+    <string name="about_desc">క్లోన్‌లు విడిగా ఇన్‌స్టాల్ అయిన నిజమైన యాప్‌లు: Mikage APK లోపల ప్యాకేజీ పేరు, ప్రొవైడర్ authority లు మరియు అనుకూల అనుమతుల పేర్లు మారుస్తుంది, మీ పేరు/ఐకాన్/అనుమతి మార్పులను వర్తింపజేసి, మళ్లీ సైన్ చేస్తుంది. Mikage లోపల ఏదీ రన్ అవ్వదు, రూట్ అవసరం లేదు.</string>
     <string name="official_build">అధికారిక బిల్డ్</string>
     <string name="unofficial_build">అనధికారిక బిల్డ్</string>
     <string name="unofficial_build_desc">ఈ కాపీ అధికారిక కీతో సైన్ కాలేదు, కాబట్టి ఇది GitHub అధికారిక విడుదలల నుండి రాలేదు. ఇది మార్చబడి ఉండవచ్చు.</string>
     <string name="access_all_files">అన్ని ఫైళ్లకు యాక్సెస్</string>
     <string name="access_install_apps">తెలియని యాప్‌లు ఇన్‌స్టాల్ చేయడం</string>
     <string name="access_overlay">ఇతర యాప్‌లపై చూపించడం</string>
-    <string name="install_perm_title">యాప్‌లు ఇన్‌స్టాల్ చేయడానికి TwinnDroid కి అనుమతి కావాలి</string>
+    <string name="install_perm_title">యాప్‌లు ఇన్‌స్టాల్ చేయడానికి Mikage కి అనుమతి కావాలి</string>
     <string name="install_perm_desc">ఒకసారి అనుమతించండి, లేదా అడగకుండా ఇన్‌స్టాల్ కోసం సెట్టింగ్‌లలో Shizuku సెటప్ చేయండి.</string>
     <string name="remove_clone_title">%1$s తీసివేయాలా?</string>
-    <string name="remove_clone_installed">ఇది TwinnDroid నుండి మాత్రమే తీసివేస్తుంది. ఇన్‌స్టాల్ అయిన క్లోన్ పరికరంలోనే ఉంటుంది; పూర్తిగా తీసేయాలంటే విడిగా అన్‌ఇన్‌స్టాల్ చేయండి.</string>
-    <string name="remove_clone_desc">ఇది TwinnDroid నుండి క్లోన్ సెట్టింగ్‌లను తీసివేస్తుంది.</string>
+    <string name="remove_clone_installed">ఇది Mikage నుండి మాత్రమే తీసివేస్తుంది. ఇన్‌స్టాల్ అయిన క్లోన్ పరికరంలోనే ఉంటుంది; పూర్తిగా తీసేయాలంటే విడిగా అన్‌ఇన్‌స్టాల్ చేయండి.</string>
+    <string name="remove_clone_desc">ఇది Mikage నుండి క్లోన్ సెట్టింగ్‌లను తీసివేస్తుంది.</string>
     <string name="empty_title">ఇంకా క్లోన్‌లు లేవు</string>
     <string name="empty_desc">సొంత లాగిన్, పేరు, ఐకాన్‌తో ఒక యాప్ రెండో కాపీని తయారు చేయండి.</string>
     <string name="empty_button">మొదటి క్లోన్ తయారు చేయి</string>
@@ -112,7 +112,7 @@
     <string name="allowed">అనుమతించబడింది</string>
     <string name="not_allowed">ఇంకా అనుమతించలేదు</string>
     <string name="open_settings">సెట్టింగ్‌లు తెరువు</string>
-    <string name="access_sheet_tip">చిట్కా: సెట్టింగ్‌లలో Shizuku కి అనుమతి ఉంటే TwinnDroid వీటిని ఒక్క ట్యాప్‌తో ఇవ్వగలదు.</string>
+    <string name="access_sheet_tip">చిట్కా: సెట్టింగ్‌లలో Shizuku కి అనుమతి ఉంటే Mikage వీటిని ఒక్క ట్యాప్‌తో ఇవ్వగలదు.</string>
     <string name="err_package_invalid">చెల్లుబాటు అయ్యే ప్యాకేజీ పేరు కాదు</string>
     <string name="err_package_same">అసలు ప్యాకేజీ కంటే భిన్నంగా ఉండాలి</string>
     <string name="err_package_used">మరో క్లోన్ ఇప్పటికే ఈ ప్యాకేజీని వాడుతోంది</string>
@@ -147,7 +147,7 @@
     <string name="advanced">అధునాతన</string>
     <string name="debuggable">డీబగ్ చేయదగినది</string>
     <string name="debuggable_desc">adb / Android Studio తో క్లోన్‌ను పరిశీలించడానికి అనుమతిస్తుంది.</string>
-    <string name="resign_note">క్లోన్‌లు TwinnDroid కీతో మళ్లీ సైన్ అవుతాయి. తమ సంతకాన్ని తనిఖీ చేసే లేదా Play Integrity వాడే యాప్‌లు (చాలా బ్యాంకింగ్ యాప్‌లు, కొన్ని గేమ్‌లు, అసలు యాప్‌కు కట్టిన Google సైన్-ఇన్) లాగిన్‌ను నిరాకరించవచ్చు.</string>
+    <string name="resign_note">క్లోన్‌లు Mikage కీతో మళ్లీ సైన్ అవుతాయి. తమ సంతకాన్ని తనిఖీ చేసే లేదా Play Integrity వాడే యాప్‌లు (చాలా బ్యాంకింగ్ యాప్‌లు, కొన్ని గేమ్‌లు, అసలు యాప్‌కు కట్టిన Google సైన్-ఇన్) లాగిన్‌ను నిరాకరించవచ్చు.</string>
     <string name="style">శైలి</string>
     <string name="badge_colour">బ్యాడ్జ్ రంగు</string>
     <string name="badge_text">బ్యాడ్జ్ టెక్స్ట్ (2 అక్షరాల వరకు)</string>
@@ -179,7 +179,7 @@
     <string name="fmt_merged">విలీనం</string>
     <string name="fmt_apk_desc">ఇన్‌స్టాల్ చేయగల ఒకే ఫైల్. split APK లు లేని యాప్‌లకు మాత్రమే.</string>
     <string name="fmt_merged_desc">split లు ఒకే ఇన్‌స్టాల్ చేయగల APK గా కలుపబడతాయి. మళ్లీ సైన్ అవుతుంది, కాబట్టి అసలు యాప్‌ను అప్‌డేట్ చేయలేదు.</string>
-    <string name="fmt_apks_desc">అసలు split సెట్. SAI లేదా TwinnDroid తో ఇన్‌స్టాల్ చేయండి.</string>
+    <string name="fmt_apks_desc">అసలు split సెట్. SAI లేదా Mikage తో ఇన్‌స్టాల్ చేయండి.</string>
     <string name="fmt_xapk_desc">యాప్ సమాచారం మరియు ఐకాన్‌తో APKPure-శైలి బండిల్.</string>
     <string name="fmt_apkm_desc">APKMirror-శైలి బండిల్ (ఎన్‌క్రిప్ట్ చేయనిది).</string>
     <string name="fmt_apk_split_warning">ఈ యాప్ split APK లు వాడుతుంది, కాబట్టి ఒక్క .apk ఇన్‌స్టాల్ అవ్వదు. బదులుగా విలీనం APK ఎంచుకోండి.</string>
@@ -202,7 +202,7 @@
     <string name="material_you_desc">మీ వాల్‌పేపర్ రంగులను వాడు</string>
     <string name="presets">ప్రీసెట్‌లు</string>
     <string name="match_icon">యాప్ ఐకాన్ సరిపోల్చు</string>
-    <string name="match_icon_desc">ప్రీసెట్‌తో పాటు TwinnDroid సొంత ఐకాన్‌నూ మారుస్తుంది</string>
+    <string name="match_icon_desc">ప్రీసెట్‌తో పాటు Mikage సొంత ఐకాన్‌నూ మారుస్తుంది</string>
     <string name="bg_effects">నేపథ్యం &amp; ఎఫెక్ట్‌లు</string>
     <string name="bg_animation">నేపథ్య యానిమేషన్</string>
     <string name="home_header">హోమ్ హెడర్</string>
@@ -221,16 +221,16 @@
     <string name="text_size">టెక్స్ట్ పరిమాణం</string>
     <string name="text_size_hint">సిస్టమ్ టెక్స్ట్ పరిమాణంలో %1$d%%</string>
     <string name="app_icon">యాప్ ఐకాన్</string>
-    <string name="app_icon_desc">యాప్ డ్రాయర్‌లో కనిపించే TwinnDroid ఐకాన్‌ను ఎంచుకోండి.</string>
+    <string name="app_icon_desc">యాప్ డ్రాయర్‌లో కనిపించే Mikage ఐకాన్‌ను ఎంచుకోండి.</string>
     <string name="own_image">మీ సొంత చిత్రం</string>
-    <string name="own_image_desc">Android యాప్‌లు తమ అసలు ఐకాన్‌ను ఏ చిత్రంతోనైనా మార్చడానికి అనుమతించదు, కాబట్టి TwinnDroid మీ చిత్రం, పేరుతో హోమ్ స్క్రీన్ షార్ట్‌కట్ జోడిస్తుంది.</string>
+    <string name="own_image_desc">Android యాప్‌లు తమ అసలు ఐకాన్‌ను ఏ చిత్రంతోనైనా మార్చడానికి అనుమతించదు, కాబట్టి Mikage మీ చిత్రం, పేరుతో హోమ్ స్క్రీన్ షార్ట్‌కట్ జోడిస్తుంది.</string>
     <string name="choose_image_short">చిత్రం ఎంచుకో</string>
     <string name="change_image">చిత్రం మార్చు</string>
     <string name="shortcut_unsupported">మీ లాంచర్ షార్ట్‌కట్‌లు జోడించడాన్ని సపోర్ట్ చేయదు.</string>
     <string name="add_home">హోమ్ స్క్రీన్‌కు జోడించు</string>
     <string name="switch_icon_title">%1$s ఐకాన్‌కు మార్చాలా?</string>
-    <string name="switch_icon_desc">మీరు TwinnDroid నుండి బయటకు వచ్చినప్పుడు కొత్త ఐకాన్ వర్తిస్తుంది. హోమ్ స్క్రీన్‌పై TwinnDroid షార్ట్‌కట్ కనిపించకపోవచ్చు; యాప్ డ్రాయర్ నుండి మళ్లీ జోడించండి.</string>
-    <string name="bg_desc">TwinnDroid స్క్రీన్‌ల వెనుక నడిచే యానిమేషన్. TwinnDroid స్క్రీన్‌పై లేనప్పుడు ఇది ఆగిపోతుంది.</string>
+    <string name="switch_icon_desc">మీరు Mikage నుండి బయటకు వచ్చినప్పుడు కొత్త ఐకాన్ వర్తిస్తుంది. హోమ్ స్క్రీన్‌పై Mikage షార్ట్‌కట్ కనిపించకపోవచ్చు; యాప్ డ్రాయర్ నుండి మళ్లీ జోడించండి.</string>
+    <string name="bg_desc">Mikage స్క్రీన్‌ల వెనుక నడిచే యానిమేషన్. Mikage స్క్రీన్‌పై లేనప్పుడు ఇది ఆగిపోతుంది.</string>
     <string name="inspired_morphe">Morphe Patcher స్ఫూర్తితో.</string>
     <string name="preview_bg">నేపథ్యం చూడు</string>
     <string name="parallax_desc">ఫోన్‌ను వంచినప్పుడు నేపథ్యం కొద్దిగా కదులుతుంది</string>
@@ -291,7 +291,7 @@
     <string name="tab_sandbox">శాండ్‌బాక్స్</string>
     <string name="sandbox_title">శాండ్‌బాక్స్</string>
     <string name="sandbox_subtitle">మీ ఫోన్‌లో ఒక ప్రత్యేక స్థలం, దీన్ని Android స్వయంగా వేరుగా ఉంచుతుంది.</string>
-    <string name="sandbox_admin_desc">TwinnDroid శాండ్‌బాక్స్ వర్క్ ప్రొఫైల్‌ను సృష్టించి నిర్వహించడానికి అనుమతిస్తుంది. మీ మిగతా ఫోన్‌పై దీనికి నియంత్రణ లేదు.</string>
+    <string name="sandbox_admin_desc">Mikage శాండ్‌బాక్స్ వర్క్ ప్రొఫైల్‌ను సృష్టించి నిర్వహించడానికి అనుమతిస్తుంది. మీ మిగతా ఫోన్‌పై దీనికి నియంత్రణ లేదు.</string>
     <string name="sandbox_setup_title">మీ శాండ్‌బాక్స్ సృష్టించండి</string>
     <string name="sandbox_setup_desc">శాండ్‌బాక్స్‌లోని యాప్‌లకు సొంత స్టోరేజ్, ఖాతాలు, కాంటాక్ట్‌లు ఉంటాయి, అవి మీ మిగతా ఫోన్‌ను చూడలేవు. క్లోన్ చేయలేని యాప్‌లతో సహా ఏ యాప్‌నైనా మార్చకుండా జోడించవచ్చు, అనుమతించే యాప్‌లకు కావలసినన్ని క్లోన్‌లు కూడా. Android మిమ్మల్ని చిన్న సెటప్ ద్వారా నడిపిస్తుంది.</string>
     <string name="sandbox_setup_button">శాండ్‌బాక్స్ సృష్టించు</string>
@@ -344,7 +344,7 @@
     <string name="perm_nearby">సమీప పరికరాలు</string>
     <string name="perm_sensors">శరీర, కార్యకలాప సెన్సార్లు</string>
     <string name="sandbox_auto_freeze">ఆటో-ఫ్రీజ్</string>
-    <string name="sandbox_auto_freeze_desc">స్క్రీన్ లాక్ అయినప్పుడు ఈ యాప్‌ను ఫ్రీజ్ చేస్తుంది. TwinnDroid లేదా షార్ట్‌కట్ నుండి తెరిస్తే మళ్లీ మేల్కొంటుంది.</string>
+    <string name="sandbox_auto_freeze_desc">స్క్రీన్ లాక్ అయినప్పుడు ఈ యాప్‌ను ఫ్రీజ్ చేస్తుంది. Mikage లేదా షార్ట్‌కట్ నుండి తెరిస్తే మళ్లీ మేల్కొంటుంది.</string>
     <string name="sandbox_auto_freeze_running">ఫోన్ లాక్ అయ్యాక శాండ్‌బాక్స్ యాప్‌లను ఫ్రీజ్ చేయడానికి వేచి ఉంది</string>
     <string name="sandbox_skip_playing">ఆడియో ప్లే అవుతుంటే వదిలేయి</string>
     <string name="sandbox_skip_playing_desc">ఏదైనా ప్లే అవుతున్నప్పుడు లాక్ చేసిన ఫోన్‌లో యాప్‌లను మేల్కొని ఉంచుతుంది.</string>
@@ -353,7 +353,7 @@
     <string name="sandbox_shortcut">షార్ట్‌కట్ జోడించు</string>
     <string name="sandbox_send_files">ఫైళ్లు లోపలికి పంపు</string>
     <string name="sandbox_bring_files">ఫైళ్లు బయటకు తీసుకురా</string>
-    <string name="sandbox_files_saved">శాండ్‌బాక్స్‌లో Download/TwinnDroid లో సేవ్ అయింది.</string>
+    <string name="sandbox_files_saved">శాండ్‌బాక్స్‌లో Download/Mikage లో సేవ్ అయింది.</string>
     <string name="sandbox_payment">NFC పేమెంట్ స్టబ్</string>
     <string name="sandbox_payment_desc">కాంటాక్ట్‌లెస్ పేమెంట్ సెట్టింగ్ కనిపించేలా చేస్తుంది, తద్వారా శాండ్‌బాక్స్‌లోని పేమెంట్ యాప్‌లు NFC వాడగలవు.</string>
     <string name="chip_in_sandbox">శాండ్‌బాక్స్‌లో</string>
@@ -362,7 +362,7 @@
     <string name="cell_normal">సాధారణ క్లోన్</string>
     <string name="cell_outside">మీ ఇతర యాప్‌ల పక్కన ఇన్‌స్టాల్ అయింది</string>
     <string name="cell_in_sandbox">శాండ్‌బాక్స్‌లో ఇన్‌స్టాల్ చేయి</string>
-    <string name="cell_in_sandbox_desc">TwinnDroid వర్క్ ప్రొఫైల్‌లో, మీ మిగతా ఫోన్ నుండి వేరుగా నడుస్తుంది.</string>
+    <string name="cell_in_sandbox_desc">Mikage వర్క్ ప్రొఫైల్‌లో, మీ మిగతా ఫోన్ నుండి వేరుగా నడుస్తుంది.</string>
     <string name="cell_sandbox_missing">ముందు శాండ్‌బాక్స్ ట్యాబ్ నుండి శాండ్‌బాక్స్ సృష్టించండి.</string>
     <string name="cell_harden">ఈ క్లోన్‌ను బలోపేతం చేయి</string>
     <string name="cell_harden_desc">ఈ కాపీని ఇతర యాప్‌ల నుండి, మీ ఇతర క్లోన్‌ల నుండి కూడా వేరు చేస్తుంది. Android దీన్ని అమలు చేస్తుంది, కాబట్టి యాప్ తప్పించుకోలేదు.</string>
@@ -385,7 +385,7 @@
     <string name="cell_reinstall_warning">సైనింగ్ కీ మార్చడం, లేదా క్లోన్‌ను శాండ్‌బాక్స్ లోపలికి లేదా బయటకు తరలించడానికి కొత్త ఇన్‌స్టాల్ అవసరం. ముందు పాత కాపీని అన్‌ఇన్‌స్టాల్ చేయండి; దాని డేటా రాదు.</string>
     <string name="tamper_try_sandbox">బదులుగా శాండ్‌బాక్స్ ట్యాబ్ ప్రయత్నించండి: అది అసలు యాప్‌ను మార్చకుండా రెండో కాపీగా నడుపుతుంది.</string>
     <string name="sandbox_no_answer">శాండ్‌బాక్స్ స్పందించలేదు. వర్క్ యాప్‌లు ఆన్‌లో ఉన్నాయో చూసి మళ్లీ ప్రయత్నించండి.</string>
-    <string name="sandbox_files_out">మీ ఫోన్‌లో Download/TwinnDroid లో సేవ్ అయింది.</string>
+    <string name="sandbox_files_out">మీ ఫోన్‌లో Download/Mikage లో సేవ్ అయింది.</string>
     <string name="sandbox_install_blocked">శాండ్‌బాక్స్‌కు యాప్‌లు ఇన్‌స్టాల్ చేసే అనుమతి కావాలి. దానికి \"ఈ మూలం నుండి అనుమతించు\" ఆన్ చేసి మళ్లీ ప్రయత్నించండి.</string>
     <string name="tamper_add_to_sandbox">అసలు యాప్‌ను శాండ్‌బాక్స్‌కు జోడించు</string>
     <string name="cell_tamper_note">బలోపేతం చేసినా ఈ యాప్ సరిపోదు. ఇది మార్చిన ప్రతి కాపీని తిరస్కరిస్తుంది, క్లోన్ ఎప్పుడూ మార్చిన కాపీయే. వెనక్కి వెళ్లి అసలు యాప్‌ను శాండ్‌బాక్స్‌కు జోడించు నొక్కండి.</string>
@@ -414,8 +414,8 @@
     <string name="sandbox_add_title">శాండ్‌బాక్స్‌కు జోడించు</string>
     <string name="sandbox_add_app_desc">మీ దగ్గర ఇప్పటికే ఉన్న యాప్‌కు మార్పులు లేని కాపీ</string>
     <string name="sandbox_add_apk_desc">.apk, .apks, .xapk లేదా .apkm ఫైల్</string>
-    <string name="sandbox_send_files_desc">శాండ్‌బాక్స్‌లోని Download/TwinnDroid‌కు ఫైల్‌లను కాపీ చేస్తుంది</string>
-    <string name="sandbox_bring_files_desc">శాండ్‌బాక్స్ నుండి మీ Download/TwinnDroid‌కు ఫైల్‌లను కాపీ చేస్తుంది</string>
+    <string name="sandbox_send_files_desc">శాండ్‌బాక్స్‌లోని Download/Mikage‌కు ఫైల్‌లను కాపీ చేస్తుంది</string>
+    <string name="sandbox_bring_files_desc">శాండ్‌బాక్స్ నుండి మీ Download/Mikage‌కు ఫైల్‌లను కాపీ చేస్తుంది</string>
     <string name="spaces_new">కొత్త స్పేస్</string>
     <string name="spaces_default_name">స్పేస్ %1$d</string>
     <string name="spaces_create">సృష్టించు</string>
@@ -431,20 +431,20 @@
     <string name="spaces_full">ఈ ఫోన్ ఇంకా స్పేస్‌లను అనుమతించదు.</string>
     <string name="spaces_failed">అది పనిచేయలేదు: %1$s</string>
     <string name="spaces_add_hint">యాప్‌కు మార్పులు లేని కాపీని ఈ స్పేస్‌కు జోడిస్తుంది. ఇది కొత్త డేటాతో మొదలవుతుంది.</string>
-    <string name="lab_title">TwinnDroid Lab (ప్రయోగాత్మకం)</string>
+    <string name="lab_title">Mikage Lab (ప్రయోగాత్మకం)</string>
     <string name="lab_desc">తనలోనే యాప్‌లను నడిపే ఒక వేరే యాప్, ఎన్ని అయినా పరిమితి లేదు. కానీ వాటిని వేరుగా ఉంచదు: Labలోని యాప్‌లు ఒకదాని డేటాను మరొకటి చదవగలవు, కాబట్టి అందులో సున్నితమైనది ఏదీ పెట్టకండి. నిజమైన వేర్పాటుకు శాండ్‌బాక్స్ లేదా స్పేస్‌లు వాడండి.</string>
     <string name="lab_open">Lab తెరువు</string>
     <string name="lab_get">Lab పొందు</string>
-    <string name="update_in_app">TwinnDroid లోనే అప్‌డేట్‌లను డౌన్‌లోడ్ చేసి ఇన్‌స్టాల్ చేయి</string>
+    <string name="update_in_app">Mikage లోనే అప్‌డేట్‌లను డౌన్‌లోడ్ చేసి ఇన్‌స్టాల్ చేయి</string>
     <string name="update_in_app_desc">బ్రౌజర్ అవసరం లేదు. డౌన్‌లోడ్‌ను ముందుగా అధికారిక సైనింగ్ కీతో తనిఖీ చేస్తుంది.</string>
     <string name="update_downloading">అప్‌డేట్‌ను డౌన్‌లోడ్ చేస్తోంది…</string>
     <string name="update_checking">డౌన్‌లోడ్‌ను తనిఖీ చేస్తోంది…</string>
     <string name="update_installing">Android కి అప్పగిస్తోంది…</string>
     <string name="update_open_page">రిలీజ్ పేజీని తెరువు</string>
     <string name="update_err_download">డౌన్‌లోడ్ పూర్తికాలేదు.</string>
-    <string name="update_err_signer">డౌన్‌లోడ్‌పై TwinnDroid అధికారిక కీతో సంతకం లేదు, అందుకే ఇన్‌స్టాల్ చేయలేదు.</string>
+    <string name="update_err_signer">డౌన్‌లోడ్‌పై Mikage అధికారిక కీతో సంతకం లేదు, అందుకే ఇన్‌స్టాల్ చేయలేదు.</string>
     <string name="update_err_older">డౌన్‌లోడ్ మీ దగ్గర ఉన్న వెర్షన్ కంటే కొత్తది కాదు.</string>
-    <string name="update_err_unreadable">డౌన్‌లోడ్‌ను TwinnDroid అప్‌డేట్‌గా చదవడం కుదరలేదు.</string>
+    <string name="update_err_unreadable">డౌన్‌లోడ్‌ను Mikage అప్‌డేట్‌గా చదవడం కుదరలేదు.</string>
     <string name="update_err_install">Android అప్‌డేట్‌ను ఇన్‌స్టాల్ చేయలేకపోయింది.</string>
     <string name="spaces_pause">రీస్టార్ట్ వరకు ఆపు</string>
     <string name="spaces_resume">స్పేస్‌ను కొనసాగించు</string>
@@ -460,7 +460,7 @@
         <item quantity="one">%1$d స్పేస్‌ను మళ్లీ సృష్టించాలా?</item>
         <item quantity="other">%1$d స్పేస్‌లను మళ్లీ సృష్టించాలా?</item>
     </plurals>
-    <string name="spaces_restore_desc">ఈ బ్యాకప్‌లో స్పేస్‌లు ఉన్నాయి. TwinnDroid వాటిని మళ్లీ సృష్టించి, ఈ ఫోన్‌లో ఇన్‌స్టాల్ అయి ఉన్న యాప్‌లను జోడించగలదు. వాటి డేటా, లాగిన్‌లు బ్యాకప్‌లో లేవు, కాబట్టి అవి కొత్తగా మొదలవుతాయి. Shizuku కావాలి.</string>
+    <string name="spaces_restore_desc">ఈ బ్యాకప్‌లో స్పేస్‌లు ఉన్నాయి. Mikage వాటిని మళ్లీ సృష్టించి, ఈ ఫోన్‌లో ఇన్‌స్టాల్ అయి ఉన్న యాప్‌లను జోడించగలదు. వాటి డేటా, లాగిన్‌లు బ్యాకప్‌లో లేవు, కాబట్టి అవి కొత్తగా మొదలవుతాయి. Shizuku కావాలి.</string>
     <string name="spaces_restore_skipped">ఇక్కడ ఇన్‌స్టాల్ అయి లేనందున వదిలేశాం: %1$s</string>
     <plurals name="spaces_restored">
         <item quantity="one">%1$d స్పేస్‌ను మళ్లీ సృష్టించాం.</item>
@@ -472,9 +472,9 @@
     <string name="help_feedback_desc">బగ్ దొరికిందా, ఐడియా ఉందా, లేదా పని చేయని యాప్‌ ఉందా? GitHub లో నాకు చెప్పండి.</string>
     <string name="report_title">సమస్యను నివేదించు</string>
     <string name="report_bug">బగ్ నివేదిక</string>
-    <string name="report_bug_desc">TwinnDroid లో ఏదో సరిగా పని చేయడం లేదు.</string>
+    <string name="report_bug_desc">Mikage లో ఏదో సరిగా పని చేయడం లేదు.</string>
     <string name="report_suggestion">సూచన</string>
-    <string name="report_suggestion_desc">TwinnDroid ని మెరుగుపరచడానికి ఒక ఐడియా.</string>
+    <string name="report_suggestion_desc">Mikage ని మెరుగుపరచడానికి ఒక ఐడియా.</string>
     <string name="report_app">యాప్‌ క్లోన్ కావడం లేదు లేదా నడవడం లేదు</string>
     <string name="report_app_desc">ఒక నిర్దిష్ట యాప్‌ క్లోన్‌గా, శాండ్‌బాక్స్‌లో లేదా స్పేస్‌లో విఫలమవుతోంది.</string>
     <string name="report_send">పంపు</string>
@@ -497,7 +497,7 @@
     <string name="report_field_tamper">ట్యాంపర్ స్కాన్ ఫలితం</string>
     <string name="report_field_problem">ఏం తప్పు జరుగుతోంది?</string>
     <string name="report_field_tried">మీరు దీన్ని ఎక్కడ ప్రయత్నించారు?</string>
-    <string name="report_field_version">TwinnDroid వెర్షన్</string>
+    <string name="report_field_version">Mikage వెర్షన్</string>
     <string name="report_field_official">ఇది అధికారిక బిల్డా?</string>
     <string name="report_field_android">Android వెర్షన్</string>
     <string name="report_field_phone">ఫోన్ మోడల్</string>
@@ -532,13 +532,13 @@
     <string name="start_try_space">స్పేస్‌లో ప్రయత్నించు</string>
     <string name="start_try_sandbox">శాండ్‌బాక్స్ వాడు</string>
     <string name="test_launch">టెస్ట్ లాంచ్</string>
-    <string name="lab_getting">TwinnDroid Lab తెచ్చుకుంటోంది</string>
-    <string name="lab_downloading">TwinnDroid Lab డౌన్‌లోడ్ అవుతోంది…</string>
+    <string name="lab_getting">Mikage Lab తెచ్చుకుంటోంది</string>
+    <string name="lab_downloading">Mikage Lab డౌన్‌లోడ్ అవుతోంది…</string>
     <string name="lab_err_install">Android Lab‌ను ఇన్‌స్టాల్ చేయలేకపోయింది.</string>
     <string name="lab_looking">తాజా Lab కోసం వెతుకుతోంది…</string>
     <string name="lab_not_attached">Lab ఇంకా తాజా రిలీజ్‌కు జోడించబడలేదు.</string>
     <string name="lab_err_signer">డౌన్‌లోడ్ Lab కీతో సైన్ చేయబడలేదు, అందుకే ఇన్‌స్టాల్ చేయలేదు.</string>
-    <string name="lab_err_unreadable">డౌన్‌లోడ్‌ను TwinnDroid Labగా చదవలేకపోయాం.</string>
+    <string name="lab_err_unreadable">డౌన్‌లోడ్‌ను Mikage Labగా చదవలేకపోయాం.</string>
     <string name="lab_play_protect">Play Protect బహుశా Lab ను సురక్షితం కాని యాప్ అని చెబుతుంది, ఎందుకంటే ఇది Android పాత వెర్షన్ కోసం తయారైంది. తనలో ఇతర యాప్‌లను రన్ చేయడానికి Lab అలా ఉండాలి. ఇన్‌స్టాల్ చేయడానికి, మరిన్ని వివరాలు నొక్కి, ఆ తర్వాత ఏదేమైనా ఇన్‌స్టాల్ చేయి నొక్కండి.</string>
     <string name="hints_got_it">అర్థమైంది</string>
     <string name="hints_skip">చిట్కాలను దాటవేయి</string>
@@ -557,7 +557,7 @@
     <string name="hint_new_pick_more">మీరు ఈ ఫోన్‌లో ఇన్‌స్టాల్ చేసిన యాప్‌ను క్లోన్ చేయవచ్చు, లేదా పైన ఉన్న బటన్‌తో APK ఫైల్ నుండి మొదలుపెట్టవచ్చు. బిల్డ్ అయ్యే ముందు పేరు, ఐకాన్ మార్చవచ్చు.</string>
     <string name="hint_editor_tamper_title">క్లోన్ గుర్తింపు</string>
     <string name="hint_editor_tamper_body">ఈ యాప్ తాను క్లోన్ అని గుర్తించి రన్ కావడానికి నిరాకరించవచ్చు.</string>
-    <string name="hint_editor_tamper_more">బ్యాంకింగ్ యాప్‌లు, కొన్ని గేమ్‌లు తమను మార్చారేమో చెక్ చేస్తాయి. క్లోన్‌గా రన్ కాకపోతే, బదులుగా అసలును శాండ్‌బాక్స్‌లో లేదా ఒక స్పేస్‌లో చేర్చండి, లేదా TwinnDroid Labలో ప్రయత్నించండి.</string>
+    <string name="hint_editor_tamper_more">బ్యాంకింగ్ యాప్‌లు, కొన్ని గేమ్‌లు తమను మార్చారేమో చెక్ చేస్తాయి. క్లోన్‌గా రన్ కాకపోతే, బదులుగా అసలును శాండ్‌బాక్స్‌లో లేదా ఒక స్పేస్‌లో చేర్చండి, లేదా Mikage Labలో ప్రయత్నించండి.</string>
     <string name="hint_editor_build_title">క్లోన్‌ను బిల్డ్ చేయి</string>
     <string name="hint_editor_build_body">ఇది మీ క్లోన్‌ను బిల్డ్ చేసి ఇన్‌స్టాల్ చేస్తుంది.</string>
     <string name="hint_editor_build_more">యాప్‌కు కొత్త ప్యాకేజీ పేరు, సిగ్నేచర్ వస్తాయి, అందుకే అసలును తాకదు. మీరు ఎప్పుడైనా తిరిగి వచ్చి మార్చి, మళ్లీ బిల్డ్ చేయవచ్చు.</string>
@@ -600,7 +600,7 @@
     <string name="whats_new_full">పూర్తి చేంజ్‌లాగ్</string>
     <string-array name="whats_new_latest">
         <item>తేలికైన స్పేస్‌లు: కొత్త స్పేస్‌లకు ఇకపై YouTube, కెమెరా, గ్యాలరీ లాంటి ప్రతి అంతర్నిర్మిత యాప్ కాపీ రాదు. పాత స్పేస్‌ల కోసం, స్పేస్ మెనూలోని అదనపు యాప్‌లను తీసివేయి ఉపయోగించండి.</item>
-        <item>అప్‌డేట్ నోటిఫికేషన్: TwinnDroid తనే అప్‌డేట్‌లు డౌన్‌లోడ్ చేసేలా సెట్ చేయకపోతే, కొత్త వెర్షన్ వచ్చినప్పుడు ఒక నోటిఫికేషన్ పంపుతుంది.</item>
+        <item>అప్‌డేట్ నోటిఫికేషన్: Mikage తనే అప్‌డేట్‌లు డౌన్‌లోడ్ చేసేలా సెట్ చేయకపోతే, కొత్త వెర్షన్ వచ్చినప్పుడు ఒక నోటిఫికేషన్ పంపుతుంది.</item>
         <item>యాప్ జోడించు జాబితా: శాండ్‌బాక్స్‌లో ఇప్పుడు ఒక భాగం నుండే కాదు, ఎక్కడి నుండైనా స్క్రోల్ అవుతుంది.</item>
         <item>క్లోన్ అప్‌డేట్ నోటిఫికేషన్‌లు ఇప్పుడు మీ భాషలో ఉన్నాయి.</item>
     </string-array>
@@ -609,10 +609,10 @@
         <item>స్పేస్ యాప్‌లకు షార్ట్‌కట్‌లు: యాప్ మెనూ నుండి జోడించండి, లేదా మీ లాంచర్‌లో శాండ్‌బాక్స్ యాప్ కింద.</item>
         <item>స్పేస్‌లకు మరిన్ని: ఎడిటర్ నుండి అసలు యాప్‌ను ఒక స్పేస్‌లో ఇన్‌స్టాల్ చేయండి, ఒక స్పేస్‌ను రీస్టార్ట్ వరకు ఆపండి.</item>
         <item>సమస్యను నివేదించు: సెట్టింగ్‌లు → సహాయం, అభిప్రాయం మీ యాప్, వెర్షన్, ఫోన్ వివరాలతో ముందే నింపిన GitHub ఫారమ్‌ను తెరుస్తుంది. మీరు GitHubలో సమర్పించే వరకు ఏదీ పంపబడదు.</item>
-        <item>యాప్‌లోనే అప్‌డేట్‌లు: డిఫాల్ట్‌గా ఆఫ్. సెట్టింగ్‌లు → అప్‌డేట్‌లు లో ఆన్ చేస్తే TwinnDroid అధికారిక అప్‌డేట్‌ను డౌన్‌లోడ్ చేసి, అది నా కీతో సైన్ చేయబడిందో చెక్ చేసి, తర్వాత Android మిమ్మల్ని అడుగుతుంది.</item>
+        <item>యాప్‌లోనే అప్‌డేట్‌లు: డిఫాల్ట్‌గా ఆఫ్. సెట్టింగ్‌లు → అప్‌డేట్‌లు లో ఆన్ చేస్తే Mikage అధికారిక అప్‌డేట్‌ను డౌన్‌లోడ్ చేసి, అది నా కీతో సైన్ చేయబడిందో చెక్ చేసి, తర్వాత Android మిమ్మల్ని అడుగుతుంది.</item>
         <item>యాప్‌లోనే Lab పొందండి: యాప్‌లోని అప్‌డేట్‌ల స్విచ్‌నే వాడుతుంది, Android ఇన్‌స్టాలర్ తెరుచుకునే ముందు Lab సొంత కీని చెక్ చేస్తుంది.</item>
         <item>ఎందుకు మొదలవడం లేదు? ఇది క్లోన్ మెనూలో ఉంది, బిల్డ్ తర్వాత టెస్ట్ లాంచ్‌లో కూడా. ఇది క్లోన్‌ను కొన్ని సెకన్లు రన్ చేసి, అది ఎందుకు మూసుకుపోయిందో సులభమైన మాటల్లో చెబుతుంది.</item>
-        <item>TwinnDroid Lab: ఒక ప్రయోగాత్మక తోడు యాప్, వేరే డౌన్‌లోడ్, Labలో తెరువు లింక్‌తో.</item>
+        <item>Mikage Lab: ఒక ప్రయోగాత్మక తోడు యాప్, వేరే డౌన్‌లోడ్, Labలో తెరువు లింక్‌తో.</item>
         <item>మొదటిసారి చిట్కాలు: కొత్త ఇన్‌స్టాల్‌లో ప్రతి స్క్రీన్‌కు ఒక్కసారి కనిపిస్తాయి. ఎప్పుడైనా దాటవేయవచ్చు, సెట్టింగ్‌లు → సహాయం, అభిప్రాయం → చిట్కాలను మళ్లీ చూపించు నుండి తిరిగి తెచ్చుకోవచ్చు.</item>
         <item>ఓపెనింగ్ యానిమేషన్: మీ థీమ్ రంగులలో ఒక చిన్న ఇంట్రో. రూపం లో లేదా ప్రధాన సెట్టింగ్‌ల స్క్రీన్‌లో ఆఫ్, వేగం లేదా డిఫాల్ట్ ఎంచుకోండి.</item>
         <item>కొత్తవి ఏమిటి: ఈ జాబితా, ఇక్కడే సెట్టింగ్‌లలో.</item>

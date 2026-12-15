@@ -2,8 +2,8 @@
 <!-- Indonesian translation. -->
 <resources>
     <string name="channel_updates">Pembaruan klon</string>
-    <string name="channel_app_updates">Pembaruan TwinnDroid</string>
-    <string name="update_notice_title">TwinnDroid %1$s sudah keluar</string>
+    <string name="channel_app_updates">Pembaruan Mikage</string>
+    <string name="update_notice_title">Mikage %1$s sudah keluar</string>
     <string name="update_notice_text">Ketuk untuk melihat yang baru dan memperbarui.</string>
     <string name="clone_update_one">Ada pembaruan klon</string>
     <string name="clone_update_many">Pembaruan klon tersedia: %1$d</string>
@@ -33,41 +33,41 @@
     <string name="tap_to_return">Ketuk di mana saja untuk kembali</string>
     <string name="credit_made_by">Dibuat oleh</string>
     <string name="update_title">Pembaruan tersedia</string>
-    <string name="update_versions">TwinnDroid %1$s sudah rilis. Kamu memakai %2$s.</string>
+    <string name="update_versions">Mikage %1$s sudah rilis. Kamu memakai %2$s.</string>
     <string name="update_now">Perbarui sekarang</string>
     <string name="update_dismiss">Tutup</string>
     <string name="update_none">Kamu sudah memakai versi terbaru.</string>
     <string name="settings">Setelan</string>
     <string name="language">Bahasa</string>
-    <string name="language_desc">Pilih bahasa TwinnDroid. Klon tidak terpengaruh.</string>
+    <string name="language_desc">Pilih bahasa Mikage. Klon tidak terpengaruh.</string>
     <string name="language_system">Default sistem</string>
     <string name="language_hint">Beberapa terjemahan mungkin belum sempurna. Perbaikan dipersilakan di GitHub.</string>
     <string name="appearance">Tampilan</string>
-    <string name="appearance_desc">Tema, warna kustom, ukuran teks, dan ikon aplikasi TwinnDroid.</string>
+    <string name="appearance_desc">Tema, warna kustom, ukuran teks, dan ikon aplikasi Mikage.</string>
     <string name="appearance_open">Buka setelan tampilan</string>
     <string name="shizuku_title">Shizuku (opsional)</string>
     <string name="shizuku_ready">✓ Siap — klon terpasang tanpa dialog konfirmasi.</string>
-    <string name="shizuku_unauthorized">Shizuku berjalan, tapi TwinnDroid belum diizinkan.</string>
+    <string name="shizuku_unauthorized">Shizuku berjalan, tapi Mikage belum diizinkan.</string>
     <string name="shizuku_not_running">Tidak berjalan. Pasang Shizuku dan jalankan lewat Debug nirkabel (tanpa root) untuk pemasangan tanpa konfirmasi dan pembaruan otomatis di latar belakang.</string>
-    <string name="shizuku_authorize">Izinkan TwinnDroid</string>
+    <string name="shizuku_authorize">Izinkan Mikage</string>
     <string name="shizuku_get">Dapatkan Shizuku</string>
     <string name="shizuku_use">Pakai Shizuku untuk memasang</string>
     <string name="shizuku_use_desc">Kembali ke penginstal Android jika tidak tersedia.</string>
     <string name="updates">Pembaruan</string>
-    <string name="updates_desc">Setiap beberapa jam TwinnDroid memeriksa apakah aplikasi asli dari sebuah klon diperbarui, lalu memberi tahu kamu. Membangun ulang tetap menyimpan data dan login klon karena ditandatangani dengan kunci yang sama.</string>
+    <string name="updates_desc">Setiap beberapa jam Mikage memeriksa apakah aplikasi asli dari sebuah klon diperbarui, lalu memberi tahu kamu. Membangun ulang tetap menyimpan data dan login klon karena ditandatangani dengan kunci yang sama.</string>
     <string name="auto_update">Perbarui otomatis di latar belakang</string>
     <string name="auto_update_desc">Membangun ulang dan memasang diam-diam. Butuh Shizuku.</string>
-    <string name="check_app_updates">Periksa pembaruan TwinnDroid</string>
+    <string name="check_app_updates">Periksa pembaruan Mikage</string>
     <string name="check_app_updates_desc">Menanyakan rilis baru ke GitHub saat aplikasi dibuka.</string>
     <string name="check_now">Periksa sekarang</string>
     <string name="signing_key">Kunci penandatanganan</string>
-    <string name="signing_key_desc">Semua klon ditandatangani dengan kunci ini. Cadangkan — setelah memasang ulang TwinnDroid, kamu butuh kunci yang sama untuk memperbarui klon yang ada.</string>
+    <string name="signing_key_desc">Semua klon ditandatangani dengan kunci ini. Cadangkan — setelah memasang ulang Mikage, kamu butuh kunci yang sama untuk memperbarui klon yang ada.</string>
     <string name="export">Ekspor</string>
     <string name="import_">Impor</string>
     <string name="export_failed">Ekspor gagal: %1$s</string>
-    <string name="key_invalid">Bukan kunci TwinnDroid yang valid: %1$s</string>
+    <string name="key_invalid">Bukan kunci Mikage yang valid: %1$s</string>
     <string name="backup_title">Cadangkan &amp; pulihkan</string>
-    <string name="backup_desc">Menyimpan daftar klon, kunci penandatanganan, APK yang diimpor, ikon, dan setelan ke satu file. Pulihkan setelah memasang ulang TwinnDroid atau di ponsel baru, dan klonmu tetap bisa diperbarui.</string>
+    <string name="backup_desc">Menyimpan daftar klon, kunci penandatanganan, APK yang diimpor, ikon, dan setelan ke satu file. Pulihkan setelah memasang ulang Mikage atau di ponsel baru, dan klonmu tetap bisa diperbarui.</string>
     <string name="back_up">Cadangkan</string>
     <string name="restore">Pulihkan</string>
     <string name="backup_saved">Cadangan disimpan.</string>
@@ -75,18 +75,18 @@
     <string name="backup_restored">Cadangan dipulihkan. Klonmu sudah kembali.</string>
     <string name="restore_failed">Pemulihan gagal: %1$s</string>
     <string name="about">Tentang</string>
-    <string name="about_desc">Klon adalah aplikasi sungguhan yang terpasang terpisah: TwinnDroid mengganti nama paket, authority provider, dan izin kustom di dalam APK, menerapkan perubahan nama/ikon/izin darimu, lalu menandatanganinya ulang. Tidak ada yang berjalan di dalam TwinnDroid dan tidak perlu root.</string>
+    <string name="about_desc">Klon adalah aplikasi sungguhan yang terpasang terpisah: Mikage mengganti nama paket, authority provider, dan izin kustom di dalam APK, menerapkan perubahan nama/ikon/izin darimu, lalu menandatanganinya ulang. Tidak ada yang berjalan di dalam Mikage dan tidak perlu root.</string>
     <string name="official_build">Build resmi</string>
     <string name="unofficial_build">Build tidak resmi</string>
     <string name="unofficial_build_desc">Salinan ini tidak ditandatangani dengan kunci resmi, jadi bukan dari rilis resmi di GitHub. Mungkin sudah dimodifikasi.</string>
     <string name="access_all_files">Akses semua file</string>
     <string name="access_install_apps">Instal aplikasi tak dikenal</string>
     <string name="access_overlay">Tampilkan di atas aplikasi lain</string>
-    <string name="install_perm_title">TwinnDroid butuh izin untuk memasang aplikasi</string>
+    <string name="install_perm_title">Mikage butuh izin untuk memasang aplikasi</string>
     <string name="install_perm_desc">Izinkan sekali, atau siapkan Shizuku di Setelan untuk pemasangan tanpa konfirmasi.</string>
     <string name="remove_clone_title">Hapus %1$s?</string>
-    <string name="remove_clone_installed">Ini hanya menghapusnya dari TwinnDroid. Klon yang terpasang tetap ada di perangkat; copot pemasangannya terpisah jika ingin dihapus.</string>
-    <string name="remove_clone_desc">Ini menghapus setelan klon dari TwinnDroid.</string>
+    <string name="remove_clone_installed">Ini hanya menghapusnya dari Mikage. Klon yang terpasang tetap ada di perangkat; copot pemasangannya terpisah jika ingin dihapus.</string>
+    <string name="remove_clone_desc">Ini menghapus setelan klon dari Mikage.</string>
     <string name="empty_title">Belum ada klon</string>
     <string name="empty_desc">Buat salinan kedua dari aplikasi dengan login, nama, dan ikon sendiri.</string>
     <string name="empty_button">Buat klon pertamamu</string>
@@ -112,7 +112,7 @@
     <string name="allowed">Diizinkan</string>
     <string name="not_allowed">Belum diizinkan</string>
     <string name="open_settings">Buka setelan</string>
-    <string name="access_sheet_tip">Tips: dengan Shizuku diizinkan di Setelan, TwinnDroid bisa memberikannya sekali ketuk.</string>
+    <string name="access_sheet_tip">Tips: dengan Shizuku diizinkan di Setelan, Mikage bisa memberikannya sekali ketuk.</string>
     <string name="err_package_invalid">Nama paket tidak valid</string>
     <string name="err_package_same">Harus berbeda dari paket asli</string>
     <string name="err_package_used">Klon lain sudah memakai paket ini</string>
@@ -147,7 +147,7 @@
     <string name="advanced">Lanjutan</string>
     <string name="debuggable">Bisa di-debug</string>
     <string name="debuggable_desc">Memungkinkan memeriksa klon dengan adb / Android Studio.</string>
-    <string name="resign_note">Klon ditandatangani ulang dengan kunci TwinnDroid. Aplikasi yang memeriksa tanda tangannya sendiri atau memakai Play Integrity (kebanyakan aplikasi bank, beberapa game, Login Google yang terikat ke aslinya) mungkin menolak login.</string>
+    <string name="resign_note">Klon ditandatangani ulang dengan kunci Mikage. Aplikasi yang memeriksa tanda tangannya sendiri atau memakai Play Integrity (kebanyakan aplikasi bank, beberapa game, Login Google yang terikat ke aslinya) mungkin menolak login.</string>
     <string name="style">Gaya</string>
     <string name="badge_colour">Warna lencana</string>
     <string name="badge_text">Teks lencana (maks. 2 karakter)</string>
@@ -179,7 +179,7 @@
     <string name="fmt_merged">Gabungan</string>
     <string name="fmt_apk_desc">Satu file yang bisa dipasang. Hanya untuk aplikasi tanpa split APK.</string>
     <string name="fmt_merged_desc">Split digabung menjadi satu APK yang bisa dipasang. Ditandatangani ulang, jadi tidak bisa memperbarui aslinya.</string>
-    <string name="fmt_apks_desc">Set split asli. Pasang dengan SAI atau TwinnDroid.</string>
+    <string name="fmt_apks_desc">Set split asli. Pasang dengan SAI atau Mikage.</string>
     <string name="fmt_xapk_desc">Paket gaya APKPure dengan info dan ikon aplikasi.</string>
     <string name="fmt_apkm_desc">Paket gaya APKMirror (tidak terenkripsi).</string>
     <string name="fmt_apk_split_warning">Aplikasi ini memakai split APK, jadi satu .apk tidak akan terpasang. Pilih APK gabungan.</string>
@@ -202,7 +202,7 @@
     <string name="material_you_desc">Pakai warna dari wallpaper-mu</string>
     <string name="presets">Preset</string>
     <string name="match_icon">Samakan ikon aplikasi</string>
-    <string name="match_icon_desc">Ganti ikon TwinnDroid bersama preset</string>
+    <string name="match_icon_desc">Ganti ikon Mikage bersama preset</string>
     <string name="bg_effects">Latar &amp; efek</string>
     <string name="bg_animation">Animasi latar</string>
     <string name="home_header">Header beranda</string>
@@ -221,16 +221,16 @@
     <string name="text_size">Ukuran teks</string>
     <string name="text_size_hint">%1$d%% dari ukuran teks sistem</string>
     <string name="app_icon">Ikon aplikasi</string>
-    <string name="app_icon_desc">Pilih ikon TwinnDroid yang tampil di laci aplikasi.</string>
+    <string name="app_icon_desc">Pilih ikon Mikage yang tampil di laci aplikasi.</string>
     <string name="own_image">Gambarmu sendiri</string>
-    <string name="own_image_desc">Android tidak mengizinkan aplikasi mengganti ikon aslinya dengan gambar apa pun, jadi TwinnDroid menambahkan pintasan di layar utama dengan gambar dan namamu.</string>
+    <string name="own_image_desc">Android tidak mengizinkan aplikasi mengganti ikon aslinya dengan gambar apa pun, jadi Mikage menambahkan pintasan di layar utama dengan gambar dan namamu.</string>
     <string name="choose_image_short">Pilih gambar</string>
     <string name="change_image">Ganti gambar</string>
     <string name="shortcut_unsupported">Launcher-mu tidak mendukung penambahan pintasan.</string>
     <string name="add_home">Tambahkan ke layar utama</string>
     <string name="switch_icon_title">Ganti ke ikon %1$s?</string>
-    <string name="switch_icon_desc">Ikon baru diterapkan saat kamu keluar dari TwinnDroid. Pintasan TwinnDroid di layar utama mungkin hilang; tambahkan lagi dari laci aplikasi.</string>
-    <string name="bg_desc">Animasi yang berputar di belakang layar TwinnDroid. Animasi berhenti sementara saat TwinnDroid tidak di layar.</string>
+    <string name="switch_icon_desc">Ikon baru diterapkan saat kamu keluar dari Mikage. Pintasan Mikage di layar utama mungkin hilang; tambahkan lagi dari laci aplikasi.</string>
+    <string name="bg_desc">Animasi yang berputar di belakang layar Mikage. Animasi berhenti sementara saat Mikage tidak di layar.</string>
     <string name="inspired_morphe">Terinspirasi oleh Morphe Patcher.</string>
     <string name="preview_bg">Pratinjau latar</string>
     <string name="parallax_desc">Latar bergeser pelan saat kamu memiringkan ponsel</string>
@@ -289,7 +289,7 @@
     <string name="tab_sandbox">Sandbox</string>
     <string name="sandbox_title">Sandbox</string>
     <string name="sandbox_subtitle">Ruang terpisah di ponselmu, dipisahkan oleh Android sendiri.</string>
-    <string name="sandbox_admin_desc">Memungkinkan TwinnDroid membuat dan mengelola profil kerja sandbox. TwinnDroid tidak mengendalikan bagian lain ponselmu.</string>
+    <string name="sandbox_admin_desc">Memungkinkan Mikage membuat dan mengelola profil kerja sandbox. Mikage tidak mengendalikan bagian lain ponselmu.</string>
     <string name="sandbox_setup_title">Buat sandbox-mu</string>
     <string name="sandbox_setup_desc">Aplikasi di sandbox punya penyimpanan, akun, dan kontak sendiri, dan tidak bisa melihat bagian lain ponselmu. Kamu bisa menambahkan aplikasi apa pun tanpa mengubahnya, bahkan yang tidak bisa diklon, dan klon sebanyak yang kamu mau dari aplikasi yang mengizinkannya. Android akan memandu penyiapan singkat.</string>
     <string name="sandbox_setup_button">Buat sandbox</string>
@@ -342,7 +342,7 @@
     <string name="perm_nearby">Perangkat di sekitar</string>
     <string name="perm_sensors">Sensor tubuh dan aktivitas</string>
     <string name="sandbox_auto_freeze">Bekukan otomatis</string>
-    <string name="sandbox_auto_freeze_desc">Membekukan aplikasi ini saat layar terkunci. Membukanya dari TwinnDroid atau pintasan membangunkannya lagi.</string>
+    <string name="sandbox_auto_freeze_desc">Membekukan aplikasi ini saat layar terkunci. Membukanya dari Mikage atau pintasan membangunkannya lagi.</string>
     <string name="sandbox_auto_freeze_running">Menunggu untuk membekukan aplikasi sandbox saat ponsel dikunci</string>
     <string name="sandbox_skip_playing">Lewati saat audio berputar</string>
     <string name="sandbox_skip_playing_desc">Menjaga aplikasi tetap aktif di ponsel terkunci selama ada yang diputar.</string>
@@ -351,7 +351,7 @@
     <string name="sandbox_shortcut">Tambah pintasan</string>
     <string name="sandbox_send_files">Kirim file ke dalam</string>
     <string name="sandbox_bring_files">Ambil file keluar</string>
-    <string name="sandbox_files_saved">Disimpan ke Download/TwinnDroid di sandbox.</string>
+    <string name="sandbox_files_saved">Disimpan ke Download/Mikage di sandbox.</string>
     <string name="sandbox_payment">Stub pembayaran NFC</string>
     <string name="sandbox_payment_desc">Memunculkan setelan pembayaran nirsentuh, agar aplikasi pembayaran di sandbox bisa memakai NFC.</string>
     <string name="chip_in_sandbox">Di sandbox</string>
@@ -360,7 +360,7 @@
     <string name="cell_normal">Klon biasa</string>
     <string name="cell_outside">Terpasang di samping aplikasi lainmu</string>
     <string name="cell_in_sandbox">Pasang di sandbox</string>
-    <string name="cell_in_sandbox_desc">Berjalan di profil kerja TwinnDroid, terpisah dari bagian lain ponselmu.</string>
+    <string name="cell_in_sandbox_desc">Berjalan di profil kerja Mikage, terpisah dari bagian lain ponselmu.</string>
     <string name="cell_sandbox_missing">Buat sandbox dulu dari tab Sandbox.</string>
     <string name="cell_harden">Perkuat klon ini</string>
     <string name="cell_harden_desc">Memisahkan salinan ini dari aplikasi lain, termasuk klonmu yang lain. Android yang menegakkannya, jadi aplikasi tidak bisa menghindar.</string>
@@ -383,7 +383,7 @@
     <string name="cell_reinstall_warning">Mengganti kunci penandatanganan, atau memindahkan klon ke dalam atau keluar sandbox, perlu pemasangan baru. Copot salinan lama dulu; datanya tidak ikut pindah.</string>
     <string name="tamper_try_sandbox">Coba tab Sandbox: aplikasi asli berjalan tanpa perubahan sebagai salinan kedua.</string>
     <string name="sandbox_no_answer">Sandbox tidak merespons. Pastikan aplikasi kerja menyala, lalu coba lagi.</string>
-    <string name="sandbox_files_out">Disimpan ke Download/TwinnDroid di ponselmu.</string>
+    <string name="sandbox_files_out">Disimpan ke Download/Mikage di ponselmu.</string>
     <string name="sandbox_install_blocked">Sandbox butuh izin untuk memasang aplikasi. Nyalakan \"Izinkan dari sumber ini\" untuknya, lalu coba lagi.</string>
     <string name="tamper_add_to_sandbox">Tambah aplikasi asli ke sandbox</string>
     <string name="cell_tamper_note">Memperkuat tidak akan memperbaiki aplikasi ini. Ia menolak salinan yang diubah, dan klon selalu berupa salinan yang diubah. Kembali lalu ketuk Tambah aplikasi asli ke sandbox.</string>
@@ -412,8 +412,8 @@
     <string name="sandbox_add_title">Tambahkan ke sandbox</string>
     <string name="sandbox_add_app_desc">Salinan tanpa perubahan dari aplikasi yang sudah Anda punya</string>
     <string name="sandbox_add_apk_desc">File .apk, .apks, .xapk, atau .apkm</string>
-    <string name="sandbox_send_files_desc">Menyalin file ke Download/TwinnDroid di dalam sandbox</string>
-    <string name="sandbox_bring_files_desc">Menyalin file dari sandbox ke Download/TwinnDroid Anda</string>
+    <string name="sandbox_send_files_desc">Menyalin file ke Download/Mikage di dalam sandbox</string>
+    <string name="sandbox_bring_files_desc">Menyalin file dari sandbox ke Download/Mikage Anda</string>
     <string name="spaces_new">Ruang baru</string>
     <string name="spaces_default_name">Ruang %1$d</string>
     <string name="spaces_create">Buat</string>
@@ -429,20 +429,20 @@
     <string name="spaces_full">Ponsel ini tidak mengizinkan ruang lagi.</string>
     <string name="spaces_failed">Gagal: %1$s</string>
     <string name="spaces_add_hint">Menambahkan salinan aplikasi tanpa perubahan ke ruang ini. Dimulai dengan data baru.</string>
-    <string name="lab_title">TwinnDroid Lab (eksperimental)</string>
+    <string name="lab_title">Mikage Lab (eksperimental)</string>
     <string name="lab_desc">Aplikasi terpisah yang menjalankan aplikasi di dalam dirinya, tanpa batas jumlah. Aplikasi ini tidak memisahkan mereka: aplikasi di Lab bisa membaca data satu sama lain, jadi jangan taruh apa pun yang sensitif. Untuk pemisahan sungguhan, pakai sandbox atau ruang.</string>
     <string name="lab_open">Buka Lab</string>
     <string name="lab_get">Dapatkan Lab</string>
-    <string name="update_in_app">Unduh dan pasang pembaruan di dalam TwinnDroid</string>
+    <string name="update_in_app">Unduh dan pasang pembaruan di dalam Mikage</string>
     <string name="update_in_app_desc">Tanpa lewat browser. Unduhan diperiksa dulu dengan kunci tanda tangan resmi.</string>
     <string name="update_downloading">Mengunduh pembaruan…</string>
     <string name="update_checking">Memeriksa unduhan…</string>
     <string name="update_installing">Menyerahkannya ke Android…</string>
     <string name="update_open_page">Buka halaman rilis</string>
     <string name="update_err_download">Unduhan tidak selesai.</string>
-    <string name="update_err_signer">Unduhan tidak ditandatangani dengan kunci resmi TwinnDroid, jadi tidak dipasang.</string>
+    <string name="update_err_signer">Unduhan tidak ditandatangani dengan kunci resmi Mikage, jadi tidak dipasang.</string>
     <string name="update_err_older">Unduhan tidak lebih baru dari versi yang kamu punya.</string>
-    <string name="update_err_unreadable">Unduhan tidak bisa dibaca sebagai pembaruan TwinnDroid.</string>
+    <string name="update_err_unreadable">Unduhan tidak bisa dibaca sebagai pembaruan Mikage.</string>
     <string name="update_err_install">Android tidak bisa memasang pembaruan.</string>
     <string name="spaces_pause">Jeda sampai restart</string>
     <string name="spaces_resume">Lanjutkan ruang</string>
@@ -457,7 +457,7 @@
     <plurals name="spaces_restore_title">
         <item quantity="other">Buat ulang %1$d ruang?</item>
     </plurals>
-    <string name="spaces_restore_desc">Cadangan ini mencantumkan ruang. TwinnDroid bisa membuatnya lagi dan menambahkan aplikasi yang terpasang di ponsel ini. Data dan login-nya tidak ada di cadangan, jadi mulai dari nol. Butuh Shizuku.</string>
+    <string name="spaces_restore_desc">Cadangan ini mencantumkan ruang. Mikage bisa membuatnya lagi dan menambahkan aplikasi yang terpasang di ponsel ini. Data dan login-nya tidak ada di cadangan, jadi mulai dari nol. Butuh Shizuku.</string>
     <string name="spaces_restore_skipped">Dilewati karena tidak terpasang di sini: %1$s</string>
     <plurals name="spaces_restored">
         <item quantity="other">Membuat ulang %1$d ruang.</item>
@@ -468,9 +468,9 @@
     <string name="help_feedback_desc">Menemukan bug, punya ide, atau ada aplikasi yang tidak jalan? Kasih tahu aku di GitHub.</string>
     <string name="report_title">Laporkan masalah</string>
     <string name="report_bug">Laporan bug</string>
-    <string name="report_bug_desc">Ada yang tidak berfungsi dengan benar di TwinnDroid.</string>
+    <string name="report_bug_desc">Ada yang tidak berfungsi dengan benar di Mikage.</string>
     <string name="report_suggestion">Saran</string>
-    <string name="report_suggestion_desc">Ide untuk membuat TwinnDroid lebih baik.</string>
+    <string name="report_suggestion_desc">Ide untuk membuat Mikage lebih baik.</string>
     <string name="report_app">Aplikasi tidak bisa diklon atau dijalankan</string>
     <string name="report_app_desc">Aplikasi tertentu gagal sebagai klon, di sandbox, atau di ruang.</string>
     <string name="report_send">Kirim</string>
@@ -493,7 +493,7 @@
     <string name="report_field_tamper">Hasil pemindaian tamper</string>
     <string name="report_field_problem">Apa yang salah?</string>
     <string name="report_field_tried">Di mana kamu mencobanya?</string>
-    <string name="report_field_version">Versi TwinnDroid</string>
+    <string name="report_field_version">Versi Mikage</string>
     <string name="report_field_official">Apakah ini build resmi?</string>
     <string name="report_field_android">Versi Android</string>
     <string name="report_field_phone">Model ponsel</string>
@@ -528,13 +528,13 @@
     <string name="start_try_space">Coba di ruang</string>
     <string name="start_try_sandbox">Pakai sandbox</string>
     <string name="test_launch">Uji coba jalankan</string>
-    <string name="lab_getting">Mengambil TwinnDroid Lab</string>
-    <string name="lab_downloading">Mengunduh TwinnDroid Lab…</string>
+    <string name="lab_getting">Mengambil Mikage Lab</string>
+    <string name="lab_downloading">Mengunduh Mikage Lab…</string>
     <string name="lab_err_install">Android tidak bisa memasang Lab.</string>
     <string name="lab_looking">Mencari Lab terbaru…</string>
     <string name="lab_not_attached">Lab belum dilampirkan di rilis terbaru.</string>
     <string name="lab_err_signer">Unduhan ini tidak ditandatangani dengan kunci Lab, jadi tidak dipasang.</string>
-    <string name="lab_err_unreadable">Unduhan tidak bisa dibaca sebagai TwinnDroid Lab.</string>
+    <string name="lab_err_unreadable">Unduhan tidak bisa dibaca sebagai Mikage Lab.</string>
     <string name="lab_play_protect">Play Protect kemungkinan akan menyebut Lab sebagai aplikasi tidak aman, karena dibuat untuk versi Android yang lebih lama. Lab memang harus begitu agar bisa menjalankan aplikasi lain di dalamnya. Untuk menginstalnya, ketuk Detail selengkapnya, lalu Tetap instal.</string>
     <string name="hints_got_it">Mengerti</string>
     <string name="hints_skip">Lewati petunjuk</string>
@@ -553,7 +553,7 @@
     <string name="hint_new_pick_more">Anda bisa mengklon aplikasi yang terpasang di ponsel ini, atau mulai dari file APK dengan tombol di atas. Selanjutnya Anda bisa mengubah nama dan ikon sebelum dibangun.</string>
     <string name="hint_editor_tamper_title">Deteksi klon</string>
     <string name="hint_editor_tamper_body">Aplikasi ini mungkin menyadari bahwa dirinya klon dan menolak berjalan.</string>
-    <string name="hint_editor_tamper_more">Aplikasi perbankan dan sebagian game memeriksa apakah mereka telah diubah. Jika tidak mau berjalan sebagai klon, tambahkan aslinya ke Sandbox atau ke sebuah ruang, atau coba di TwinnDroid Lab.</string>
+    <string name="hint_editor_tamper_more">Aplikasi perbankan dan sebagian game memeriksa apakah mereka telah diubah. Jika tidak mau berjalan sebagai klon, tambahkan aslinya ke Sandbox atau ke sebuah ruang, atau coba di Mikage Lab.</string>
     <string name="hint_editor_build_title">Bangun klon</string>
     <string name="hint_editor_build_body">Ini membangun klon Anda dan memasangnya.</string>
     <string name="hint_editor_build_more">Aplikasi mendapat nama paket dan tanda tangan baru, jadi tidak menyentuh aslinya. Anda bisa kembali dan mengubah apa saja kapan pun, lalu membangun lagi.</string>
@@ -596,7 +596,7 @@
     <string name="whats_new_full">Changelog lengkap</string>
     <string-array name="whats_new_latest">
         <item>Ruang lebih ringan: ruang baru tidak lagi berisi salinan setiap aplikasi bawaan, seperti YouTube, Kamera, dan Galeri. Untuk ruang lama, pakai Hapus aplikasi tambahan di menu ruang.</item>
-        <item>Notifikasi pembaruan: jika TwinnDroid tidak diatur untuk mengunduh pembaruan sendiri, ia mengirim satu notifikasi saat versi baru keluar.</item>
+        <item>Notifikasi pembaruan: jika Mikage tidak diatur untuk mengunduh pembaruan sendiri, ia mengirim satu notifikasi saat versi baru keluar.</item>
         <item>Daftar Tambah aplikasi: di sandbox sekarang bisa digulir dari mana saja, bukan hanya dari satu bagian.</item>
         <item>Notifikasi pembaruan klon sekarang dalam bahasamu.</item>
     </string-array>
@@ -605,10 +605,10 @@
         <item>Pintasan ke aplikasi ruang: tambahkan dari menu aplikasi, atau dari launcher Anda di bawah Aplikasi sandbox.</item>
         <item>Lebih banyak untuk ruang: pasang aplikasi asli ke dalam ruang dari editor, dan jeda ruang sampai restart.</item>
         <item>Laporkan masalah: Setelan → Bantuan dan masukan membuka formulir GitHub yang sudah terisi dengan aplikasi, versi, dan ponsel Anda. Tidak ada yang dikirim sampai Anda mengirimnya di GitHub.</item>
-        <item>Pembaruan di dalam aplikasi: mati secara default. Nyalakan di Setelan → Pembaruan dan TwinnDroid mengunduh pembaruan resmi, memeriksa bahwa itu ditandatangani dengan kunci saya, lalu Android bertanya kepada Anda.</item>
+        <item>Pembaruan di dalam aplikasi: mati secara default. Nyalakan di Setelan → Pembaruan dan Mikage mengunduh pembaruan resmi, memeriksa bahwa itu ditandatangani dengan kunci saya, lalu Android bertanya kepada Anda.</item>
         <item>Dapatkan Lab di aplikasi: memakai sakelar yang sama dengan pembaruan di dalam aplikasi, dan memeriksa kunci milik Lab sebelum penginstal Android terbuka.</item>
         <item>Kenapa tidak mau mulai? Ada di menu klon, dan di Uji coba jalankan setelah build. Ini menjalankan klon beberapa detik dan memberi tahu Anda dengan kata-kata sederhana kenapa klon itu menutup.</item>
-        <item>TwinnDroid Lab: aplikasi pendamping eksperimental dan unduhan terpisah, dengan tautan Buka di Lab.</item>
+        <item>Mikage Lab: aplikasi pendamping eksperimental dan unduhan terpisah, dengan tautan Buka di Lab.</item>
         <item>Petunjuk pertama kali: tampil sekali per layar pada pemasangan baru. Lewati kapan saja, dan munculkan lagi dari Setelan → Bantuan dan masukan → Tampilkan petunjuk lagi.</item>
         <item>Animasi pembuka: intro singkat dengan warna tema Anda. Pilih Mati, Cepat, atau Default di Tampilan atau di layar Setelan utama.</item>
         <item>Yang baru: daftar ini, langsung di Setelan.</item>

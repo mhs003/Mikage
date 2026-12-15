@@ -1,4 +1,4 @@
-# Builds TwinnDroid and runs the unit tests on every push and pull request,
+# Builds Mikage and runs the unit tests on every push and pull request,
 # so a broken change shows up before it gets merged.
 #
 # It deliberately doesn't upload the APK anywhere: the only official downloads

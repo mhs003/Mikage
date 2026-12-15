@@ -43,9 +43,9 @@ body:
         - label: In a space
         - label: In Lab
   - type: input
-    id: twinndroid-version
+    id: mikage-version
     attributes:
-      label: TwinnDroid version
+      label: Mikage version
   - type: input
     id: android-version
     attributes:

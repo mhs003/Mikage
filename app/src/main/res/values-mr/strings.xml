@@ -2,8 +2,8 @@
 <!-- Marathi translation. -->
 <resources>
     <string name="channel_updates">क्लोन अपडेट</string>
-    <string name="channel_app_updates">TwinnDroid अपडेट</string>
-    <string name="update_notice_title">TwinnDroid %1$s आले आहे</string>
+    <string name="channel_app_updates">Mikage अपडेट</string>
+    <string name="update_notice_title">Mikage %1$s आले आहे</string>
     <string name="update_notice_text">नवीन काय आहे पाहण्यासाठी आणि अपडेट करण्यासाठी टॅप करा.</string>
     <string name="clone_update_one">क्लोन अपडेट उपलब्ध आहे</string>
     <string name="clone_update_many">उपलब्ध क्लोन अपडेट: %1$d</string>
@@ -33,41 +33,41 @@
     <string name="tap_to_return">परत जाण्यासाठी कुठेही टॅप करा</string>
     <string name="credit_made_by">निर्माते</string>
     <string name="update_title">अपडेट उपलब्ध आहे</string>
-    <string name="update_versions">TwinnDroid %1$s आले आहे. तुमच्याकडे %2$s आहे.</string>
+    <string name="update_versions">Mikage %1$s आले आहे. तुमच्याकडे %2$s आहे.</string>
     <string name="update_now">आता अपडेट करा</string>
     <string name="update_dismiss">बंद करा</string>
     <string name="update_none">तुम्ही नवीनतम आवृत्तीवर आहात.</string>
     <string name="settings">सेटिंग्ज</string>
     <string name="language">भाषा</string>
-    <string name="language_desc">TwinnDroid ची भाषा निवडा. क्लोनवर याचा परिणाम होत नाही.</string>
+    <string name="language_desc">Mikage ची भाषा निवडा. क्लोनवर याचा परिणाम होत नाही.</string>
     <string name="language_system">सिस्टम डीफॉल्ट</string>
     <string name="language_hint">काही भाषांतरे अचूक नसू शकतात. GitHub वर सुधारणांचे स्वागत आहे.</string>
     <string name="appearance">स्वरूप</string>
-    <string name="appearance_desc">थीम, सानुकूल रंग, मजकूराचा आकार आणि TwinnDroid अ‍ॅप आयकन.</string>
+    <string name="appearance_desc">थीम, सानुकूल रंग, मजकूराचा आकार आणि Mikage अ‍ॅप आयकन.</string>
     <string name="appearance_open">स्वरूप सेटिंग्ज उघडा</string>
     <string name="shizuku_title">Shizuku (ऐच्छिक)</string>
     <string name="shizuku_ready">✓ तयार — क्लोन पुष्टीकरण संवादाशिवाय इंस्टॉल होतात.</string>
-    <string name="shizuku_unauthorized">Shizuku चालू आहे, पण TwinnDroid ला अजून परवानगी मिळालेली नाही.</string>
+    <string name="shizuku_unauthorized">Shizuku चालू आहे, पण Mikage ला अजून परवानगी मिळालेली नाही.</string>
     <string name="shizuku_not_running">चालू नाही. न विचारता इंस्टॉल आणि पार्श्वभूमीत आपोआप अपडेटसाठी Shizuku इंस्टॉल करा आणि वायरलेस डीबगिंगने सुरू करा (रूटची गरज नाही).</string>
-    <string name="shizuku_authorize">TwinnDroid ला परवानगी द्या</string>
+    <string name="shizuku_authorize">Mikage ला परवानगी द्या</string>
     <string name="shizuku_get">Shizuku मिळवा</string>
     <string name="shizuku_use">इंस्टॉलसाठी Shizuku वापरा</string>
     <string name="shizuku_use_desc">उपलब्ध नसल्यास Android इंस्टॉलर वापरला जाईल.</string>
     <string name="updates">अपडेट</string>
-    <string name="updates_desc">TwinnDroid दर काही तासांनी क्लोनचे मूळ अ‍ॅप अपडेट झाले का ते तपासते आणि तुम्हाला कळवते. पुन्हा बनवल्यावर क्लोनचा डेटा आणि लॉगिन टिकून राहतो, कारण तो त्याच कीने साइन होतो.</string>
+    <string name="updates_desc">Mikage दर काही तासांनी क्लोनचे मूळ अ‍ॅप अपडेट झाले का ते तपासते आणि तुम्हाला कळवते. पुन्हा बनवल्यावर क्लोनचा डेटा आणि लॉगिन टिकून राहतो, कारण तो त्याच कीने साइन होतो.</string>
     <string name="auto_update">पार्श्वभूमीत आपोआप अपडेट</string>
     <string name="auto_update_desc">शांतपणे पुन्हा बनवते आणि इंस्टॉल करते. Shizuku आवश्यक.</string>
-    <string name="check_app_updates">TwinnDroid अपडेट तपासा</string>
+    <string name="check_app_updates">Mikage अपडेट तपासा</string>
     <string name="check_app_updates_desc">अ‍ॅप उघडल्यावर GitHub वर नवीन रिलीज तपासते.</string>
     <string name="check_now">आता तपासा</string>
     <string name="signing_key">साइनिंग की</string>
-    <string name="signing_key_desc">सर्व क्लोन या कीने साइन होतात. तिचा बॅकअप घ्या — TwinnDroid पुन्हा इंस्टॉल केल्यानंतर विद्यमान क्लोन अपडेट करण्यासाठी हीच की लागेल.</string>
+    <string name="signing_key_desc">सर्व क्लोन या कीने साइन होतात. तिचा बॅकअप घ्या — Mikage पुन्हा इंस्टॉल केल्यानंतर विद्यमान क्लोन अपडेट करण्यासाठी हीच की लागेल.</string>
     <string name="export">एक्सपोर्ट</string>
     <string name="import_">इम्पोर्ट</string>
     <string name="export_failed">एक्सपोर्ट अयशस्वी: %1$s</string>
-    <string name="key_invalid">वैध TwinnDroid की नाही: %1$s</string>
+    <string name="key_invalid">वैध Mikage की नाही: %1$s</string>
     <string name="backup_title">बॅकअप आणि पुनर्संचयन</string>
-    <string name="backup_desc">तुमची क्लोन यादी, साइनिंग की, इम्पोर्ट केलेले APK, आयकन आणि सेटिंग्ज एका फाइलमध्ये जतन करते. TwinnDroid पुन्हा इंस्टॉल केल्यानंतर किंवा नवीन फोनवर ती पुनर्संचयित करा, तुमचे क्लोन अपडेट होत राहतील.</string>
+    <string name="backup_desc">तुमची क्लोन यादी, साइनिंग की, इम्पोर्ट केलेले APK, आयकन आणि सेटिंग्ज एका फाइलमध्ये जतन करते. Mikage पुन्हा इंस्टॉल केल्यानंतर किंवा नवीन फोनवर ती पुनर्संचयित करा, तुमचे क्लोन अपडेट होत राहतील.</string>
     <string name="back_up">बॅकअप घ्या</string>
     <string name="restore">पुनर्संचयित करा</string>
     <string name="backup_saved">बॅकअप जतन केला.</string>
@@ -75,18 +75,18 @@
     <string name="backup_restored">बॅकअप पुनर्संचयित झाला. तुमचे क्लोन परत आले.</string>
     <string name="restore_failed">पुनर्संचयन अयशस्वी: %1$s</string>
     <string name="about">माहिती</string>
-    <string name="about_desc">क्लोन हे स्वतंत्रपणे इंस्टॉल केलेले खरे अ‍ॅप्स आहेत: TwinnDroid APK मधील पॅकेज नाव, प्रोव्हायडर authority आणि सानुकूल परवानग्यांचे नाव बदलते, तुमचे नाव/आयकन/परवानगी बदल लागू करते, आणि पुन्हा साइन करते. TwinnDroid मध्ये काहीही चालत नाही आणि रूटची गरज नाही.</string>
+    <string name="about_desc">क्लोन हे स्वतंत्रपणे इंस्टॉल केलेले खरे अ‍ॅप्स आहेत: Mikage APK मधील पॅकेज नाव, प्रोव्हायडर authority आणि सानुकूल परवानग्यांचे नाव बदलते, तुमचे नाव/आयकन/परवानगी बदल लागू करते, आणि पुन्हा साइन करते. Mikage मध्ये काहीही चालत नाही आणि रूटची गरज नाही.</string>
     <string name="official_build">अधिकृत बिल्ड</string>
     <string name="unofficial_build">अनधिकृत बिल्ड</string>
     <string name="unofficial_build_desc">ही प्रत अधिकृत कीने साइन केलेली नाही, त्यामुळे ती GitHub वरील अधिकृत रिलीजमधून आलेली नाही. तिच्यात बदल केलेले असू शकतात.</string>
     <string name="access_all_files">सर्व फाइल्सचा अ‍ॅक्सेस</string>
     <string name="access_install_apps">अज्ञात अ‍ॅप्स इंस्टॉल करा</string>
     <string name="access_overlay">इतर अ‍ॅप्सवर दाखवा</string>
-    <string name="install_perm_title">TwinnDroid ला अ‍ॅप्स इंस्टॉल करण्याची परवानगी हवी आहे</string>
+    <string name="install_perm_title">Mikage ला अ‍ॅप्स इंस्टॉल करण्याची परवानगी हवी आहे</string>
     <string name="install_perm_desc">एकदा परवानगी द्या, किंवा न विचारता इंस्टॉलसाठी सेटिंग्जमध्ये Shizuku सेट करा.</string>
     <string name="remove_clone_title">%1$s काढायचे?</string>
-    <string name="remove_clone_installed">हे फक्त TwinnDroid मधून काढते. इंस्टॉल केलेला क्लोन डिव्हाइसवर राहील; तो पूर्णपणे काढायचा असल्यास वेगळा अनइंस्टॉल करा.</string>
-    <string name="remove_clone_desc">हे TwinnDroid मधून क्लोनच्या सेटिंग्ज काढते.</string>
+    <string name="remove_clone_installed">हे फक्त Mikage मधून काढते. इंस्टॉल केलेला क्लोन डिव्हाइसवर राहील; तो पूर्णपणे काढायचा असल्यास वेगळा अनइंस्टॉल करा.</string>
+    <string name="remove_clone_desc">हे Mikage मधून क्लोनच्या सेटिंग्ज काढते.</string>
     <string name="empty_title">अजून क्लोन नाहीत</string>
     <string name="empty_desc">स्वतःचे लॉगिन, नाव आणि आयकन असलेली अ‍ॅपची दुसरी प्रत बनवा.</string>
     <string name="empty_button">पहिला क्लोन बनवा</string>
@@ -112,7 +112,7 @@
     <string name="allowed">परवानगी आहे</string>
     <string name="not_allowed">अजून परवानगी नाही</string>
     <string name="open_settings">सेटिंग्ज उघडा</string>
-    <string name="access_sheet_tip">टीप: सेटिंग्जमध्ये Shizuku ला परवानगी असल्यास TwinnDroid या एका टॅपमध्ये देऊ शकते.</string>
+    <string name="access_sheet_tip">टीप: सेटिंग्जमध्ये Shizuku ला परवानगी असल्यास Mikage या एका टॅपमध्ये देऊ शकते.</string>
     <string name="err_package_invalid">वैध पॅकेज नाव नाही</string>
     <string name="err_package_same">मूळ पॅकेजपेक्षा वेगळे असले पाहिजे</string>
     <string name="err_package_used">दुसरा क्लोन हे पॅकेज आधीच वापरतो</string>
@@ -147,7 +147,7 @@
     <string name="advanced">प्रगत</string>
     <string name="debuggable">डीबग करण्यायोग्य</string>
     <string name="debuggable_desc">adb / Android Studio ने क्लोन तपासू देते.</string>
-    <string name="resign_note">क्लोन TwinnDroid च्या कीने पुन्हा साइन होतात. स्वतःची सही तपासणारी किंवा Play Integrity वापरणारी अ‍ॅप्स (बहुतेक बँकिंग अ‍ॅप्स, काही गेम्स, मूळ अ‍ॅपशी जोडलेले Google साइन-इन) लॉगिन नाकारू शकतात.</string>
+    <string name="resign_note">क्लोन Mikage च्या कीने पुन्हा साइन होतात. स्वतःची सही तपासणारी किंवा Play Integrity वापरणारी अ‍ॅप्स (बहुतेक बँकिंग अ‍ॅप्स, काही गेम्स, मूळ अ‍ॅपशी जोडलेले Google साइन-इन) लॉगिन नाकारू शकतात.</string>
     <string name="style">शैली</string>
     <string name="badge_colour">बॅजचा रंग</string>
     <string name="badge_text">बॅज मजकूर (2 अक्षरांपर्यंत)</string>
@@ -179,7 +179,7 @@
     <string name="fmt_merged">एकत्रित</string>
     <string name="fmt_apk_desc">एक इंस्टॉल करता येणारी फाइल. फक्त split APK नसलेल्या अ‍ॅप्ससाठी.</string>
     <string name="fmt_merged_desc">split एका इंस्टॉल करता येणाऱ्या APK मध्ये एकत्र. पुन्हा साइन केलेले, त्यामुळे मूळ अ‍ॅप अपडेट करू शकत नाही.</string>
-    <string name="fmt_apks_desc">मूळ split संच. SAI किंवा TwinnDroid ने इंस्टॉल करा.</string>
+    <string name="fmt_apks_desc">मूळ split संच. SAI किंवा Mikage ने इंस्टॉल करा.</string>
     <string name="fmt_xapk_desc">अ‍ॅप माहिती आणि आयकनसह APKPure-शैलीचे बंडल.</string>
     <string name="fmt_apkm_desc">APKMirror-शैलीचे बंडल (एन्क्रिप्ट न केलेले).</string>
     <string name="fmt_apk_split_warning">हे अ‍ॅप split APK वापरते, त्यामुळे एक .apk इंस्टॉल होणार नाही. त्याऐवजी एकत्रित APK निवडा.</string>
@@ -202,7 +202,7 @@
     <string name="material_you_desc">तुमच्या वॉलपेपरचे रंग वापरा</string>
     <string name="presets">प्रीसेट</string>
     <string name="match_icon">अ‍ॅप आयकन जुळवा</string>
-    <string name="match_icon_desc">प्रीसेटसोबत TwinnDroid चा स्वतःचा आयकनही बदला</string>
+    <string name="match_icon_desc">प्रीसेटसोबत Mikage चा स्वतःचा आयकनही बदला</string>
     <string name="bg_effects">पार्श्वभूमी आणि इफेक्ट</string>
     <string name="bg_animation">पार्श्वभूमी अ‍ॅनिमेशन</string>
     <string name="home_header">होम हेडर</string>
@@ -221,16 +221,16 @@
     <string name="text_size">मजकूराचा आकार</string>
     <string name="text_size_hint">सिस्टम मजकूर आकाराच्या %1$d%%</string>
     <string name="app_icon">अ‍ॅप आयकन</string>
-    <string name="app_icon_desc">अ‍ॅप ड्रॉवरमध्ये दिसणारा TwinnDroid आयकन निवडा.</string>
+    <string name="app_icon_desc">अ‍ॅप ड्रॉवरमध्ये दिसणारा Mikage आयकन निवडा.</string>
     <string name="own_image">तुमचे स्वतःचे चित्र</string>
-    <string name="own_image_desc">Android अ‍ॅप्सना त्यांचा खरा आयकन कोणत्याही चित्राने बदलू देत नाही, म्हणून TwinnDroid तुमचे चित्र आणि नाव असलेला होम स्क्रीन शॉर्टकट जोडते.</string>
+    <string name="own_image_desc">Android अ‍ॅप्सना त्यांचा खरा आयकन कोणत्याही चित्राने बदलू देत नाही, म्हणून Mikage तुमचे चित्र आणि नाव असलेला होम स्क्रीन शॉर्टकट जोडते.</string>
     <string name="choose_image_short">चित्र निवडा</string>
     <string name="change_image">चित्र बदला</string>
     <string name="shortcut_unsupported">तुमचा लाँचर शॉर्टकट जोडण्यास समर्थन देत नाही.</string>
     <string name="add_home">होम स्क्रीनवर जोडा</string>
     <string name="switch_icon_title">%1$s आयकनवर बदलायचे?</string>
-    <string name="switch_icon_desc">TwinnDroid मधून बाहेर पडल्यावर नवीन आयकन लागू होईल. होम स्क्रीनवरील TwinnDroid शॉर्टकट गायब होऊ शकतो; तो अ‍ॅप ड्रॉवरमधून पुन्हा जोडा.</string>
-    <string name="bg_desc">TwinnDroid च्या स्क्रीनमागे चालणारे अ‍ॅनिमेशन. TwinnDroid स्क्रीनवर नसताना ते थांबते.</string>
+    <string name="switch_icon_desc">Mikage मधून बाहेर पडल्यावर नवीन आयकन लागू होईल. होम स्क्रीनवरील Mikage शॉर्टकट गायब होऊ शकतो; तो अ‍ॅप ड्रॉवरमधून पुन्हा जोडा.</string>
+    <string name="bg_desc">Mikage च्या स्क्रीनमागे चालणारे अ‍ॅनिमेशन. Mikage स्क्रीनवर नसताना ते थांबते.</string>
     <string name="inspired_morphe">Morphe Patcher पासून प्रेरित.</string>
     <string name="preview_bg">पार्श्वभूमी पहा</string>
     <string name="parallax_desc">फोन तिरका केल्यावर पार्श्वभूमी हलकेच सरकते</string>
@@ -291,7 +291,7 @@
     <string name="tab_sandbox">सँडबॉक्स</string>
     <string name="sandbox_title">सँडबॉक्स</string>
     <string name="sandbox_subtitle">तुमच्या फोनवरील वेगळी जागा, जी Android स्वतः वेगळी ठेवते.</string>
-    <string name="sandbox_admin_desc">TwinnDroid ला सँडबॉक्स वर्क प्रोफाइल तयार करू आणि सांभाळू देते. तुमच्या उर्वरित फोनवर त्याचे नियंत्रण नाही.</string>
+    <string name="sandbox_admin_desc">Mikage ला सँडबॉक्स वर्क प्रोफाइल तयार करू आणि सांभाळू देते. तुमच्या उर्वरित फोनवर त्याचे नियंत्रण नाही.</string>
     <string name="sandbox_setup_title">तुमचा सँडबॉक्स तयार करा</string>
     <string name="sandbox_setup_desc">सँडबॉक्समधील अ‍ॅप्सना स्वतःचे स्टोरेज, खाती आणि संपर्क मिळतात आणि ती उर्वरित फोन पाहू शकत नाहीत. तुम्ही कोणतेही अ‍ॅप न बदलता जोडू शकता, क्लोन न होणारीही, आणि परवानगी देणाऱ्या अ‍ॅप्सचे हवे तितके क्लोन. Android तुम्हाला छोट्या सेटअपमधून नेईल.</string>
     <string name="sandbox_setup_button">सँडबॉक्स तयार करा</string>
@@ -344,7 +344,7 @@
     <string name="perm_nearby">जवळची डिव्हाइस</string>
     <string name="perm_sensors">शरीर आणि हालचाल सेन्सर</string>
     <string name="sandbox_auto_freeze">ऑटो-फ्रीझ</string>
-    <string name="sandbox_auto_freeze_desc">स्क्रीन लॉक झाल्यावर हे अ‍ॅप गोठवते. TwinnDroid किंवा शॉर्टकटवरून उघडल्यास ते पुन्हा जागे होते.</string>
+    <string name="sandbox_auto_freeze_desc">स्क्रीन लॉक झाल्यावर हे अ‍ॅप गोठवते. Mikage किंवा शॉर्टकटवरून उघडल्यास ते पुन्हा जागे होते.</string>
     <string name="sandbox_auto_freeze_running">फोन लॉक झाल्यावर सँडबॉक्स अ‍ॅप्स गोठवण्याची वाट पाहत आहे</string>
     <string name="sandbox_skip_playing">ऑडिओ चालू असताना वगळा</string>
     <string name="sandbox_skip_playing_desc">काही चालू असताना लॉक फोनवर अ‍ॅप्स जागी ठेवते.</string>
@@ -353,7 +353,7 @@
     <string name="sandbox_shortcut">शॉर्टकट जोडा</string>
     <string name="sandbox_send_files">फाइल्स आत पाठवा</string>
     <string name="sandbox_bring_files">फाइल्स बाहेर आणा</string>
-    <string name="sandbox_files_saved">सँडबॉक्समध्ये Download/TwinnDroid मध्ये जतन केले.</string>
+    <string name="sandbox_files_saved">सँडबॉक्समध्ये Download/Mikage मध्ये जतन केले.</string>
     <string name="sandbox_payment">NFC पेमेंट स्टब</string>
     <string name="sandbox_payment_desc">कॉन्टॅक्टलेस पेमेंट सेटिंग दिसू देते, जेणेकरून सँडबॉक्समधील पेमेंट अ‍ॅप्स NFC वापरू शकतील.</string>
     <string name="chip_in_sandbox">सँडबॉक्समध्ये</string>
@@ -362,7 +362,7 @@
     <string name="cell_normal">सामान्य क्लोन</string>
     <string name="cell_outside">तुमच्या इतर अ‍ॅप्ससोबत इंस्टॉल</string>
     <string name="cell_in_sandbox">सँडबॉक्समध्ये इंस्टॉल करा</string>
-    <string name="cell_in_sandbox_desc">TwinnDroid च्या वर्क प्रोफाइलमध्ये, उर्वरित फोनपासून वेगळे चालते.</string>
+    <string name="cell_in_sandbox_desc">Mikage च्या वर्क प्रोफाइलमध्ये, उर्वरित फोनपासून वेगळे चालते.</string>
     <string name="cell_sandbox_missing">आधी सँडबॉक्स टॅबमधून सँडबॉक्स तयार करा.</string>
     <string name="cell_harden">हा क्लोन मजबूत करा</string>
     <string name="cell_harden_desc">ही प्रत इतर अ‍ॅप्सपासून वेगळी करते, तुमच्या इतर क्लोनपासूनही. हे Android लागू करते, त्यामुळे अ‍ॅप ते टाळू शकत नाही.</string>
@@ -385,7 +385,7 @@
     <string name="cell_reinstall_warning">साइनिंग की बदलणे, किंवा क्लोन सँडबॉक्समध्ये आणणे किंवा बाहेर नेणे यासाठी नवीन इंस्टॉल लागते. आधी जुनी प्रत अनइंस्टॉल करा; तिचा डेटा सोबत येणार नाही.</string>
     <string name="tamper_try_sandbox">त्याऐवजी सँडबॉक्स टॅब वापरून पहा: तो मूळ अ‍ॅप न बदलता दुसऱ्या प्रतीसारखे चालवतो.</string>
     <string name="sandbox_no_answer">सँडबॉक्सने उत्तर दिले नाही. वर्क अ‍ॅप्स चालू आहेत का ते पाहा आणि पुन्हा प्रयत्न करा.</string>
-    <string name="sandbox_files_out">तुमच्या फोनवर Download/TwinnDroid मध्ये जतन केले.</string>
+    <string name="sandbox_files_out">तुमच्या फोनवर Download/Mikage मध्ये जतन केले.</string>
     <string name="sandbox_install_blocked">सँडबॉक्सला अ‍ॅप्स इंस्टॉल करण्याची परवानगी हवी. त्यासाठी \"या स्रोतावरून परवानगी द्या\" चालू करा आणि पुन्हा प्रयत्न करा.</string>
     <string name="tamper_add_to_sandbox">मूळ अ‍ॅप सँडबॉक्समध्ये जोडा</string>
     <string name="cell_tamper_note">मजबूत केल्याने हे अ‍ॅप दुरुस्त होणार नाही. ते प्रत्येक बदललेली प्रत नाकारते, आणि क्लोन नेहमीच बदललेली प्रत असते. मागे जा आणि मूळ अ‍ॅप सँडबॉक्समध्ये जोडा वर टॅप करा.</string>
@@ -414,8 +414,8 @@
     <string name="sandbox_add_title">सँडबॉक्समध्ये जोडा</string>
     <string name="sandbox_add_app_desc">तुमच्याकडे आधीच असलेल्या ॲपची न बदललेली प्रत</string>
     <string name="sandbox_add_apk_desc">.apk, .apks, .xapk किंवा .apkm फाइल</string>
-    <string name="sandbox_send_files_desc">सँडबॉक्समधील Download/TwinnDroid मध्ये फाइल्स कॉपी करते</string>
-    <string name="sandbox_bring_files_desc">सँडबॉक्समधून तुमच्या Download/TwinnDroid मध्ये फाइल्स कॉपी करते</string>
+    <string name="sandbox_send_files_desc">सँडबॉक्समधील Download/Mikage मध्ये फाइल्स कॉपी करते</string>
+    <string name="sandbox_bring_files_desc">सँडबॉक्समधून तुमच्या Download/Mikage मध्ये फाइल्स कॉपी करते</string>
     <string name="spaces_new">नवीन स्पेस</string>
     <string name="spaces_default_name">स्पेस %1$d</string>
     <string name="spaces_create">तयार करा</string>
@@ -431,20 +431,20 @@
     <string name="spaces_full">हा फोन आणखी स्पेसला परवानगी देत नाही.</string>
     <string name="spaces_failed">हे काम केले नाही: %1$s</string>
     <string name="spaces_add_hint">ॲपची न बदललेली प्रत या स्पेसमध्ये जोडते. ती नवीन डेटाने सुरू होते.</string>
-    <string name="lab_title">TwinnDroid Lab (प्रायोगिक)</string>
+    <string name="lab_title">Mikage Lab (प्रायोगिक)</string>
     <string name="lab_desc">एक वेगळे ॲप जे स्वतःच्या आत ॲप्स चालवते, संख्येला मर्यादा नाही. पण ते त्यांना वेगळे ठेवत नाही: Lab मधील ॲप्स एकमेकांचा डेटा वाचू शकतात, म्हणून त्यात काहीही संवेदनशील ठेवू नका. खऱ्या वेगळेपणासाठी सँडबॉक्स किंवा स्पेस वापरा.</string>
     <string name="lab_open">Lab उघडा</string>
     <string name="lab_get">Lab मिळवा</string>
-    <string name="update_in_app">TwinnDroid मध्येच अपडेट डाउनलोड आणि इंस्टॉल करा</string>
+    <string name="update_in_app">Mikage मध्येच अपडेट डाउनलोड आणि इंस्टॉल करा</string>
     <string name="update_in_app_desc">ब्राउझरची गरज नाही. डाउनलोड आधी अधिकृत साइनिंग कीने तपासले जाते.</string>
     <string name="update_downloading">अपडेट डाउनलोड होत आहे…</string>
     <string name="update_checking">डाउनलोड तपासले जात आहे…</string>
     <string name="update_installing">Android कडे सोपवले जात आहे…</string>
     <string name="update_open_page">रिलीज पेज उघडा</string>
     <string name="update_err_download">डाउनलोड पूर्ण झाले नाही.</string>
-    <string name="update_err_signer">डाउनलोड TwinnDroid च्या अधिकृत कीने साइन केलेले नाही, म्हणून इंस्टॉल केले नाही.</string>
+    <string name="update_err_signer">डाउनलोड Mikage च्या अधिकृत कीने साइन केलेले नाही, म्हणून इंस्टॉल केले नाही.</string>
     <string name="update_err_older">डाउनलोड तुमच्याकडील आवृत्तीपेक्षा नवीन नाही.</string>
-    <string name="update_err_unreadable">डाउनलोड TwinnDroid अपडेट म्हणून वाचता आले नाही.</string>
+    <string name="update_err_unreadable">डाउनलोड Mikage अपडेट म्हणून वाचता आले नाही.</string>
     <string name="update_err_install">Android ला अपडेट इंस्टॉल करता आले नाही.</string>
     <string name="spaces_pause">रीस्टार्ट होईपर्यंत थांबवा</string>
     <string name="spaces_resume">स्पेस पुन्हा सुरू करा</string>
@@ -460,7 +460,7 @@
         <item quantity="one">%1$d स्पेस पुन्हा तयार करायची?</item>
         <item quantity="other">%1$d स्पेस पुन्हा तयार करायच्या?</item>
     </plurals>
-    <string name="spaces_restore_desc">या बॅकअपमध्ये स्पेस होत्या. TwinnDroid त्या पुन्हा तयार करू शकते आणि या फोनवर इंस्टॉल असलेली ॲप्स जोडू शकते. त्यांचा डेटा आणि लॉगिन बॅकअपमध्ये नाहीत, म्हणून त्या नव्याने सुरू होतील. Shizuku लागते.</string>
+    <string name="spaces_restore_desc">या बॅकअपमध्ये स्पेस होत्या. Mikage त्या पुन्हा तयार करू शकते आणि या फोनवर इंस्टॉल असलेली ॲप्स जोडू शकते. त्यांचा डेटा आणि लॉगिन बॅकअपमध्ये नाहीत, म्हणून त्या नव्याने सुरू होतील. Shizuku लागते.</string>
     <string name="spaces_restore_skipped">येथे इंस्टॉल नसल्यामुळे वगळले: %1$s</string>
     <plurals name="spaces_restored">
         <item quantity="one">%1$d स्पेस पुन्हा तयार केली.</item>
@@ -472,9 +472,9 @@
     <string name="help_feedback_desc">बग सापडला, कल्पना आहे किंवा एखादे ॲप चालत नाही? GitHub वर मला कळवा.</string>
     <string name="report_title">समस्या कळवा</string>
     <string name="report_bug">बग रिपोर्ट</string>
-    <string name="report_bug_desc">TwinnDroid मध्ये काहीतरी नीट चालत नाही.</string>
+    <string name="report_bug_desc">Mikage मध्ये काहीतरी नीट चालत नाही.</string>
     <string name="report_suggestion">सूचना</string>
-    <string name="report_suggestion_desc">TwinnDroid आणखी चांगले करण्यासाठी एक कल्पना.</string>
+    <string name="report_suggestion_desc">Mikage आणखी चांगले करण्यासाठी एक कल्पना.</string>
     <string name="report_app">ॲप क्लोन होत नाही किंवा चालत नाही</string>
     <string name="report_app_desc">एखादे विशिष्ट ॲप क्लोन म्हणून, सँडबॉक्समध्ये किंवा स्पेसमध्ये अयशस्वी होते.</string>
     <string name="report_send">पाठवा</string>
@@ -497,7 +497,7 @@
     <string name="report_field_tamper">टॅम्पर स्कॅनचा निकाल</string>
     <string name="report_field_problem">काय बिघडते आहे?</string>
     <string name="report_field_tried">तुम्ही कुठे करून पाहिले?</string>
-    <string name="report_field_version">TwinnDroid आवृत्ती</string>
+    <string name="report_field_version">Mikage आवृत्ती</string>
     <string name="report_field_official">हा अधिकृत बिल्ड आहे का?</string>
     <string name="report_field_android">Android आवृत्ती</string>
     <string name="report_field_phone">फोनचे मॉडेल</string>
@@ -532,13 +532,13 @@
     <string name="start_try_space">स्पेसमध्ये करून पाहा</string>
     <string name="start_try_sandbox">सँडबॉक्स वापरा</string>
     <string name="test_launch">चाचणी सुरू करा</string>
-    <string name="lab_getting">TwinnDroid Lab मिळवत आहे</string>
-    <string name="lab_downloading">TwinnDroid Lab डाउनलोड होत आहे…</string>
+    <string name="lab_getting">Mikage Lab मिळवत आहे</string>
+    <string name="lab_downloading">Mikage Lab डाउनलोड होत आहे…</string>
     <string name="lab_err_install">Android ला Lab इंस्टॉल करता आले नाही.</string>
     <string name="lab_looking">नवीनतम Lab शोधत आहे…</string>
     <string name="lab_not_attached">Lab अजून नवीनतम रिलीझसोबत जोडलेले नाही.</string>
     <string name="lab_err_signer">डाउनलोड Lab च्या कीने साइन केलेले नाही, म्हणून ते इंस्टॉल केले नाही.</string>
-    <string name="lab_err_unreadable">डाउनलोड TwinnDroid Lab म्हणून वाचता आले नाही.</string>
+    <string name="lab_err_unreadable">डाउनलोड Mikage Lab म्हणून वाचता आले नाही.</string>
     <string name="lab_play_protect">Play Protect बहुधा Lab ला असुरक्षित ॲप म्हणेल, कारण ते Android च्या जुन्या आवृत्तीसाठी बनवले आहे. स्वतःमध्ये इतर ॲप्स चालवण्यासाठी Lab ला असेच असावे लागते. इंस्टॉल करण्यासाठी आधी अधिक तपशील आणि मग तरीही इंस्टॉल करा वर टॅप करा.</string>
     <string name="hints_got_it">समजले</string>
     <string name="hints_skip">सूचना वगळा</string>
@@ -557,7 +557,7 @@
     <string name="hint_new_pick_more">तुम्ही या फोनवर इंस्टॉल केलेल्या ॲपचा क्लोन बनवू शकता, किंवा वरच्या बटणाने APK फाइलपासून सुरुवात करू शकता. बनण्यापूर्वी नाव आणि आयकॉन बदलता येतात.</string>
     <string name="hint_editor_tamper_title">क्लोन ओळख</string>
     <string name="hint_editor_tamper_body">हे ॲप क्लोन असल्याचे ओळखून चालण्यास नकार देऊ शकते.</string>
-    <string name="hint_editor_tamper_more">बँकिंग ॲप्स आणि काही गेम्स त्यात बदल झाला आहे का ते तपासतात. क्लोन म्हणून चालले नाही, तर त्याऐवजी मूळ ॲप सँडबॉक्समध्ये किंवा स्पेसमध्ये जोडा, किंवा TwinnDroid Lab मध्ये वापरून पहा.</string>
+    <string name="hint_editor_tamper_more">बँकिंग ॲप्स आणि काही गेम्स त्यात बदल झाला आहे का ते तपासतात. क्लोन म्हणून चालले नाही, तर त्याऐवजी मूळ ॲप सँडबॉक्समध्ये किंवा स्पेसमध्ये जोडा, किंवा Mikage Lab मध्ये वापरून पहा.</string>
     <string name="hint_editor_build_title">क्लोन बनवा</string>
     <string name="hint_editor_build_body">हे तुमचा क्लोन बनवते आणि इंस्टॉल करते.</string>
     <string name="hint_editor_build_more">ॲपला नवीन पॅकेज नाव आणि सिग्नेचर मिळते, त्यामुळे ते मूळ ॲपला हात लावत नाही. तुम्ही कधीही परत येऊन गोष्टी बदलू शकता, मग पुन्हा बनवू शकता.</string>
@@ -600,7 +600,7 @@
     <string name="whats_new_full">संपूर्ण चेंजलॉग</string>
     <string-array name="whats_new_latest">
         <item>हलके स्पेस: नवीन स्पेसमध्ये आता YouTube, कॅमेरा आणि गॅलरीसारख्या प्रत्येक आधीपासूनच्या अ‍ॅपची प्रत येत नाही. जुन्या स्पेससाठी, स्पेसच्या मेनूमधील जास्तीचे अ‍ॅप काढा वापरा.</item>
-        <item>अपडेट सूचना: TwinnDroid स्वतः अपडेट डाउनलोड करण्यासाठी सेट नसेल, तर नवीन आवृत्ती आल्यावर ते एक सूचना पाठवते.</item>
+        <item>अपडेट सूचना: Mikage स्वतः अपडेट डाउनलोड करण्यासाठी सेट नसेल, तर नवीन आवृत्ती आल्यावर ते एक सूचना पाठवते.</item>
         <item>अ‍ॅप जोडा यादी: सँडबॉक्समध्ये आता ती कुठूनही स्क्रोल होते, फक्त एका भागातून नाही.</item>
         <item>क्लोन अपडेटच्या सूचना आता तुमच्या भाषेत आहेत.</item>
     </string-array>
@@ -609,10 +609,10 @@
         <item>स्पेसमधील ॲप्ससाठी शॉर्टकट: ॲपच्या मेनूमधून जोडा, किंवा तुमच्या लाँचरमध्ये सँडबॉक्स ॲप खाली.</item>
         <item>स्पेससाठी आणखी: एडिटरमधून मूळ ॲप एखाद्या स्पेसमध्ये इंस्टॉल करा, आणि एखादी स्पेस रीस्टार्ट होईपर्यंत थांबवा.</item>
         <item>समस्या कळवा: सेटिंग्ज → मदत आणि अभिप्राय तुमचे ॲप, आवृत्ती आणि फोन आधीच भरलेला GitHub फॉर्म उघडते. तुम्ही GitHub वर सबमिट करेपर्यंत काहीही पाठवले जात नाही.</item>
-        <item>ॲपमधील अपडेट्स: डीफॉल्टने बंद. सेटिंग्ज → अपडेट मध्ये चालू करा, मग TwinnDroid अधिकृत अपडेट डाउनलोड करते, ते माझ्या कीने साइन केलेले आहे का ते तपासते, आणि मग Android तुम्हाला विचारते.</item>
+        <item>ॲपमधील अपडेट्स: डीफॉल्टने बंद. सेटिंग्ज → अपडेट मध्ये चालू करा, मग Mikage अधिकृत अपडेट डाउनलोड करते, ते माझ्या कीने साइन केलेले आहे का ते तपासते, आणि मग Android तुम्हाला विचारते.</item>
         <item>ॲपमध्ये Lab मिळवा: ॲपमधील अपडेट्सचाच स्विच वापरते, आणि Android चा इंस्टॉलर उघडण्यापूर्वी Lab ची स्वतःची की तपासते.</item>
         <item>सुरू का होत नाही? हे क्लोनच्या मेनूमध्ये आहे, आणि बिल्डनंतर चाचणी सुरू करा वर. ते क्लोन काही सेकंद चालवते आणि तो का बंद झाला ते सोप्या शब्दांत सांगते.</item>
-        <item>TwinnDroid Lab: एक प्रायोगिक सोबती ॲप आणि वेगळे डाउनलोड, ज्यात Lab मध्ये उघडा लिंक आहे.</item>
+        <item>Mikage Lab: एक प्रायोगिक सोबती ॲप आणि वेगळे डाउनलोड, ज्यात Lab मध्ये उघडा लिंक आहे.</item>
         <item>पहिल्यांदाच्या सूचना: नवीन इंस्टॉलवर प्रत्येक स्क्रीनवर एकदा दिसतात. कधीही वगळा, आणि सेटिंग्ज → मदत आणि अभिप्राय → सूचना पुन्हा दाखवा मधून परत आणा.</item>
         <item>सुरुवातीचे ॲनिमेशन: तुमच्या थीमच्या रंगांत एक छोटा इंट्रो. स्वरूप मध्ये किंवा मुख्य सेटिंग्ज स्क्रीनवर बंद, जलद किंवा डीफॉल्ट निवडा.</item>
         <item>नवीन काय आहे: ही यादी, इथेच सेटिंग्जमध्ये.</item>

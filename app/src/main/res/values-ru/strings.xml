@@ -2,8 +2,8 @@
 <!-- Russian translation. -->
 <resources>
     <string name="channel_updates">Обновления клонов</string>
-    <string name="channel_app_updates">Обновления TwinnDroid</string>
-    <string name="update_notice_title">Вышел TwinnDroid %1$s</string>
+    <string name="channel_app_updates">Обновления Mikage</string>
+    <string name="update_notice_title">Вышел Mikage %1$s</string>
     <string name="update_notice_text">Нажмите, чтобы посмотреть, что нового, и обновить.</string>
     <string name="clone_update_one">Доступно обновление клона</string>
     <string name="clone_update_many">Доступно обновлений клонов: %1$d</string>
@@ -33,41 +33,41 @@
     <string name="tap_to_return">Коснитесь, чтобы вернуться</string>
     <string name="credit_made_by">Автор:</string>
     <string name="update_title">Доступно обновление</string>
-    <string name="update_versions">Вышел TwinnDroid %1$s. У вас %2$s.</string>
+    <string name="update_versions">Вышел Mikage %1$s. У вас %2$s.</string>
     <string name="update_now">Обновить</string>
     <string name="update_dismiss">Закрыть</string>
     <string name="update_none">У вас последняя версия.</string>
     <string name="settings">Настройки</string>
     <string name="language">Язык</string>
-    <string name="language_desc">Выберите язык TwinnDroid. На клоны это не влияет.</string>
+    <string name="language_desc">Выберите язык Mikage. На клоны это не влияет.</string>
     <string name="language_system">Как в системе</string>
     <string name="language_hint">Некоторые переводы могут быть неточными. Исправления приветствуются на GitHub.</string>
     <string name="appearance">Оформление</string>
-    <string name="appearance_desc">Темы, свои цвета, размер текста и значок TwinnDroid.</string>
+    <string name="appearance_desc">Темы, свои цвета, размер текста и значок Mikage.</string>
     <string name="appearance_open">Открыть настройки оформления</string>
     <string name="shizuku_title">Shizuku (необязательно)</string>
     <string name="shizuku_ready">✓ Готово — клоны ставятся без окна подтверждения.</string>
-    <string name="shizuku_unauthorized">Shizuku запущен, но TwinnDroid ещё не авторизован.</string>
+    <string name="shizuku_unauthorized">Shizuku запущен, но Mikage ещё не авторизован.</string>
     <string name="shizuku_not_running">Не запущен. Установите Shizuku и запустите через отладку по Wi-Fi (root не нужен), чтобы ставить без подтверждений и обновлять в фоне.</string>
-    <string name="shizuku_authorize">Авторизовать TwinnDroid</string>
+    <string name="shizuku_authorize">Авторизовать Mikage</string>
     <string name="shizuku_get">Скачать Shizuku</string>
     <string name="shizuku_use">Устанавливать через Shizuku</string>
     <string name="shizuku_use_desc">Если он недоступен, используется установщик Android.</string>
     <string name="updates">Обновления</string>
-    <string name="updates_desc">Каждые несколько часов TwinnDroid проверяет, обновился ли оригинал клона, и сообщает вам. При пересборке данные и вход клона сохраняются, потому что он подписан тем же ключом.</string>
+    <string name="updates_desc">Каждые несколько часов Mikage проверяет, обновился ли оригинал клона, и сообщает вам. При пересборке данные и вход клона сохраняются, потому что он подписан тем же ключом.</string>
     <string name="auto_update">Обновлять в фоне</string>
     <string name="auto_update_desc">Пересобирает и ставит без вопросов. Нужен Shizuku.</string>
-    <string name="check_app_updates">Проверять обновления TwinnDroid</string>
+    <string name="check_app_updates">Проверять обновления Mikage</string>
     <string name="check_app_updates_desc">При запуске спрашивает GitHub о новой версии.</string>
     <string name="check_now">Проверить сейчас</string>
     <string name="signing_key">Ключ подписи</string>
-    <string name="signing_key_desc">Все клоны подписаны этим ключом. Сохраните копию — после переустановки TwinnDroid нужен тот же ключ, чтобы обновлять существующие клоны.</string>
+    <string name="signing_key_desc">Все клоны подписаны этим ключом. Сохраните копию — после переустановки Mikage нужен тот же ключ, чтобы обновлять существующие клоны.</string>
     <string name="export">Экспорт</string>
     <string name="import_">Импорт</string>
     <string name="export_failed">Ошибка экспорта: %1$s</string>
-    <string name="key_invalid">Это не ключ TwinnDroid: %1$s</string>
+    <string name="key_invalid">Это не ключ Mikage: %1$s</string>
     <string name="backup_title">Резервная копия</string>
-    <string name="backup_desc">Сохраняет список клонов, ключ подписи, импортированные APK, значки и настройки в один файл. Восстановите его после переустановки TwinnDroid или на новом телефоне, и клоны продолжат обновляться.</string>
+    <string name="backup_desc">Сохраняет список клонов, ключ подписи, импортированные APK, значки и настройки в один файл. Восстановите его после переустановки Mikage или на новом телефоне, и клоны продолжат обновляться.</string>
     <string name="back_up">Создать копию</string>
     <string name="restore">Восстановить</string>
     <string name="backup_saved">Копия сохранена.</string>
@@ -75,18 +75,18 @@
     <string name="backup_restored">Копия восстановлена. Клоны вернулись.</string>
     <string name="restore_failed">Ошибка восстановления: %1$s</string>
     <string name="about">О приложении</string>
-    <string name="about_desc">Клоны — это настоящие отдельно установленные приложения: TwinnDroid переименовывает пакет, authority провайдеров и собственные разрешения внутри APK, применяет ваши изменения названия, значка и разрешений, а затем подписывает заново. Внутри TwinnDroid ничего не запускается, root не нужен.</string>
+    <string name="about_desc">Клоны — это настоящие отдельно установленные приложения: Mikage переименовывает пакет, authority провайдеров и собственные разрешения внутри APK, применяет ваши изменения названия, значка и разрешений, а затем подписывает заново. Внутри Mikage ничего не запускается, root не нужен.</string>
     <string name="official_build">Официальная сборка</string>
     <string name="unofficial_build">Неофициальная сборка</string>
     <string name="unofficial_build_desc">Эта копия не подписана официальным ключом, значит, она не из официальных релизов на GitHub. Она может быть изменена.</string>
     <string name="access_all_files">Доступ ко всем файлам</string>
     <string name="access_install_apps">Установка неизвестных приложений</string>
     <string name="access_overlay">Поверх других приложений</string>
-    <string name="install_perm_title">TwinnDroid нужно разрешение на установку приложений</string>
+    <string name="install_perm_title">Mikage нужно разрешение на установку приложений</string>
     <string name="install_perm_desc">Разрешите один раз или настройте Shizuku в настройках, чтобы ставить без подтверждений.</string>
     <string name="remove_clone_title">Удалить %1$s?</string>
-    <string name="remove_clone_installed">Клон удалится только из TwinnDroid. Установленное приложение останется на устройстве; удалите его отдельно, если нужно.</string>
-    <string name="remove_clone_desc">Настройки клона будут удалены из TwinnDroid.</string>
+    <string name="remove_clone_installed">Клон удалится только из Mikage. Установленное приложение останется на устройстве; удалите его отдельно, если нужно.</string>
+    <string name="remove_clone_desc">Настройки клона будут удалены из Mikage.</string>
     <string name="empty_title">Клонов пока нет</string>
     <string name="empty_desc">Сделайте вторую копию приложения со своим входом, названием и значком.</string>
     <string name="empty_button">Создать первый клон</string>
@@ -112,7 +112,7 @@
     <string name="allowed">Разрешено</string>
     <string name="not_allowed">Пока не разрешено</string>
     <string name="open_settings">Открыть настройки</string>
-    <string name="access_sheet_tip">Совет: с авторизованным Shizuku TwinnDroid выдаст их одним нажатием.</string>
+    <string name="access_sheet_tip">Совет: с авторизованным Shizuku Mikage выдаст их одним нажатием.</string>
     <string name="err_package_invalid">Недопустимое имя пакета</string>
     <string name="err_package_same">Должно отличаться от оригинального пакета</string>
     <string name="err_package_used">Этот пакет уже использует другой клон</string>
@@ -147,7 +147,7 @@
     <string name="advanced">Дополнительно</string>
     <string name="debuggable">Отладка</string>
     <string name="debuggable_desc">Позволяет изучать клон через adb / Android Studio.</string>
-    <string name="resign_note">Клоны переподписываются ключом TwinnDroid. Приложения, проверяющие свою подпись или использующие Play Integrity (большинство банков, некоторые игры, вход через Google, привязанный к оригиналу), могут не пустить вас.</string>
+    <string name="resign_note">Клоны переподписываются ключом Mikage. Приложения, проверяющие свою подпись или использующие Play Integrity (большинство банков, некоторые игры, вход через Google, привязанный к оригиналу), могут не пустить вас.</string>
     <string name="style">Стиль</string>
     <string name="badge_colour">Цвет метки</string>
     <string name="badge_text">Текст метки (до 2 символов)</string>
@@ -179,7 +179,7 @@
     <string name="fmt_merged">Объединённый</string>
     <string name="fmt_apk_desc">Один устанавливаемый файл. Только для приложений без split APK.</string>
     <string name="fmt_merged_desc">Split-части объединены в один APK. Переподписан, поэтому не обновит оригинал.</string>
-    <string name="fmt_apks_desc">Исходный набор split-частей. Ставьте через SAI или TwinnDroid.</string>
+    <string name="fmt_apks_desc">Исходный набор split-частей. Ставьте через SAI или Mikage.</string>
     <string name="fmt_xapk_desc">Пакет в стиле APKPure с данными и значком приложения.</string>
     <string name="fmt_apkm_desc">Пакет в стиле APKMirror (без шифрования).</string>
     <string name="fmt_apk_split_warning">Приложение использует split APK, один .apk не установится. Выберите объединённый APK.</string>
@@ -202,7 +202,7 @@
     <string name="material_you_desc">Цвета из ваших обоев</string>
     <string name="presets">Пресеты</string>
     <string name="match_icon">Значок под пресет</string>
-    <string name="match_icon_desc">Меняет значок TwinnDroid вместе с пресетом</string>
+    <string name="match_icon_desc">Меняет значок Mikage вместе с пресетом</string>
     <string name="bg_effects">Фон и эффекты</string>
     <string name="bg_animation">Анимация фона</string>
     <string name="home_header">Шапка главной</string>
@@ -221,16 +221,16 @@
     <string name="text_size">Размер текста</string>
     <string name="text_size_hint">%1$d%% от системного размера текста</string>
     <string name="app_icon">Значок приложения</string>
-    <string name="app_icon_desc">Выберите значок TwinnDroid в меню приложений.</string>
+    <string name="app_icon_desc">Выберите значок Mikage в меню приложений.</string>
     <string name="own_image">Своё изображение</string>
-    <string name="own_image_desc">Android не даёт приложениям менять настоящий значок на любую картинку, поэтому TwinnDroid добавляет ярлык на главный экран с вашим изображением и названием.</string>
+    <string name="own_image_desc">Android не даёт приложениям менять настоящий значок на любую картинку, поэтому Mikage добавляет ярлык на главный экран с вашим изображением и названием.</string>
     <string name="choose_image_short">Выбрать изображение</string>
     <string name="change_image">Сменить изображение</string>
     <string name="shortcut_unsupported">Ваш лаунчер не поддерживает ярлыки.</string>
     <string name="add_home">Добавить на главный экран</string>
     <string name="switch_icon_title">Сменить значок на %1$s?</string>
-    <string name="switch_icon_desc">Новый значок применится, когда вы выйдете из TwinnDroid. Ярлык TwinnDroid на главном экране может пропасть; добавьте его снова из меню приложений.</string>
-    <string name="bg_desc">Анимация за экранами TwinnDroid. Она ставится на паузу, когда TwinnDroid не на экране.</string>
+    <string name="switch_icon_desc">Новый значок применится, когда вы выйдете из Mikage. Ярлык Mikage на главном экране может пропасть; добавьте его снова из меню приложений.</string>
+    <string name="bg_desc">Анимация за экранами Mikage. Она ставится на паузу, когда Mikage не на экране.</string>
     <string name="inspired_morphe">Вдохновлено Morphe Patcher.</string>
     <string name="preview_bg">Посмотреть фон</string>
     <string name="parallax_desc">Фон слегка смещается при наклоне телефона</string>
@@ -295,7 +295,7 @@
     <string name="tab_sandbox">Песочница</string>
     <string name="sandbox_title">Песочница</string>
     <string name="sandbox_subtitle">Отдельное пространство на телефоне, изолированное самим Android.</string>
-    <string name="sandbox_admin_desc">Позволяет TwinnDroid создавать рабочий профиль песочницы и управлять им. Остальным телефоном он не управляет.</string>
+    <string name="sandbox_admin_desc">Позволяет Mikage создавать рабочий профиль песочницы и управлять им. Остальным телефоном он не управляет.</string>
     <string name="sandbox_setup_title">Создайте песочницу</string>
     <string name="sandbox_setup_desc">У приложений в песочнице свои хранилище, аккаунты и контакты, и они не видят остальной телефон. Можно добавить любое приложение без изменений, даже то, которое нельзя клонировать, и сколько угодно клонов тех приложений, которые это позволяют. Android проведёт вас через короткую настройку.</string>
     <string name="sandbox_setup_button">Создать песочницу</string>
@@ -348,7 +348,7 @@
     <string name="perm_nearby">Устройства поблизости</string>
     <string name="perm_sensors">Датчики тела и активности</string>
     <string name="sandbox_auto_freeze">Автозаморозка</string>
-    <string name="sandbox_auto_freeze_desc">Замораживает приложение при блокировке экрана. Запуск из TwinnDroid или через ярлык снова его будит.</string>
+    <string name="sandbox_auto_freeze_desc">Замораживает приложение при блокировке экрана. Запуск из Mikage или через ярлык снова его будит.</string>
     <string name="sandbox_auto_freeze_running">Ожидание блокировки телефона, чтобы заморозить приложения песочницы</string>
     <string name="sandbox_skip_playing">Пропускать при воспроизведении</string>
     <string name="sandbox_skip_playing_desc">Не замораживает приложения на заблокированном телефоне, пока что-то играет.</string>
@@ -357,7 +357,7 @@
     <string name="sandbox_shortcut">Добавить ярлык</string>
     <string name="sandbox_send_files">Отправить файлы внутрь</string>
     <string name="sandbox_bring_files">Забрать файлы</string>
-    <string name="sandbox_files_saved">Сохранено в Download/TwinnDroid в песочнице.</string>
+    <string name="sandbox_files_saved">Сохранено в Download/Mikage в песочнице.</string>
     <string name="sandbox_payment">Заглушка оплаты NFC</string>
     <string name="sandbox_payment_desc">Показывает настройку бесконтактной оплаты, чтобы платёжные приложения в песочнице могли использовать NFC.</string>
     <string name="chip_in_sandbox">В песочнице</string>
@@ -366,7 +366,7 @@
     <string name="cell_normal">Обычный клон</string>
     <string name="cell_outside">Установлен рядом с другими приложениями</string>
     <string name="cell_in_sandbox">Установить в песочницу</string>
-    <string name="cell_in_sandbox_desc">Работает в рабочем профиле TwinnDroid, отдельно от остального телефона.</string>
+    <string name="cell_in_sandbox_desc">Работает в рабочем профиле Mikage, отдельно от остального телефона.</string>
     <string name="cell_sandbox_missing">Сначала создайте песочницу на вкладке «Песочница».</string>
     <string name="cell_harden">Защитить этот клон</string>
     <string name="cell_harden_desc">Отгораживает эту копию от других приложений и от других ваших клонов. Это обеспечивает сам Android, поэтому приложение не сможет это обойти.</string>
@@ -389,7 +389,7 @@
     <string name="cell_reinstall_warning">Смена ключа подписи или перенос клона в песочницу и обратно требует новой установки. Сначала удалите старую копию; её данные не перенесутся.</string>
     <string name="tamper_try_sandbox">Попробуйте вкладку «Песочница»: она запускает оригинальное приложение без изменений, как вторую копию.</string>
     <string name="sandbox_no_answer">Песочница не ответила. Проверьте, что рабочие приложения включены, и попробуйте снова.</string>
-    <string name="sandbox_files_out">Сохранено в Download/TwinnDroid на телефоне.</string>
+    <string name="sandbox_files_out">Сохранено в Download/Mikage на телефоне.</string>
     <string name="sandbox_install_blocked">Песочнице нужно разрешение на установку приложений. Включите для неё «Разрешить из этого источника» и попробуйте снова.</string>
     <string name="tamper_add_to_sandbox">Добавить оригинал в песочницу</string>
     <string name="cell_tamper_note">Защита здесь не поможет. Это приложение отвергает любые изменённые копии, а клон всегда такая копия. Вернитесь назад и нажмите «Добавить оригинал в песочницу».</string>
@@ -418,8 +418,8 @@
     <string name="sandbox_add_title">Добавить в песочницу</string>
     <string name="sandbox_add_app_desc">Неизменённая копия приложения, которое у вас уже есть</string>
     <string name="sandbox_add_apk_desc">Файл .apk, .apks, .xapk или .apkm</string>
-    <string name="sandbox_send_files_desc">Копирует файлы в Download/TwinnDroid внутри песочницы</string>
-    <string name="sandbox_bring_files_desc">Копирует файлы из песочницы в ваш Download/TwinnDroid</string>
+    <string name="sandbox_send_files_desc">Копирует файлы в Download/Mikage внутри песочницы</string>
+    <string name="sandbox_bring_files_desc">Копирует файлы из песочницы в ваш Download/Mikage</string>
     <string name="spaces_new">Новое пространство</string>
     <string name="spaces_default_name">Пространство %1$d</string>
     <string name="spaces_create">Создать</string>
@@ -435,20 +435,20 @@
     <string name="spaces_full">Этот телефон не позволяет создать больше пространств.</string>
     <string name="spaces_failed">Не получилось: %1$s</string>
     <string name="spaces_add_hint">Добавляет в это пространство неизменённую копию приложения. Оно начнёт с чистыми данными.</string>
-    <string name="lab_title">TwinnDroid Lab (экспериментально)</string>
+    <string name="lab_title">Mikage Lab (экспериментально)</string>
     <string name="lab_desc">Отдельное приложение, которое запускает приложения внутри себя, без ограничения по количеству. Но оно их не разделяет: приложения в Lab могут читать данные друг друга, поэтому не кладите туда ничего важного. Для настоящего разделения используйте песочницу или пространства.</string>
     <string name="lab_open">Открыть Lab</string>
     <string name="lab_get">Скачать Lab</string>
-    <string name="update_in_app">Скачивать и устанавливать обновления прямо в TwinnDroid</string>
+    <string name="update_in_app">Скачивать и устанавливать обновления прямо в Mikage</string>
     <string name="update_in_app_desc">Без браузера. Скачанный файл сначала проверяется по официальному ключу подписи.</string>
     <string name="update_downloading">Скачиваем обновление…</string>
     <string name="update_checking">Проверяем скачанный файл…</string>
     <string name="update_installing">Передаём Android…</string>
     <string name="update_open_page">Открыть страницу релиза</string>
     <string name="update_err_download">Загрузка не завершилась.</string>
-    <string name="update_err_signer">Файл подписан не официальным ключом TwinnDroid, поэтому он не был установлен.</string>
+    <string name="update_err_signer">Файл подписан не официальным ключом Mikage, поэтому он не был установлен.</string>
     <string name="update_err_older">Скачанная версия не новее вашей.</string>
-    <string name="update_err_unreadable">Не удалось прочитать скачанный файл как обновление TwinnDroid.</string>
+    <string name="update_err_unreadable">Не удалось прочитать скачанный файл как обновление Mikage.</string>
     <string name="update_err_install">Android не смог установить обновление.</string>
     <string name="spaces_pause">Приостановить до перезапуска</string>
     <string name="spaces_resume">Возобновить пространство</string>
@@ -466,7 +466,7 @@
         <item quantity="many">Создать заново %1$d пространств?</item>
         <item quantity="other">Создать заново %1$d пространства?</item>
     </plurals>
-    <string name="spaces_restore_desc">В этой резервной копии были пространства. TwinnDroid может создать их заново и добавить приложения, установленные на этом телефоне. Их данных и входов в копии нет, поэтому они начнут с чистого листа. Нужен Shizuku.</string>
+    <string name="spaces_restore_desc">В этой резервной копии были пространства. Mikage может создать их заново и добавить приложения, установленные на этом телефоне. Их данных и входов в копии нет, поэтому они начнут с чистого листа. Нужен Shizuku.</string>
     <string name="spaces_restore_skipped">Пропущены, так как не установлены здесь: %1$s</string>
     <plurals name="spaces_restored">
         <item quantity="one">Создано заново %1$d пространство.</item>
@@ -480,9 +480,9 @@
     <string name="help_feedback_desc">Нашли баг, есть идея или приложение не работает? Расскажите мне на GitHub.</string>
     <string name="report_title">Сообщить о проблеме</string>
     <string name="report_bug">Отчёт об ошибке</string>
-    <string name="report_bug_desc">Что-то в TwinnDroid работает не так.</string>
+    <string name="report_bug_desc">Что-то в Mikage работает не так.</string>
     <string name="report_suggestion">Предложение</string>
-    <string name="report_suggestion_desc">Идея, как сделать TwinnDroid лучше.</string>
+    <string name="report_suggestion_desc">Идея, как сделать Mikage лучше.</string>
     <string name="report_app">Приложение не клонируется или не запускается</string>
     <string name="report_app_desc">Конкретное приложение не работает как клон, в песочнице или в пространстве.</string>
     <string name="report_send">Отправить</string>
@@ -505,7 +505,7 @@
     <string name="report_field_tamper">Результат проверки на вмешательство</string>
     <string name="report_field_problem">Что идёт не так?</string>
     <string name="report_field_tried">Где вы это пробовали?</string>
-    <string name="report_field_version">Версия TwinnDroid</string>
+    <string name="report_field_version">Версия Mikage</string>
     <string name="report_field_official">Это официальная сборка?</string>
     <string name="report_field_android">Версия Android</string>
     <string name="report_field_phone">Модель телефона</string>
@@ -540,13 +540,13 @@
     <string name="start_try_space">Попробовать в пространстве</string>
     <string name="start_try_sandbox">Использовать песочницу</string>
     <string name="test_launch">Пробный запуск</string>
-    <string name="lab_getting">Получаем TwinnDroid Lab</string>
-    <string name="lab_downloading">Скачиваем TwinnDroid Lab…</string>
+    <string name="lab_getting">Получаем Mikage Lab</string>
+    <string name="lab_downloading">Скачиваем Mikage Lab…</string>
     <string name="lab_err_install">Android не смог установить Lab.</string>
     <string name="lab_looking">Ищем последнюю версию Lab…</string>
     <string name="lab_not_attached">Lab ещё не прикреплён к последнему релизу.</string>
     <string name="lab_err_signer">Загрузка не подписана ключом Lab, поэтому она не была установлена.</string>
-    <string name="lab_err_unreadable">Загрузку не удалось прочитать как TwinnDroid Lab.</string>
+    <string name="lab_err_unreadable">Загрузку не удалось прочитать как Mikage Lab.</string>
     <string name="lab_play_protect">Play Защита, скорее всего, назовёт Lab небезопасным приложением, потому что оно создано для более старой версии Android. Так нужно, чтобы Lab мог запускать другие приложения внутри себя. Чтобы установить его, нажмите «Подробнее», а затем «Всё равно установить».</string>
     <string name="hints_got_it">Понятно</string>
     <string name="hints_skip">Пропустить подсказки</string>
@@ -565,7 +565,7 @@
     <string name="hint_new_pick_more">Можно клонировать приложение, установленное на этом телефоне, или начать с файла APK кнопкой вверху. Дальше можно изменить имя и значок, прежде чем клон будет собран.</string>
     <string name="hint_editor_tamper_title">Обнаружение клона</string>
     <string name="hint_editor_tamper_body">Это приложение может заметить, что оно клон, и отказаться запускаться.</string>
-    <string name="hint_editor_tamper_more">Банковские приложения и некоторые игры проверяют, не были ли они изменены. Если оно не запускается как клон, добавьте оригинал в песочницу или в пространство либо попробуйте его в TwinnDroid Lab.</string>
+    <string name="hint_editor_tamper_more">Банковские приложения и некоторые игры проверяют, не были ли они изменены. Если оно не запускается как клон, добавьте оригинал в песочницу или в пространство либо попробуйте его в Mikage Lab.</string>
     <string name="hint_editor_build_title">Сборка клона</string>
     <string name="hint_editor_build_body">Это собирает ваш клон и устанавливает его.</string>
     <string name="hint_editor_build_more">Приложение получает новое имя пакета и новую подпись, поэтому не трогает оригинал. Вы можете вернуться и что-то изменить в любой момент, а потом собрать снова.</string>
@@ -608,7 +608,7 @@
     <string name="whats_new_full">Полный список изменений</string>
     <string-array name="whats_new_latest">
         <item>Лёгкие пространства: новые пространства больше не получают копию каждого встроенного приложения вроде YouTube, Камеры и Галереи. Для старых пространств есть «Убрать лишние приложения» в меню пространства.</item>
-        <item>Уведомление об обновлении: если TwinnDroid не настроен скачивать обновления сам, он присылает одно уведомление, когда выходит новая версия.</item>
+        <item>Уведомление об обновлении: если Mikage не настроен скачивать обновления сам, он присылает одно уведомление, когда выходит новая версия.</item>
         <item>Список «Добавить приложение»: в песочнице он теперь прокручивается из любого места, а не только в одной части.</item>
         <item>Уведомления об обновлении клонов теперь на вашем языке.</item>
     </string-array>
@@ -617,10 +617,10 @@
         <item>Ярлыки на приложения из пространств: добавьте ярлык из меню приложения или найдите его в лаунчере в разделе «Приложение из песочницы».</item>
         <item>Ещё для пространств: устанавливайте оригинальное приложение в пространство из редактора и приостанавливайте пространство до перезапуска.</item>
         <item>Сообщить о проблеме: Настройки → Помощь и отзывы открывает форму GitHub, уже заполненную вашим приложением, версией и телефоном. Ничего не отправляется, пока вы сами не отправите форму на GitHub.</item>
-        <item>Обновления внутри приложения: по умолчанию выключены. Включите в Настройки → Обновления, и TwinnDroid скачает официальное обновление, проверит, что оно подписано моим ключом, а потом Android спросит вас.</item>
+        <item>Обновления внутри приложения: по умолчанию выключены. Включите в Настройки → Обновления, и Mikage скачает официальное обновление, проверит, что оно подписано моим ключом, а потом Android спросит вас.</item>
         <item>Скачать Lab в приложении: использует тот же переключатель, что и обновления внутри приложения, и проверяет собственный ключ Lab, прежде чем откроется установщик Android.</item>
         <item>Почему не запускается? Это в меню клона и на экране «Пробный запуск» после сборки. Оно запускает клон на несколько секунд и простыми словами объясняет, почему он закрылся.</item>
-        <item>TwinnDroid Lab: экспериментальное приложение-компаньон и отдельная загрузка, со ссылкой «Открыть в Lab».</item>
+        <item>Mikage Lab: экспериментальное приложение-компаньон и отдельная загрузка, со ссылкой «Открыть в Lab».</item>
         <item>Подсказки при первом запуске: показываются один раз на каждом экране после чистой установки. Их можно пропустить в любой момент и вернуть через Настройки → Помощь и отзывы → Показать подсказки снова.</item>
         <item>Анимация запуска: короткая заставка в цветах вашей темы. Выберите Выкл., Быстрая или По умолчанию в разделе «Оформление» или на главном экране настроек.</item>
         <item>Что нового: этот список прямо в настройках.</item>

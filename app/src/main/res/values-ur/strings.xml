@@ -2,8 +2,8 @@
 <!-- Urdu translation. -->
 <resources>
     <string name="channel_updates">کلون اپ ڈیٹس</string>
-    <string name="channel_app_updates">TwinnDroid اپ ڈیٹس</string>
-    <string name="update_notice_title">TwinnDroid %1$s آ گیا ہے</string>
+    <string name="channel_app_updates">Mikage اپ ڈیٹس</string>
+    <string name="update_notice_title">Mikage %1$s آ گیا ہے</string>
     <string name="update_notice_text">نیا کیا ہے دیکھنے اور اپ ڈیٹ کرنے کے لیے ٹیپ کریں۔</string>
     <string name="clone_update_one">کلون اپ ڈیٹ دستیاب ہے</string>
     <string name="clone_update_many">دستیاب کلون اپ ڈیٹس: %1$d</string>
@@ -33,41 +33,41 @@
     <string name="tap_to_return">واپس جانے کے لیے کہیں بھی تھپتھپائیں</string>
     <string name="credit_made_by">تخلیق</string>
     <string name="update_title">اپ ڈیٹ دستیاب ہے</string>
-    <string name="update_versions">TwinnDroid %1$s آ گیا ہے۔ آپ کے پاس %2$s ہے۔</string>
+    <string name="update_versions">Mikage %1$s آ گیا ہے۔ آپ کے پاس %2$s ہے۔</string>
     <string name="update_now">ابھی اپ ڈیٹ کریں</string>
     <string name="update_dismiss">بند کریں</string>
     <string name="update_none">آپ تازہ ترین ورژن پر ہیں۔</string>
     <string name="settings">ترتیبات</string>
     <string name="language">زبان</string>
-    <string name="language_desc">TwinnDroid کی زبان منتخب کریں۔ کلون اس سے متاثر نہیں ہوتے۔</string>
+    <string name="language_desc">Mikage کی زبان منتخب کریں۔ کلون اس سے متاثر نہیں ہوتے۔</string>
     <string name="language_system">سسٹم ڈیفالٹ</string>
     <string name="language_hint">کچھ ترجمے مکمل درست نہیں ہو سکتے۔ GitHub پر اصلاحات کا خیرمقدم ہے۔</string>
     <string name="appearance">ظاہری شکل</string>
-    <string name="appearance_desc">تھیمز، حسب منشا رنگ، متن کا سائز اور TwinnDroid ایپ آئیکن۔</string>
+    <string name="appearance_desc">تھیمز، حسب منشا رنگ، متن کا سائز اور Mikage ایپ آئیکن۔</string>
     <string name="appearance_open">ظاہری شکل کی ترتیبات کھولیں</string>
     <string name="shizuku_title">Shizuku (اختیاری)</string>
     <string name="shizuku_ready">✓ تیار — کلون تصدیقی ڈائیلاگ کے بغیر انسٹال ہوتے ہیں۔</string>
-    <string name="shizuku_unauthorized">Shizuku چل رہا ہے لیکن TwinnDroid کو ابھی اجازت نہیں ملی۔</string>
+    <string name="shizuku_unauthorized">Shizuku چل رہا ہے لیکن Mikage کو ابھی اجازت نہیں ملی۔</string>
     <string name="shizuku_not_running">نہیں چل رہا۔ بغیر پوچھے انسٹال اور پس منظر میں خودکار اپ ڈیٹ کے لیے Shizuku انسٹال کریں اور وائرلیس ڈیبگنگ سے شروع کریں (روٹ کی ضرورت نہیں)۔</string>
-    <string name="shizuku_authorize">TwinnDroid کو اجازت دیں</string>
+    <string name="shizuku_authorize">Mikage کو اجازت دیں</string>
     <string name="shizuku_get">Shizuku حاصل کریں</string>
     <string name="shizuku_use">انسٹال کے لیے Shizuku استعمال کریں</string>
     <string name="shizuku_use_desc">دستیاب نہ ہو تو Android انسٹالر استعمال ہوگا۔</string>
     <string name="updates">اپ ڈیٹس</string>
-    <string name="updates_desc">TwinnDroid ہر چند گھنٹوں بعد دیکھتا ہے کہ کسی کلون کی اصل ایپ اپ ڈیٹ ہوئی یا نہیں، اور آپ کو بتاتا ہے۔ دوبارہ بنانے سے کلون کا ڈیٹا اور لاگ اِن برقرار رہتا ہے کیونکہ وہ اسی کلید سے سائن ہوتا ہے۔</string>
+    <string name="updates_desc">Mikage ہر چند گھنٹوں بعد دیکھتا ہے کہ کسی کلون کی اصل ایپ اپ ڈیٹ ہوئی یا نہیں، اور آپ کو بتاتا ہے۔ دوبارہ بنانے سے کلون کا ڈیٹا اور لاگ اِن برقرار رہتا ہے کیونکہ وہ اسی کلید سے سائن ہوتا ہے۔</string>
     <string name="auto_update">پس منظر میں خودکار اپ ڈیٹ</string>
     <string name="auto_update_desc">خاموشی سے دوبارہ بنا کر انسٹال کرتا ہے۔ Shizuku ضروری ہے۔</string>
-    <string name="check_app_updates">TwinnDroid اپ ڈیٹس چیک کریں</string>
+    <string name="check_app_updates">Mikage اپ ڈیٹس چیک کریں</string>
     <string name="check_app_updates_desc">ایپ کھلنے پر GitHub سے نئی ریلیز پوچھتا ہے۔</string>
     <string name="check_now">ابھی چیک کریں</string>
     <string name="signing_key">سائننگ کلید</string>
-    <string name="signing_key_desc">تمام کلون اسی کلید سے سائن ہوتے ہیں۔ اس کا بیک اپ رکھیں — TwinnDroid دوبارہ انسٹال کرنے کے بعد موجودہ کلون اپ ڈیٹ کرنے کے لیے یہی کلید درکار ہوگی۔</string>
+    <string name="signing_key_desc">تمام کلون اسی کلید سے سائن ہوتے ہیں۔ اس کا بیک اپ رکھیں — Mikage دوبارہ انسٹال کرنے کے بعد موجودہ کلون اپ ڈیٹ کرنے کے لیے یہی کلید درکار ہوگی۔</string>
     <string name="export">ایکسپورٹ</string>
     <string name="import_">امپورٹ</string>
     <string name="export_failed">ایکسپورٹ ناکام: %1$s</string>
-    <string name="key_invalid">درست TwinnDroid کلید نہیں: %1$s</string>
+    <string name="key_invalid">درست Mikage کلید نہیں: %1$s</string>
     <string name="backup_title">بیک اپ اور بحالی</string>
-    <string name="backup_desc">آپ کی کلون فہرست، سائننگ کلید، امپورٹ شدہ APK، آئیکنز اور ترتیبات ایک فائل میں محفوظ کرتا ہے۔ TwinnDroid دوبارہ انسٹال کرنے کے بعد یا نئے فون پر اسے بحال کریں، آپ کے کلون اپ ڈیٹ ہوتے رہیں گے۔</string>
+    <string name="backup_desc">آپ کی کلون فہرست، سائننگ کلید، امپورٹ شدہ APK، آئیکنز اور ترتیبات ایک فائل میں محفوظ کرتا ہے۔ Mikage دوبارہ انسٹال کرنے کے بعد یا نئے فون پر اسے بحال کریں، آپ کے کلون اپ ڈیٹ ہوتے رہیں گے۔</string>
     <string name="back_up">بیک اپ لیں</string>
     <string name="restore">بحال کریں</string>
     <string name="backup_saved">بیک اپ محفوظ ہو گیا۔</string>
@@ -75,18 +75,18 @@
     <string name="backup_restored">بیک اپ بحال ہو گیا۔ آپ کے کلون واپس آ گئے۔</string>
     <string name="restore_failed">بحالی ناکام: %1$s</string>
     <string name="about">تعارف</string>
-    <string name="about_desc">کلون الگ سے انسٹال کی گئی اصلی ایپس ہیں: TwinnDroid APK کے اندر پیکیج نام، پرووائیڈر authority اور حسب منشا اجازتوں کا نام بدلتا ہے، آپ کی نام/آئیکن/اجازت کی تبدیلیاں لاگو کرتا ہے، پھر دوبارہ سائن کرتا ہے۔ TwinnDroid کے اندر کچھ نہیں چلتا اور روٹ کی ضرورت نہیں۔</string>
+    <string name="about_desc">کلون الگ سے انسٹال کی گئی اصلی ایپس ہیں: Mikage APK کے اندر پیکیج نام، پرووائیڈر authority اور حسب منشا اجازتوں کا نام بدلتا ہے، آپ کی نام/آئیکن/اجازت کی تبدیلیاں لاگو کرتا ہے، پھر دوبارہ سائن کرتا ہے۔ Mikage کے اندر کچھ نہیں چلتا اور روٹ کی ضرورت نہیں۔</string>
     <string name="official_build">آفیشل بلڈ</string>
     <string name="unofficial_build">غیر آفیشل بلڈ</string>
     <string name="unofficial_build_desc">یہ کاپی آفیشل کلید سے سائن نہیں ہے، اس لیے یہ GitHub کی آفیشل ریلیز سے نہیں آئی۔ ہو سکتا ہے اس میں تبدیلی کی گئی ہو۔</string>
     <string name="access_all_files">تمام فائلوں تک رسائی</string>
     <string name="access_install_apps">نامعلوم ایپس انسٹال کریں</string>
     <string name="access_overlay">دوسری ایپس کے اوپر دکھائیں</string>
-    <string name="install_perm_title">TwinnDroid کو ایپس انسٹال کرنے کی اجازت درکار ہے</string>
+    <string name="install_perm_title">Mikage کو ایپس انسٹال کرنے کی اجازت درکار ہے</string>
     <string name="install_perm_desc">ایک بار اجازت دیں، یا بغیر پوچھے انسٹال کے لیے ترتیبات میں Shizuku سیٹ کریں۔</string>
     <string name="remove_clone_title">%1$s ہٹائیں؟</string>
-    <string name="remove_clone_installed">یہ صرف TwinnDroid سے ہٹاتا ہے۔ انسٹال شدہ کلون آلے پر رہے گا؛ مکمل ہٹانا ہو تو الگ سے ان انسٹال کریں۔</string>
-    <string name="remove_clone_desc">یہ TwinnDroid سے کلون کی ترتیبات ہٹا دیتا ہے۔</string>
+    <string name="remove_clone_installed">یہ صرف Mikage سے ہٹاتا ہے۔ انسٹال شدہ کلون آلے پر رہے گا؛ مکمل ہٹانا ہو تو الگ سے ان انسٹال کریں۔</string>
+    <string name="remove_clone_desc">یہ Mikage سے کلون کی ترتیبات ہٹا دیتا ہے۔</string>
     <string name="empty_title">ابھی کوئی کلون نہیں</string>
     <string name="empty_desc">کسی ایپ کی دوسری کاپی بنائیں جس کا اپنا لاگ اِن، نام اور آئیکن ہو۔</string>
     <string name="empty_button">پہلا کلون بنائیں</string>
@@ -112,7 +112,7 @@
     <string name="allowed">اجازت ہے</string>
     <string name="not_allowed">ابھی اجازت نہیں</string>
     <string name="open_settings">ترتیبات کھولیں</string>
-    <string name="access_sheet_tip">مشورہ: ترتیبات میں Shizuku کو اجازت ہو تو TwinnDroid یہ ایک تھپتھپاہٹ میں دے سکتا ہے۔</string>
+    <string name="access_sheet_tip">مشورہ: ترتیبات میں Shizuku کو اجازت ہو تو Mikage یہ ایک تھپتھپاہٹ میں دے سکتا ہے۔</string>
     <string name="err_package_invalid">پیکیج نام درست نہیں</string>
     <string name="err_package_same">اصل پیکیج سے مختلف ہونا چاہیے</string>
     <string name="err_package_used">دوسرا کلون پہلے سے یہ پیکیج استعمال کر رہا ہے</string>
@@ -147,7 +147,7 @@
     <string name="advanced">اعلیٰ</string>
     <string name="debuggable">ڈیبگ کے قابل</string>
     <string name="debuggable_desc">adb / Android Studio سے کلون کی جانچ کی اجازت دیتا ہے۔</string>
-    <string name="resign_note">کلون TwinnDroid کی کلید سے دوبارہ سائن ہوتے ہیں۔ جو ایپس اپنا دستخط چیک کرتی ہیں یا Play Integrity استعمال کرتی ہیں (زیادہ تر بینکنگ ایپس، کچھ گیمز، اصل ایپ سے جڑا Google سائن اِن) وہ لاگ اِن سے انکار کر سکتی ہیں۔</string>
+    <string name="resign_note">کلون Mikage کی کلید سے دوبارہ سائن ہوتے ہیں۔ جو ایپس اپنا دستخط چیک کرتی ہیں یا Play Integrity استعمال کرتی ہیں (زیادہ تر بینکنگ ایپس، کچھ گیمز، اصل ایپ سے جڑا Google سائن اِن) وہ لاگ اِن سے انکار کر سکتی ہیں۔</string>
     <string name="style">انداز</string>
     <string name="badge_colour">بیج کا رنگ</string>
     <string name="badge_text">بیج کا متن (2 حروف تک)</string>
@@ -179,7 +179,7 @@
     <string name="fmt_merged">ضم شدہ</string>
     <string name="fmt_apk_desc">ایک انسٹال ہونے والی فائل۔ صرف بغیر split APK والی ایپس کے لیے۔</string>
     <string name="fmt_merged_desc">split کو ایک انسٹال ہونے والے APK میں ملا دیتا ہے۔ دوبارہ سائن ہوتا ہے، اس لیے اصل کو اپ ڈیٹ نہیں کر سکتا۔</string>
-    <string name="fmt_apks_desc">اصل split سیٹ۔ SAI یا TwinnDroid سے انسٹال کریں۔</string>
+    <string name="fmt_apks_desc">اصل split سیٹ۔ SAI یا Mikage سے انسٹال کریں۔</string>
     <string name="fmt_xapk_desc">ایپ کی معلومات اور آئیکن کے ساتھ APKPure طرز کا بنڈل۔</string>
     <string name="fmt_apkm_desc">APKMirror طرز کا بنڈل (غیر خفیہ)۔</string>
     <string name="fmt_apk_split_warning">یہ ایپ split APK استعمال کرتی ہے، اس لیے ایک ‎.apk انسٹال نہیں ہوگا۔ اس کے بجائے ضم شدہ APK منتخب کریں۔</string>
@@ -202,7 +202,7 @@
     <string name="material_you_desc">اپنے وال پیپر کے رنگ استعمال کریں</string>
     <string name="presets">پری سیٹس</string>
     <string name="match_icon">ایپ آئیکن ملائیں</string>
-    <string name="match_icon_desc">پری سیٹ کے ساتھ TwinnDroid کا اپنا آئیکن بھی بدلیں</string>
+    <string name="match_icon_desc">پری سیٹ کے ساتھ Mikage کا اپنا آئیکن بھی بدلیں</string>
     <string name="bg_effects">پس منظر اور اثرات</string>
     <string name="bg_animation">پس منظر اینیمیشن</string>
     <string name="home_header">ہوم ہیڈر</string>
@@ -221,16 +221,16 @@
     <string name="text_size">متن کا سائز</string>
     <string name="text_size_hint">سسٹم متن کے سائز کا %1$d%%</string>
     <string name="app_icon">ایپ آئیکن</string>
-    <string name="app_icon_desc">ایپ ڈراور میں دکھنے والا TwinnDroid آئیکن منتخب کریں۔</string>
+    <string name="app_icon_desc">ایپ ڈراور میں دکھنے والا Mikage آئیکن منتخب کریں۔</string>
     <string name="own_image">اپنی تصویر</string>
-    <string name="own_image_desc">Android ایپس کو اپنا اصل آئیکن کسی بھی تصویر سے بدلنے نہیں دیتا، اس لیے TwinnDroid آپ کی تصویر اور نام کے ساتھ ہوم اسکرین پر شارٹ کٹ شامل کرتا ہے۔</string>
+    <string name="own_image_desc">Android ایپس کو اپنا اصل آئیکن کسی بھی تصویر سے بدلنے نہیں دیتا، اس لیے Mikage آپ کی تصویر اور نام کے ساتھ ہوم اسکرین پر شارٹ کٹ شامل کرتا ہے۔</string>
     <string name="choose_image_short">تصویر منتخب کریں</string>
     <string name="change_image">تصویر بدلیں</string>
     <string name="shortcut_unsupported">آپ کا لانچر شارٹ کٹ شامل کرنے کی سہولت نہیں دیتا۔</string>
     <string name="add_home">ہوم اسکرین پر شامل کریں</string>
     <string name="switch_icon_title">%1$s آئیکن پر جائیں؟</string>
-    <string name="switch_icon_desc">نیا آئیکن TwinnDroid سے باہر نکلنے پر لاگو ہوگا۔ ہوم اسکرین کا TwinnDroid شارٹ کٹ غائب ہو سکتا ہے؛ اسے ایپ ڈراور سے دوبارہ شامل کریں۔</string>
-    <string name="bg_desc">TwinnDroid کی اسکرینز کے پیچھے چلنے والی اینیمیشن۔ TwinnDroid اسکرین پر نہ ہو تو یہ رک جاتی ہے۔</string>
+    <string name="switch_icon_desc">نیا آئیکن Mikage سے باہر نکلنے پر لاگو ہوگا۔ ہوم اسکرین کا Mikage شارٹ کٹ غائب ہو سکتا ہے؛ اسے ایپ ڈراور سے دوبارہ شامل کریں۔</string>
+    <string name="bg_desc">Mikage کی اسکرینز کے پیچھے چلنے والی اینیمیشن۔ Mikage اسکرین پر نہ ہو تو یہ رک جاتی ہے۔</string>
     <string name="inspired_morphe">Morphe Patcher سے متاثر۔</string>
     <string name="preview_bg">پس منظر دیکھیں</string>
     <string name="parallax_desc">فون جھکانے پر پس منظر ہلکا سا سرکتا ہے</string>
@@ -291,7 +291,7 @@
     <string name="tab_sandbox">سینڈ باکس</string>
     <string name="sandbox_title">سینڈ باکس</string>
     <string name="sandbox_subtitle">آپ کے فون پر ایک الگ جگہ، جسے خود Android الگ رکھتا ہے۔</string>
-    <string name="sandbox_admin_desc">TwinnDroid کو سینڈ باکس ورک پروفائل بنانے اور چلانے دیتا ہے۔ آپ کے باقی فون پر اس کا کوئی اختیار نہیں۔</string>
+    <string name="sandbox_admin_desc">Mikage کو سینڈ باکس ورک پروفائل بنانے اور چلانے دیتا ہے۔ آپ کے باقی فون پر اس کا کوئی اختیار نہیں۔</string>
     <string name="sandbox_setup_title">اپنا سینڈ باکس بنائیں</string>
     <string name="sandbox_setup_desc">سینڈ باکس کی ایپس کا اپنا اسٹوریج، اکاؤنٹس اور رابطے ہوتے ہیں اور وہ آپ کا باقی فون نہیں دیکھ سکتیں۔ آپ کوئی بھی ایپ بغیر بدلے شامل کر سکتے ہیں، وہ بھی جن کا کلون نہیں بن سکتا، اور جو ایپس اجازت دیں ان کے جتنے چاہیں کلون۔ Android آپ کو ایک مختصر سیٹ اپ کرائے گا۔</string>
     <string name="sandbox_setup_button">سینڈ باکس بنائیں</string>
@@ -344,7 +344,7 @@
     <string name="perm_nearby">قریبی آلات</string>
     <string name="perm_sensors">جسم اور سرگرمی کے سینسر</string>
     <string name="sandbox_auto_freeze">خودکار منجمد</string>
-    <string name="sandbox_auto_freeze_desc">اسکرین لاک ہونے پر یہ ایپ منجمد کرتا ہے۔ TwinnDroid یا شارٹ کٹ سے کھولنے پر یہ پھر جاگ جاتی ہے۔</string>
+    <string name="sandbox_auto_freeze_desc">اسکرین لاک ہونے پر یہ ایپ منجمد کرتا ہے۔ Mikage یا شارٹ کٹ سے کھولنے پر یہ پھر جاگ جاتی ہے۔</string>
     <string name="sandbox_auto_freeze_running">فون لاک ہونے پر سینڈ باکس ایپس منجمد کرنے کا انتظار</string>
     <string name="sandbox_skip_playing">آڈیو چلتے وقت چھوڑ دیں</string>
     <string name="sandbox_skip_playing_desc">کچھ چل رہا ہو تو لاک فون پر بھی ایپس کو جگائے رکھتا ہے۔</string>
@@ -353,7 +353,7 @@
     <string name="sandbox_shortcut">شارٹ کٹ شامل کریں</string>
     <string name="sandbox_send_files">فائلیں اندر بھیجیں</string>
     <string name="sandbox_bring_files">فائلیں باہر لائیں</string>
-    <string name="sandbox_files_saved">سینڈ باکس میں Download/TwinnDroid میں محفوظ ہو گیا۔</string>
+    <string name="sandbox_files_saved">سینڈ باکس میں Download/Mikage میں محفوظ ہو گیا۔</string>
     <string name="sandbox_payment">NFC ادائیگی اسٹب</string>
     <string name="sandbox_payment_desc">کانٹیکٹ لیس ادائیگی کی ترتیب دکھاتا ہے، تاکہ سینڈ باکس کی ادائیگی ایپس NFC استعمال کر سکیں۔</string>
     <string name="chip_in_sandbox">سینڈ باکس میں</string>
@@ -362,7 +362,7 @@
     <string name="cell_normal">عام کلون</string>
     <string name="cell_outside">آپ کی دوسری ایپس کے ساتھ انسٹال</string>
     <string name="cell_in_sandbox">سینڈ باکس میں انسٹال کریں</string>
-    <string name="cell_in_sandbox_desc">TwinnDroid کے ورک پروفائل میں، آپ کے باقی فون سے الگ چلتی ہے۔</string>
+    <string name="cell_in_sandbox_desc">Mikage کے ورک پروفائل میں، آپ کے باقی فون سے الگ چلتی ہے۔</string>
     <string name="cell_sandbox_missing">پہلے سینڈ باکس ٹیب سے سینڈ باکس بنائیں۔</string>
     <string name="cell_harden">اس کلون کو مضبوط کریں</string>
     <string name="cell_harden_desc">اس کاپی کو دوسری ایپس سے الگ کرتا ہے، آپ کے دوسرے کلون سے بھی۔ اسے Android نافذ کرتا ہے، اس لیے ایپ اس سے بچ نہیں سکتی۔</string>
@@ -385,7 +385,7 @@
     <string name="cell_reinstall_warning">سائننگ کلید بدلنے، یا کلون کو سینڈ باکس میں یا باہر لے جانے کے لیے نئی انسٹال درکار ہے۔ پہلے پرانی کاپی ان انسٹال کریں؛ اس کا ڈیٹا ساتھ نہیں آئے گا۔</string>
     <string name="tamper_try_sandbox">اس کے بجائے سینڈ باکس ٹیب آزمائیں: یہ اصل ایپ کو بغیر بدلے دوسری کاپی کے طور پر چلاتا ہے۔</string>
     <string name="sandbox_no_answer">سینڈ باکس نے جواب نہیں دیا۔ دیکھیں کہ ورک ایپس آن ہیں، پھر دوبارہ کوشش کریں۔</string>
-    <string name="sandbox_files_out">آپ کے فون پر Download/TwinnDroid میں محفوظ ہو گیا۔</string>
+    <string name="sandbox_files_out">آپ کے فون پر Download/Mikage میں محفوظ ہو گیا۔</string>
     <string name="sandbox_install_blocked">سینڈ باکس کو ایپس انسٹال کرنے کی اجازت درکار ہے۔ اس کے لیے \"اس ذریعے سے اجازت دیں\" آن کریں، پھر دوبارہ کوشش کریں۔</string>
     <string name="tamper_add_to_sandbox">اصل ایپ سینڈ باکس میں شامل کریں</string>
     <string name="cell_tamper_note">مضبوط کرنے سے یہ ایپ ٹھیک نہیں ہوگی۔ یہ ہر بدلی ہوئی کاپی رد کرتی ہے، اور کلون ہمیشہ بدلی ہوئی کاپی ہوتا ہے۔ واپس جائیں اور اصل ایپ سینڈ باکس میں شامل کریں پر تھپتھپائیں۔</string>
@@ -414,8 +414,8 @@
     <string name="sandbox_add_title">سینڈ باکس میں شامل کریں</string>
     <string name="sandbox_add_app_desc">آپ کے پاس پہلے سے موجود ایپ کی بغیر تبدیلی والی کاپی</string>
     <string name="sandbox_add_apk_desc">‎.apk، ‎.apks، ‎.xapk یا ‎.apkm فائل</string>
-    <string name="sandbox_send_files_desc">سینڈ باکس کے Download/TwinnDroid میں فائلیں کاپی کرتا ہے</string>
-    <string name="sandbox_bring_files_desc">سینڈ باکس سے آپ کے Download/TwinnDroid میں فائلیں کاپی کرتا ہے</string>
+    <string name="sandbox_send_files_desc">سینڈ باکس کے Download/Mikage میں فائلیں کاپی کرتا ہے</string>
+    <string name="sandbox_bring_files_desc">سینڈ باکس سے آپ کے Download/Mikage میں فائلیں کاپی کرتا ہے</string>
     <string name="spaces_new">نیا اسپیس</string>
     <string name="spaces_default_name">اسپیس %1$d</string>
     <string name="spaces_create">بنائیں</string>
@@ -431,20 +431,20 @@
     <string name="spaces_full">یہ فون مزید اسپیس کی اجازت نہیں دیتا۔</string>
     <string name="spaces_failed">یہ کام نہیں ہوا: %1$s</string>
     <string name="spaces_add_hint">ایپ کی بغیر تبدیلی والی کاپی اس اسپیس میں شامل کرتا ہے۔ یہ نئے ڈیٹا سے شروع ہوتی ہے۔</string>
-    <string name="lab_title">TwinnDroid Lab (تجرباتی)</string>
+    <string name="lab_title">Mikage Lab (تجرباتی)</string>
     <string name="lab_desc">ایک الگ ایپ جو اپنے اندر ایپس چلاتی ہے، تعداد کی کوئی حد نہیں۔ مگر یہ انہیں الگ نہیں رکھتی: Lab کی ایپس ایک دوسرے کا ڈیٹا پڑھ سکتی ہیں، اس لیے اس میں کوئی حساس چیز نہ رکھیں۔ حقیقی علیحدگی کے لیے سینڈ باکس یا اسپیس استعمال کریں۔</string>
     <string name="lab_open">Lab کھولیں</string>
     <string name="lab_get">Lab حاصل کریں</string>
-    <string name="update_in_app">TwinnDroid ہی میں اپ ڈیٹس ڈاؤن لوڈ اور انسٹال کریں</string>
+    <string name="update_in_app">Mikage ہی میں اپ ڈیٹس ڈاؤن لوڈ اور انسٹال کریں</string>
     <string name="update_in_app_desc">براؤزر کی ضرورت نہیں پڑتی۔ ڈاؤن لوڈ کو پہلے سرکاری سائننگ چابی سے جانچا جاتا ہے۔</string>
     <string name="update_downloading">اپ ڈیٹ ڈاؤن لوڈ ہو رہی ہے…</string>
     <string name="update_checking">ڈاؤن لوڈ جانچا جا رہا ہے…</string>
     <string name="update_installing">Android کے حوالے کیا جا رہا ہے…</string>
     <string name="update_open_page">ریلیز پیج کھولیں</string>
     <string name="update_err_download">ڈاؤن لوڈ مکمل نہیں ہوا۔</string>
-    <string name="update_err_signer">ڈاؤن لوڈ TwinnDroid کی سرکاری چابی سے سائن نہیں ہے، اس لیے انسٹال نہیں کیا گیا۔</string>
+    <string name="update_err_signer">ڈاؤن لوڈ Mikage کی سرکاری چابی سے سائن نہیں ہے، اس لیے انسٹال نہیں کیا گیا۔</string>
     <string name="update_err_older">ڈاؤن لوڈ آپ کے موجودہ ورژن سے نیا نہیں ہے۔</string>
-    <string name="update_err_unreadable">ڈاؤن لوڈ کو TwinnDroid اپ ڈیٹ کے طور پر پڑھا نہیں جا سکا۔</string>
+    <string name="update_err_unreadable">ڈاؤن لوڈ کو Mikage اپ ڈیٹ کے طور پر پڑھا نہیں جا سکا۔</string>
     <string name="update_err_install">Android اپ ڈیٹ انسٹال نہیں کر سکا۔</string>
     <string name="spaces_pause">ری اسٹارٹ تک روکیں</string>
     <string name="spaces_resume">اسپیس دوبارہ شروع کریں</string>
@@ -460,7 +460,7 @@
         <item quantity="one">%1$d اسپیس دوبارہ بنائیں؟</item>
         <item quantity="other">%1$d اسپیسز دوبارہ بنائیں؟</item>
     </plurals>
-    <string name="spaces_restore_desc">اس بیک اپ میں اسپیسز تھیں۔ TwinnDroid انہیں دوبارہ بنا سکتا ہے اور اس فون پر انسٹال ایپس ان میں شامل کر سکتا ہے۔ ان کا ڈیٹا اور لاگ اِن بیک اپ میں نہیں ہیں، اس لیے وہ نئے سرے سے شروع ہوں گی۔ Shizuku چاہیے۔</string>
+    <string name="spaces_restore_desc">اس بیک اپ میں اسپیسز تھیں۔ Mikage انہیں دوبارہ بنا سکتا ہے اور اس فون پر انسٹال ایپس ان میں شامل کر سکتا ہے۔ ان کا ڈیٹا اور لاگ اِن بیک اپ میں نہیں ہیں، اس لیے وہ نئے سرے سے شروع ہوں گی۔ Shizuku چاہیے۔</string>
     <string name="spaces_restore_skipped">چھوڑ دی گئیں کیونکہ یہاں انسٹال نہیں ہیں: %1$s</string>
     <plurals name="spaces_restored">
         <item quantity="one">%1$d اسپیس دوبارہ بنائی گئی۔</item>
@@ -472,9 +472,9 @@
     <string name="help_feedback_desc">کوئی بگ ملا، کوئی خیال ہے، یا کوئی ایپ نہیں چل رہی؟ GitHub پر مجھے بتائیں۔</string>
     <string name="report_title">مسئلے کی رپورٹ کریں</string>
     <string name="report_bug">بگ رپورٹ</string>
-    <string name="report_bug_desc">TwinnDroid میں کچھ ٹھیک سے کام نہیں کر رہا۔</string>
+    <string name="report_bug_desc">Mikage میں کچھ ٹھیک سے کام نہیں کر رہا۔</string>
     <string name="report_suggestion">تجویز</string>
-    <string name="report_suggestion_desc">TwinnDroid کو بہتر بنانے کا ایک خیال۔</string>
+    <string name="report_suggestion_desc">Mikage کو بہتر بنانے کا ایک خیال۔</string>
     <string name="report_app">ایپ کلون نہیں ہو رہی یا چل نہیں رہی</string>
     <string name="report_app_desc">کوئی خاص ایپ کلون کے طور پر، سینڈ باکس میں یا اسپیس میں ناکام ہو جاتی ہے۔</string>
     <string name="report_send">بھیجیں</string>
@@ -497,7 +497,7 @@
     <string name="report_field_tamper">ٹیمپر اسکین کا نتیجہ</string>
     <string name="report_field_problem">کیا گڑبڑ ہو رہی ہے؟</string>
     <string name="report_field_tried">آپ نے اسے کہاں آزمایا؟</string>
-    <string name="report_field_version">TwinnDroid ورژن</string>
+    <string name="report_field_version">Mikage ورژن</string>
     <string name="report_field_official">کیا یہ سرکاری بلڈ ہے؟</string>
     <string name="report_field_android">Android ورژن</string>
     <string name="report_field_phone">فون کا ماڈل</string>
@@ -532,13 +532,13 @@
     <string name="start_try_space">اسپیس میں آزمائیں</string>
     <string name="start_try_sandbox">سینڈ باکس استعمال کریں</string>
     <string name="test_launch">ٹیسٹ لانچ</string>
-    <string name="lab_getting">TwinnDroid Lab حاصل کیا جا رہا ہے</string>
-    <string name="lab_downloading">TwinnDroid Lab ڈاؤن لوڈ ہو رہا ہے…</string>
+    <string name="lab_getting">Mikage Lab حاصل کیا جا رہا ہے</string>
+    <string name="lab_downloading">Mikage Lab ڈاؤن لوڈ ہو رہا ہے…</string>
     <string name="lab_err_install">Android، Lab کو انسٹال نہیں کر سکا۔</string>
     <string name="lab_looking">تازہ ترین Lab تلاش کیا جا رہا ہے…</string>
     <string name="lab_not_attached">Lab ابھی تازہ ترین ریلیز کے ساتھ منسلک نہیں ہے۔</string>
     <string name="lab_err_signer">ڈاؤن لوڈ Lab کی کلید سے سائن شدہ نہیں ہے، اس لیے انسٹال نہیں کیا گیا۔</string>
-    <string name="lab_err_unreadable">ڈاؤن لوڈ کو TwinnDroid Lab کے طور پر پڑھا نہیں جا سکا۔</string>
+    <string name="lab_err_unreadable">ڈاؤن لوڈ کو Mikage Lab کے طور پر پڑھا نہیں جا سکا۔</string>
     <string name="lab_play_protect">Play Protect شاید Lab کو غیر محفوظ ایپ کہے گا، کیونکہ یہ Android کے پرانے ورژن کے لیے بنی ہے۔ دوسری ایپس کو اپنے اندر چلانے کے لیے Lab کا ایسا ہونا ضروری ہے۔ انسٹال کرنے کے لیے پہلے مزید تفصیلات اور پھر بہرحال انسٹال کریں پر ٹیپ کریں۔</string>
     <string name="hints_got_it">سمجھ گیا</string>
     <string name="hints_skip">تجاویز چھوڑیں</string>
@@ -557,7 +557,7 @@
     <string name="hint_new_pick_more">آپ اس فون پر انسٹال شدہ ایپ کا کلون بنا سکتے ہیں، یا اوپر والے بٹن سے APK فائل سے شروع کر سکتے ہیں۔ بننے سے پہلے آپ نام اور آئیکن بدل سکتے ہیں۔</string>
     <string name="hint_editor_tamper_title">کلون کی شناخت</string>
     <string name="hint_editor_tamper_body">یہ ایپ پہچان سکتی ہے کہ وہ کلون ہے اور چلنے سے انکار کر سکتی ہے۔</string>
-    <string name="hint_editor_tamper_more">بینکنگ ایپس اور کچھ گیمز جانچتے ہیں کہ ان میں تبدیلی تو نہیں ہوئی۔ اگر وہ کلون کے طور پر نہ چلے تو اس کی جگہ اصل کو سینڈ باکس یا کسی اسپیس میں شامل کریں، یا اسے TwinnDroid Lab میں آزمائیں۔</string>
+    <string name="hint_editor_tamper_more">بینکنگ ایپس اور کچھ گیمز جانچتے ہیں کہ ان میں تبدیلی تو نہیں ہوئی۔ اگر وہ کلون کے طور پر نہ چلے تو اس کی جگہ اصل کو سینڈ باکس یا کسی اسپیس میں شامل کریں، یا اسے Mikage Lab میں آزمائیں۔</string>
     <string name="hint_editor_build_title">کلون بنائیں</string>
     <string name="hint_editor_build_body">یہ آپ کا کلون بناتا ہے اور انسٹال کرتا ہے۔</string>
     <string name="hint_editor_build_more">ایپ کو نیا پیکج نام اور دستخط ملتا ہے، اس لیے وہ اصل کو نہیں چھوتی۔ آپ کسی بھی وقت واپس آ کر چیزیں بدل سکتے ہیں، پھر دوبارہ بنا سکتے ہیں۔</string>
@@ -600,7 +600,7 @@
     <string name="whats_new_full">مکمل چینج لاگ</string>
     <string-array name="whats_new_latest">
         <item>ہلکی اسپیسز: نئی اسپیسز میں اب YouTube، کیمرا اور گیلری جیسی ہر پہلے سے موجود ایپ کی کاپی نہیں آتی۔ پرانی اسپیسز کے لیے، اسپیس کے مینو میں اضافی ایپس ہٹائیں استعمال کریں۔</item>
-        <item>اپ ڈیٹ اطلاع: اگر TwinnDroid خود اپ ڈیٹس ڈاؤن لوڈ کرنے کے لیے سیٹ نہیں ہے، تو نیا ورژن آنے پر وہ ایک اطلاع بھیجتا ہے۔</item>
+        <item>اپ ڈیٹ اطلاع: اگر Mikage خود اپ ڈیٹس ڈاؤن لوڈ کرنے کے لیے سیٹ نہیں ہے، تو نیا ورژن آنے پر وہ ایک اطلاع بھیجتا ہے۔</item>
         <item>ایپ شامل کریں فہرست: سینڈ باکس میں اب یہ صرف ایک حصے سے نہیں بلکہ کہیں سے بھی اسکرول ہوتی ہے۔</item>
         <item>کلون اپ ڈیٹ کی اطلاعات اب آپ کی زبان میں ہیں۔</item>
     </string-array>
@@ -609,10 +609,10 @@
         <item>اسپیس کی ایپس کے شارٹ کٹ: ایپ کے مینو سے شامل کریں، یا اپنے لانچر میں سینڈ باکس ایپ کے نیچے سے۔</item>
         <item>اسپیسز کے لیے مزید: ایڈیٹر سے اصل ایپ کو کسی اسپیس میں انسٹال کریں، اور کسی اسپیس کو ری اسٹارٹ تک روکیں۔</item>
         <item>مسئلے کی رپورٹ کریں: ترتیبات → مدد اور رائے آپ کی ایپ، ورژن اور فون کی معلومات سے پہلے سے بھرا ہوا GitHub فارم کھولتا ہے۔ جب تک آپ GitHub پر جمع نہ کرائیں، کچھ نہیں بھیجا جاتا۔</item>
-        <item>ایپ کے اندر اپ ڈیٹس: بطورِ ڈیفالٹ بند۔ اسے ترتیبات → اپ ڈیٹس میں آن کریں تو TwinnDroid سرکاری اپ ڈیٹ ڈاؤن لوڈ کرتا ہے، جانچتا ہے کہ وہ میری کلید سے سائن شدہ ہے، پھر Android آپ سے پوچھتا ہے۔</item>
+        <item>ایپ کے اندر اپ ڈیٹس: بطورِ ڈیفالٹ بند۔ اسے ترتیبات → اپ ڈیٹس میں آن کریں تو Mikage سرکاری اپ ڈیٹ ڈاؤن لوڈ کرتا ہے، جانچتا ہے کہ وہ میری کلید سے سائن شدہ ہے، پھر Android آپ سے پوچھتا ہے۔</item>
         <item>ایپ میں Lab حاصل کریں: ایپ کے اندر اپ ڈیٹس والا ہی سوئچ استعمال کرتا ہے، اور Android کا انسٹالر کھلنے سے پہلے Lab کی اپنی کلید جانچتا ہے۔</item>
         <item>یہ شروع کیوں نہیں ہو رہی؟ یہ کلون کے مینو میں ہے، اور بلڈ کے بعد ٹیسٹ لانچ پر۔ یہ کلون کو چند سیکنڈ چلاتا ہے اور آسان الفاظ میں بتاتا ہے کہ وہ کیوں بند ہوا۔</item>
-        <item>TwinnDroid Lab: ایک تجرباتی ساتھی ایپ اور الگ ڈاؤن لوڈ، جس میں Lab میں کھولیں کا لنک ہے۔</item>
+        <item>Mikage Lab: ایک تجرباتی ساتھی ایپ اور الگ ڈاؤن لوڈ، جس میں Lab میں کھولیں کا لنک ہے۔</item>
         <item>پہلی بار کی تجاویز: نئی انسٹالیشن پر ہر اسکرین پر ایک بار دکھائی دیتی ہیں۔ کسی بھی وقت چھوڑ دیں، اور ترتیبات → مدد اور رائے → تجاویز دوبارہ دکھائیں سے واپس لائیں۔</item>
         <item>اوپننگ اینیمیشن: آپ کی تھیم کے رنگوں میں ایک مختصر انٹرو۔ ظاہری شکل میں یا مرکزی ترتیبات اسکرین پر بند، تیز یا ڈیفالٹ چنیں۔</item>
         <item>نیا کیا ہے: یہ فہرست، یہیں ترتیبات میں۔</item>

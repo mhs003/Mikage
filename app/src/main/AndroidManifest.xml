@@ -9,23 +9,23 @@
     <uses-permission android:name="android.permission.REQUEST_INSTALL_PACKAGES" />
     <uses-permission android:name="android.permission.REQUEST_DELETE_PACKAGES" />
     <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
-    <!-- Only used to check GitHub for a newer TwinnDroid release (can be turned off in Settings) -->
+    <!-- Only used to check GitHub for a newer Mikage release (can be turned off in Settings) -->
     <uses-permission android:name="android.permission.INTERNET" />
 
     <!-- Auto-freeze watches for the screen locking from inside the sandbox -->
     <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
     <uses-permission android:name="android.permission.FOREGROUND_SERVICE_SPECIAL_USE" />
-    <!-- Only for the optional payment stub; TwinnDroid never touches NFC itself -->
+    <!-- Only for the optional payment stub; Mikage never touches NFC itself -->
     <uses-permission android:name="android.permission.NFC" />
     <uses-feature
         android:name="android.hardware.nfc.hce"
         android:required="false" />
 
-    <!-- Keeps the sandbox bridge to apps signed with TwinnDroid's own key -->
+    <!-- Keeps the sandbox bridge to apps signed with Mikage's own key -->
     <permission
-        android:name="com.twinndroid.permission.SANDBOX_BRIDGE"
+        android:name="dev.alge.mikage.permission.SANDBOX_BRIDGE"
         android:protectionLevel="signature" />
-    <uses-permission android:name="com.twinndroid.permission.SANDBOX_BRIDGE" />
+    <uses-permission android:name="dev.alge.mikage.permission.SANDBOX_BRIDGE" />
 
     <application
         android:name=".TwinnApp"
@@ -37,10 +37,10 @@
         android:largeHeap="true"
         android:roundIcon="@mipmap/ic_launcher_round"
         android:supportsRtl="true"
-        android:theme="@style/Theme.TwinnDroid"
+        android:theme="@style/Theme.Mikage"
         tools:targetApi="36">
 
-        <!-- Sandbox: lets TwinnDroid own a work profile, and the bridge between the two halves -->
+        <!-- Sandbox: lets Mikage own a work profile, and the bridge between the two halves -->
         <receiver
             android:name=".sandbox.SandboxAdminReceiver"
             android:description="@string/sandbox_admin_desc"
@@ -61,7 +61,7 @@
             android:excludeFromRecents="true"
             android:exported="true"
             android:permission="android.permission.BIND_DEVICE_ADMIN"
-            android:theme="@style/Theme.TwinnDroid.Invisible">
+            android:theme="@style/Theme.Mikage.Invisible">
             <intent-filter>
                 <action android:name="android.app.action.PROVISIONING_SUCCESSFUL" />
                 <category android:name="android.intent.category.DEFAULT" />
@@ -72,12 +72,12 @@
             android:configChanges="orientation|screenSize|screenLayout|smallestScreenSize|keyboard|keyboardHidden|navigation|uiMode|locale|layoutDirection|fontScale|density"
             android:excludeFromRecents="true"
             android:exported="true"
-            android:permission="com.twinndroid.permission.SANDBOX_BRIDGE"
+            android:permission="dev.alge.mikage.permission.SANDBOX_BRIDGE"
             android:taskAffinity=""
-            android:theme="@style/Theme.TwinnDroid.Invisible">
+            android:theme="@style/Theme.Mikage.Invisible">
             <intent-filter>
-                <action android:name="com.twinndroid.sandbox.action.INTO_SANDBOX" />
-                <action android:name="com.twinndroid.sandbox.action.OUT_OF_SANDBOX" />
+                <action android:name="dev.alge.mikage.sandbox.action.INTO_SANDBOX" />
+                <action android:name="dev.alge.mikage.sandbox.action.OUT_OF_SANDBOX" />
                 <category android:name="android.intent.category.DEFAULT" />
             </intent-filter>
         </activity>
@@ -88,7 +88,7 @@
             android:icon="@mipmap/ic_launcher"
             android:label="@string/sandbox_shortcut_label"
             android:taskAffinity=""
-            android:theme="@style/Theme.TwinnDroid.Invisible">
+            android:theme="@style/Theme.Mikage.Invisible">
             <intent-filter>
                 <action android:name="android.intent.action.CREATE_SHORTCUT" />
                 <category android:name="android.intent.category.DEFAULT" />
@@ -99,7 +99,7 @@
             android:excludeFromRecents="true"
             android:exported="false"
             android:taskAffinity=""
-            android:theme="@style/Theme.TwinnDroid.Invisible" />
+            android:theme="@style/Theme.Mikage.Invisible" />
         <service
             android:name=".sandbox.SandboxFreezeService"
             android:exported="false"
@@ -129,12 +129,12 @@
         <activity
             android:name=".MainActivity"
             android:exported="true"
-            android:theme="@style/Theme.TwinnDroid.Starting"
+            android:theme="@style/Theme.Mikage.Starting"
             android:windowSoftInputMode="adjustResize" />
 
         <!-- Launcher entries: exactly one is enabled at a time (Appearance → App icon). -->
         <activity-alias
-            android:name=".LauncherTwinn"
+            android:name=".LauncherMikage"
             android:enabled="true"
             android:exported="true"
             android:icon="@mipmap/ic_launcher"

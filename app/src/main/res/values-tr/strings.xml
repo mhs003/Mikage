@@ -2,8 +2,8 @@
 <!-- Turkish translation. -->
 <resources>
     <string name="channel_updates">Klon güncellemeleri</string>
-    <string name="channel_app_updates">TwinnDroid güncellemeleri</string>
-    <string name="update_notice_title">TwinnDroid %1$s çıktı</string>
+    <string name="channel_app_updates">Mikage güncellemeleri</string>
+    <string name="update_notice_title">Mikage %1$s çıktı</string>
     <string name="update_notice_text">Yenilikleri görmek ve güncellemek için dokun.</string>
     <string name="clone_update_one">Klon güncellemesi var</string>
     <string name="clone_update_many">Mevcut klon güncellemeleri: %1$d</string>
@@ -33,41 +33,41 @@
     <string name="tap_to_return">Geri dönmek için herhangi bir yere dokun</string>
     <string name="credit_made_by">Yapan:</string>
     <string name="update_title">Güncelleme mevcut</string>
-    <string name="update_versions">TwinnDroid %1$s çıktı. Sende %2$s var.</string>
+    <string name="update_versions">Mikage %1$s çıktı. Sende %2$s var.</string>
     <string name="update_now">Şimdi güncelle</string>
     <string name="update_dismiss">Kapat</string>
     <string name="update_none">Zaten en son sürümü kullanıyorsun.</string>
     <string name="settings">Ayarlar</string>
     <string name="language">Dil</string>
-    <string name="language_desc">TwinnDroid\'in dilini seç. Klonlar etkilenmez.</string>
+    <string name="language_desc">Mikage\'in dilini seç. Klonlar etkilenmez.</string>
     <string name="language_system">Sistem varsayılanı</string>
     <string name="language_hint">Bazı çeviriler kusurlu olabilir. Düzeltmeler GitHub\'da memnuniyetle karşılanır.</string>
     <string name="appearance">Görünüm</string>
-    <string name="appearance_desc">Temalar, özel renkler, yazı boyutu ve TwinnDroid uygulama simgesi.</string>
+    <string name="appearance_desc">Temalar, özel renkler, yazı boyutu ve Mikage uygulama simgesi.</string>
     <string name="appearance_open">Görünüm ayarlarını aç</string>
     <string name="shizuku_title">Shizuku (isteğe bağlı)</string>
     <string name="shizuku_ready">✓ Hazır — klonlar onay penceresi olmadan yüklenir.</string>
-    <string name="shizuku_unauthorized">Shizuku çalışıyor ama TwinnDroid henüz yetkilendirilmedi.</string>
+    <string name="shizuku_unauthorized">Shizuku çalışıyor ama Mikage henüz yetkilendirilmedi.</string>
     <string name="shizuku_not_running">Çalışmıyor. Onaysız yükleme ve arka planda otomatik güncelleme için Shizuku\'yu kur ve Kablosuz hata ayıklama ile başlat (root gerekmez).</string>
-    <string name="shizuku_authorize">TwinnDroid\'i yetkilendir</string>
+    <string name="shizuku_authorize">Mikage\'i yetkilendir</string>
     <string name="shizuku_get">Shizuku\'yu indir</string>
     <string name="shizuku_use">Yüklemelerde Shizuku kullan</string>
     <string name="shizuku_use_desc">Kullanılamazsa Android yükleyicisine döner.</string>
     <string name="updates">Güncellemeler</string>
-    <string name="updates_desc">TwinnDroid birkaç saatte bir bir klonun orijinalinin güncellenip güncellenmediğini kontrol eder ve sana haber verir. Yeniden derlemek klonun verilerini ve oturumunu korur, çünkü aynı anahtarla imzalanır.</string>
+    <string name="updates_desc">Mikage birkaç saatte bir bir klonun orijinalinin güncellenip güncellenmediğini kontrol eder ve sana haber verir. Yeniden derlemek klonun verilerini ve oturumunu korur, çünkü aynı anahtarla imzalanır.</string>
     <string name="auto_update">Arka planda otomatik güncelle</string>
     <string name="auto_update_desc">Sessizce yeniden derler ve yükler. Shizuku gerekir.</string>
-    <string name="check_app_updates">TwinnDroid güncellemelerini denetle</string>
+    <string name="check_app_updates">Mikage güncellemelerini denetle</string>
     <string name="check_app_updates_desc">Uygulama açılınca GitHub\'da yeni sürüm var mı diye bakar.</string>
     <string name="check_now">Şimdi denetle</string>
     <string name="signing_key">İmzalama anahtarı</string>
-    <string name="signing_key_desc">Tüm klonlar bu anahtarla imzalanır. Yedekle — TwinnDroid\'i yeniden kurduktan sonra mevcut klonları güncellemek için aynı anahtar gerekir.</string>
+    <string name="signing_key_desc">Tüm klonlar bu anahtarla imzalanır. Yedekle — Mikage\'i yeniden kurduktan sonra mevcut klonları güncellemek için aynı anahtar gerekir.</string>
     <string name="export">Dışa aktar</string>
     <string name="import_">İçe aktar</string>
     <string name="export_failed">Dışa aktarma başarısız: %1$s</string>
-    <string name="key_invalid">Geçerli bir TwinnDroid anahtarı değil: %1$s</string>
+    <string name="key_invalid">Geçerli bir Mikage anahtarı değil: %1$s</string>
     <string name="backup_title">Yedekle ve geri yükle</string>
-    <string name="backup_desc">Klon listeni, imzalama anahtarını, içe aktarılan APK\'ları, simgeleri ve ayarları tek bir dosyaya kaydeder. TwinnDroid\'i yeniden kurduktan sonra ya da yeni bir telefonda geri yükle, klonların güncellenmeye devam etsin.</string>
+    <string name="backup_desc">Klon listeni, imzalama anahtarını, içe aktarılan APK\'ları, simgeleri ve ayarları tek bir dosyaya kaydeder. Mikage\'i yeniden kurduktan sonra ya da yeni bir telefonda geri yükle, klonların güncellenmeye devam etsin.</string>
     <string name="back_up">Yedekle</string>
     <string name="restore">Geri yükle</string>
     <string name="backup_saved">Yedek kaydedildi.</string>
@@ -75,18 +75,18 @@
     <string name="backup_restored">Yedek geri yüklendi. Klonların geri geldi.</string>
     <string name="restore_failed">Geri yükleme başarısız: %1$s</string>
     <string name="about">Hakkında</string>
-    <string name="about_desc">Klonlar ayrı yüklenmiş gerçek uygulamalardır: TwinnDroid APK içindeki paketi, sağlayıcı yetkililerini ve özel izinleri yeniden adlandırır, ad/simge/izin ayarlarını uygular ve yeniden imzalar. TwinnDroid içinde hiçbir şey çalışmaz ve root gerekmez.</string>
+    <string name="about_desc">Klonlar ayrı yüklenmiş gerçek uygulamalardır: Mikage APK içindeki paketi, sağlayıcı yetkililerini ve özel izinleri yeniden adlandırır, ad/simge/izin ayarlarını uygular ve yeniden imzalar. Mikage içinde hiçbir şey çalışmaz ve root gerekmez.</string>
     <string name="official_build">Resmi sürüm</string>
     <string name="unofficial_build">Resmi olmayan sürüm</string>
     <string name="unofficial_build_desc">Bu kopya resmi anahtarla imzalanmamış, yani resmi GitHub sürümlerinden gelmiyor. Değiştirilmiş olabilir.</string>
     <string name="access_all_files">Tüm dosyalara erişim</string>
     <string name="access_install_apps">Bilinmeyen uygulamaları yükle</string>
     <string name="access_overlay">Diğer uygulamaların üzerinde göster</string>
-    <string name="install_perm_title">TwinnDroid\'in uygulama yüklemek için izne ihtiyacı var</string>
+    <string name="install_perm_title">Mikage\'in uygulama yüklemek için izne ihtiyacı var</string>
     <string name="install_perm_desc">Bir kez izin ver ya da onaysız yükleme için Ayarlar\'da Shizuku\'yu kur.</string>
     <string name="remove_clone_title">%1$s kaldırılsın mı?</string>
-    <string name="remove_clone_installed">Bu yalnızca TwinnDroid\'den kaldırır. Yüklü klon cihazında kalır; tamamen silmek istersen ayrıca kaldır.</string>
-    <string name="remove_clone_desc">Bu, klon ayarlarını TwinnDroid\'den kaldırır.</string>
+    <string name="remove_clone_installed">Bu yalnızca Mikage\'den kaldırır. Yüklü klon cihazında kalır; tamamen silmek istersen ayrıca kaldır.</string>
+    <string name="remove_clone_desc">Bu, klon ayarlarını Mikage\'den kaldırır.</string>
     <string name="empty_title">Henüz klon yok</string>
     <string name="empty_desc">Bir uygulamanın kendi oturumu, adı ve simgesi olan ikinci bir kopyasını oluştur.</string>
     <string name="empty_button">İlk klonunu oluştur</string>
@@ -112,7 +112,7 @@
     <string name="allowed">İzin verildi</string>
     <string name="not_allowed">Henüz izin verilmedi</string>
     <string name="open_settings">Ayarları aç</string>
-    <string name="access_sheet_tip">İpucu: Ayarlar\'da Shizuku yetkiliyse TwinnDroid bunları tek dokunuşla verebilir.</string>
+    <string name="access_sheet_tip">İpucu: Ayarlar\'da Shizuku yetkiliyse Mikage bunları tek dokunuşla verebilir.</string>
     <string name="err_package_invalid">Geçerli bir paket adı değil</string>
     <string name="err_package_same">Orijinal paketten farklı olmalı</string>
     <string name="err_package_used">Bu paketi başka bir klon kullanıyor</string>
@@ -147,7 +147,7 @@
     <string name="advanced">Gelişmiş</string>
     <string name="debuggable">Hata ayıklanabilir</string>
     <string name="debuggable_desc">Klonu adb / Android Studio ile incelemeni sağlar.</string>
-    <string name="resign_note">Klonlar TwinnDroid\'in anahtarıyla yeniden imzalanır. Kendi imzasını kontrol eden veya Play Integrity kullanan uygulamalar (çoğu banka uygulaması, bazı oyunlar, orijinale bağlı Google ile oturum açma) girişi reddedebilir.</string>
+    <string name="resign_note">Klonlar Mikage\'in anahtarıyla yeniden imzalanır. Kendi imzasını kontrol eden veya Play Integrity kullanan uygulamalar (çoğu banka uygulaması, bazı oyunlar, orijinale bağlı Google ile oturum açma) girişi reddedebilir.</string>
     <string name="style">Stil</string>
     <string name="badge_colour">Rozet rengi</string>
     <string name="badge_text">Rozet metni (en fazla 2 karakter)</string>
@@ -179,7 +179,7 @@
     <string name="fmt_merged">Birleşik</string>
     <string name="fmt_apk_desc">Tek yüklenebilir dosya. Yalnızca bölünmüş APK\'sı olmayan uygulamalar için.</string>
     <string name="fmt_merged_desc">Parçalar tek bir yüklenebilir APK\'da birleştirilir. Yeniden imzalandığı için orijinali güncelleyemez.</string>
-    <string name="fmt_apks_desc">Orijinal parça seti. SAI veya TwinnDroid ile yükle.</string>
+    <string name="fmt_apks_desc">Orijinal parça seti. SAI veya Mikage ile yükle.</string>
     <string name="fmt_xapk_desc">Uygulama bilgisi ve simgesiyle APKPure tarzı paket.</string>
     <string name="fmt_apkm_desc">APKMirror tarzı paket (şifresiz).</string>
     <string name="fmt_apk_split_warning">Bu uygulama bölünmüş APK kullanıyor, tek bir .apk yüklenmez. Bunun yerine Birleşik APK seç.</string>
@@ -202,7 +202,7 @@
     <string name="material_you_desc">Duvar kağıdının renklerini kullan</string>
     <string name="presets">Hazır ayarlar</string>
     <string name="match_icon">Uygulama simgesini eşle</string>
-    <string name="match_icon_desc">TwinnDroid\'in kendi simgesini hazır ayarla birlikte değiştirir</string>
+    <string name="match_icon_desc">Mikage\'in kendi simgesini hazır ayarla birlikte değiştirir</string>
     <string name="bg_effects">Arka plan ve efektler</string>
     <string name="bg_animation">Arka plan animasyonu</string>
     <string name="home_header">Ana sayfa başlığı</string>
@@ -221,16 +221,16 @@
     <string name="text_size">Yazı boyutu</string>
     <string name="text_size_hint">Sistem yazı boyutunun %%%1$d kadarı</string>
     <string name="app_icon">Uygulama simgesi</string>
-    <string name="app_icon_desc">Uygulama çekmecesinde görünen TwinnDroid simgesini seç.</string>
+    <string name="app_icon_desc">Uygulama çekmecesinde görünen Mikage simgesini seç.</string>
     <string name="own_image">Kendi resmin</string>
-    <string name="own_image_desc">Android uygulamaların gerçek simgelerini herhangi bir resimle değiştirmesine izin vermez, bu yüzden TwinnDroid resmin ve adınla ana ekrana bir kısayol ekler.</string>
+    <string name="own_image_desc">Android uygulamaların gerçek simgelerini herhangi bir resimle değiştirmesine izin vermez, bu yüzden Mikage resmin ve adınla ana ekrana bir kısayol ekler.</string>
     <string name="choose_image_short">Resim seç</string>
     <string name="change_image">Resmi değiştir</string>
     <string name="shortcut_unsupported">Başlatıcın kısayol eklemeyi desteklemiyor.</string>
     <string name="add_home">Ana ekrana ekle</string>
     <string name="switch_icon_title">%1$s simgesine geçilsin mi?</string>
-    <string name="switch_icon_desc">Yeni simge TwinnDroid\'den çıktığında uygulanır. Ana ekrandaki TwinnDroid kısayolu kaybolabilir; uygulama çekmecesinden tekrar ekle.</string>
-    <string name="bg_desc">TwinnDroid ekranlarının arkasında oynayan animasyon. TwinnDroid ekranda değilken duraklar.</string>
+    <string name="switch_icon_desc">Yeni simge Mikage\'den çıktığında uygulanır. Ana ekrandaki Mikage kısayolu kaybolabilir; uygulama çekmecesinden tekrar ekle.</string>
+    <string name="bg_desc">Mikage ekranlarının arkasında oynayan animasyon. Mikage ekranda değilken duraklar.</string>
     <string name="inspired_morphe">Morphe Patcher\'dan esinlenildi.</string>
     <string name="preview_bg">Arka planı önizle</string>
     <string name="parallax_desc">Telefonu eğdiğinde arka plan hafifçe kayar</string>
@@ -291,7 +291,7 @@
     <string name="tab_sandbox">Korumalı alan</string>
     <string name="sandbox_title">Korumalı alan</string>
     <string name="sandbox_subtitle">Telefonunda Android\'in kendisinin ayırdığı ayrı bir alan.</string>
-    <string name="sandbox_admin_desc">TwinnDroid\'in korumalı alanın iş profilini oluşturup yönetmesini sağlar. Telefonunun geri kalanı üzerinde denetimi yoktur.</string>
+    <string name="sandbox_admin_desc">Mikage\'in korumalı alanın iş profilini oluşturup yönetmesini sağlar. Telefonunun geri kalanı üzerinde denetimi yoktur.</string>
     <string name="sandbox_setup_title">Korumalı alanını oluştur</string>
     <string name="sandbox_setup_desc">Korumalı alandaki uygulamaların kendi depolama alanı, hesapları ve kişileri olur; telefonunun geri kalanını göremezler. Klonlanamayanlar dahil her uygulamayı değiştirmeden ekleyebilir, buna izin veren uygulamaların istediğin kadar klonunu koyabilirsin. Android seni kısa bir kurulumdan geçirecek.</string>
     <string name="sandbox_setup_button">Korumalı alan oluştur</string>
@@ -344,7 +344,7 @@
     <string name="perm_nearby">Yakındaki cihazlar</string>
     <string name="perm_sensors">Vücut ve etkinlik sensörleri</string>
     <string name="sandbox_auto_freeze">Otomatik dondurma</string>
-    <string name="sandbox_auto_freeze_desc">Ekran kilitlenince bu uygulamayı dondurur. TwinnDroid\'den veya bir kısayoldan açmak onu tekrar uyandırır.</string>
+    <string name="sandbox_auto_freeze_desc">Ekran kilitlenince bu uygulamayı dondurur. Mikage\'den veya bir kısayoldan açmak onu tekrar uyandırır.</string>
     <string name="sandbox_auto_freeze_running">Telefonu kilitlediğinde korumalı alan uygulamalarını dondurmak için bekliyor</string>
     <string name="sandbox_skip_playing">Ses çalarken atla</string>
     <string name="sandbox_skip_playing_desc">Bir şey çalarken kilitli telefonda uygulamaları uyanık tutar.</string>
@@ -353,7 +353,7 @@
     <string name="sandbox_shortcut">Kısayol ekle</string>
     <string name="sandbox_send_files">Dosya gönder</string>
     <string name="sandbox_bring_files">Dosya çıkar</string>
-    <string name="sandbox_files_saved">Korumalı alanda Download/TwinnDroid klasörüne kaydedildi.</string>
+    <string name="sandbox_files_saved">Korumalı alanda Download/Mikage klasörüne kaydedildi.</string>
     <string name="sandbox_payment">NFC ödeme yer tutucusu</string>
     <string name="sandbox_payment_desc">Korumalı alandaki ödeme uygulamaları NFC kullanabilsin diye temassız ödeme ayarını görünür yapar.</string>
     <string name="chip_in_sandbox">Korumalı alanda</string>
@@ -362,7 +362,7 @@
     <string name="cell_normal">Normal klon</string>
     <string name="cell_outside">Diğer uygulamalarının yanına yüklü</string>
     <string name="cell_in_sandbox">Korumalı alana yükle</string>
-    <string name="cell_in_sandbox_desc">TwinnDroid\'in iş profilinde, telefonunun geri kalanından ayrı çalışır.</string>
+    <string name="cell_in_sandbox_desc">Mikage\'in iş profilinde, telefonunun geri kalanından ayrı çalışır.</string>
     <string name="cell_sandbox_missing">Önce Korumalı alan sekmesinden alanı oluştur.</string>
     <string name="cell_harden">Bu klonu güçlendir</string>
     <string name="cell_harden_desc">Bu kopyayı diğer klonların dahil başka uygulamalardan ayırır. Bunu Android uygular, yani uygulama aşamaz.</string>
@@ -385,7 +385,7 @@
     <string name="cell_reinstall_warning">İmzalama anahtarını değiştirmek veya bir klonu korumalı alana sokup çıkarmak yeniden yükleme gerektirir. Önce eski kopyayı kaldır; verileri taşınmaz.</string>
     <string name="tamper_try_sandbox">Bunun yerine Korumalı alan sekmesini dene: orijinal uygulamayı değiştirmeden ikinci kopya olarak çalıştırır.</string>
     <string name="sandbox_no_answer">Korumalı alan yanıt vermedi. İş uygulamalarının açık olduğundan emin olup tekrar dene.</string>
-    <string name="sandbox_files_out">Telefonunda Download/TwinnDroid klasörüne kaydedildi.</string>
+    <string name="sandbox_files_out">Telefonunda Download/Mikage klasörüne kaydedildi.</string>
     <string name="sandbox_install_blocked">Korumalı alanın uygulama yükleme iznine ihtiyacı var. Onun için \"Bu kaynaktan izin ver\"i açıp tekrar dene.</string>
     <string name="tamper_add_to_sandbox">Orijinali korumalı alana ekle</string>
     <string name="cell_tamper_note">Güçlendirmek bu uygulamayı düzeltmez. Değiştirilmiş her kopyayı reddeder ve klon her zaman değiştirilmiş bir kopyadır. Geri dön ve Orijinali korumalı alana ekle\'ye dokun.</string>
@@ -414,8 +414,8 @@
     <string name="sandbox_add_title">Korumalı alana ekle</string>
     <string name="sandbox_add_app_desc">Zaten sende olan bir uygulamanın değiştirilmemiş kopyası</string>
     <string name="sandbox_add_apk_desc">.apk, .apks, .xapk veya .apkm dosyası</string>
-    <string name="sandbox_send_files_desc">Dosyaları korumalı alandaki Download/TwinnDroid klasörüne kopyalar</string>
-    <string name="sandbox_bring_files_desc">Dosyaları korumalı alandan senin Download/TwinnDroid klasörüne kopyalar</string>
+    <string name="sandbox_send_files_desc">Dosyaları korumalı alandaki Download/Mikage klasörüne kopyalar</string>
+    <string name="sandbox_bring_files_desc">Dosyaları korumalı alandan senin Download/Mikage klasörüne kopyalar</string>
     <string name="spaces_new">Yeni alan</string>
     <string name="spaces_default_name">Alan %1$d</string>
     <string name="spaces_create">Oluştur</string>
@@ -431,20 +431,20 @@
     <string name="spaces_full">Bu telefon daha fazla alana izin vermiyor.</string>
     <string name="spaces_failed">Olmadı: %1$s</string>
     <string name="spaces_add_hint">Uygulamanın değiştirilmemiş bir kopyasını bu alana ekler. Temiz verilerle başlar.</string>
-    <string name="lab_title">TwinnDroid Lab (deneysel)</string>
+    <string name="lab_title">Mikage Lab (deneysel)</string>
     <string name="lab_desc">Uygulamaları kendi içinde çalıştıran ayrı bir uygulama, sayı sınırı yok. Ama onları birbirinden ayırmaz: Lab içindeki uygulamalar birbirinin verilerini okuyabilir, bu yüzden hassas bir şey koyma. Gerçek ayrım için korumalı alanı ya da alanları kullan.</string>
     <string name="lab_open">Lab\'ı aç</string>
     <string name="lab_get">Lab\'ı indir</string>
-    <string name="update_in_app">Güncellemeleri TwinnDroid içinde indir ve kur</string>
+    <string name="update_in_app">Güncellemeleri Mikage içinde indir ve kur</string>
     <string name="update_in_app_desc">Tarayıcıya gerek kalmaz. İndirme önce resmî imza anahtarıyla kontrol edilir.</string>
     <string name="update_downloading">Güncelleme indiriliyor…</string>
     <string name="update_checking">İndirme kontrol ediliyor…</string>
     <string name="update_installing">Android\'e devrediliyor…</string>
     <string name="update_open_page">Sürüm sayfasını aç</string>
     <string name="update_err_download">İndirme tamamlanmadı.</string>
-    <string name="update_err_signer">İndirme resmî TwinnDroid anahtarıyla imzalanmamış, bu yüzden kurulmadı.</string>
+    <string name="update_err_signer">İndirme resmî Mikage anahtarıyla imzalanmamış, bu yüzden kurulmadı.</string>
     <string name="update_err_older">İndirilen dosya sahip olduğun sürümden daha yeni değil.</string>
-    <string name="update_err_unreadable">İndirilen dosya bir TwinnDroid güncellemesi olarak okunamadı.</string>
+    <string name="update_err_unreadable">İndirilen dosya bir Mikage güncellemesi olarak okunamadı.</string>
     <string name="update_err_install">Android güncellemeyi kuramadı.</string>
     <string name="spaces_pause">Yeniden başlatmaya kadar duraklat</string>
     <string name="spaces_resume">Alanı sürdür</string>
@@ -460,7 +460,7 @@
         <item quantity="one">%1$d alan yeniden oluşturulsun mu?</item>
         <item quantity="other">%1$d alan yeniden oluşturulsun mu?</item>
     </plurals>
-    <string name="spaces_restore_desc">Bu yedek alanlar içeriyordu. TwinnDroid onları yeniden oluşturup bu telefonda kurulu uygulamaları ekleyebilir. Verileri ve oturumları yedekte yok, bu yüzden sıfırdan başlarlar. Shizuku gerekir.</string>
+    <string name="spaces_restore_desc">Bu yedek alanlar içeriyordu. Mikage onları yeniden oluşturup bu telefonda kurulu uygulamaları ekleyebilir. Verileri ve oturumları yedekte yok, bu yüzden sıfırdan başlarlar. Shizuku gerekir.</string>
     <string name="spaces_restore_skipped">Burada kurulu olmadıkları için atlandı: %1$s</string>
     <plurals name="spaces_restored">
         <item quantity="one">%1$d alan yeniden oluşturuldu.</item>
@@ -472,9 +472,9 @@
     <string name="help_feedback_desc">Bir hata mı buldun, bir fikrin mi var, ya da çalışmayan bir uygulama mı? GitHub\'da bana söyle.</string>
     <string name="report_title">Sorun bildir</string>
     <string name="report_bug">Hata bildirimi</string>
-    <string name="report_bug_desc">TwinnDroid\'de bir şey düzgün çalışmıyor.</string>
+    <string name="report_bug_desc">Mikage\'de bir şey düzgün çalışmıyor.</string>
     <string name="report_suggestion">Öneri</string>
-    <string name="report_suggestion_desc">TwinnDroid\'i daha iyi yapacak bir fikir.</string>
+    <string name="report_suggestion_desc">Mikage\'i daha iyi yapacak bir fikir.</string>
     <string name="report_app">Uygulama klonlanmıyor veya çalışmıyor</string>
     <string name="report_app_desc">Belirli bir uygulama klon olarak, korumalı alanda veya bir alanda başarısız oluyor.</string>
     <string name="report_send">Gönder</string>
@@ -497,7 +497,7 @@
     <string name="report_field_tamper">Kurcalama taraması sonucu</string>
     <string name="report_field_problem">Ne ters gidiyor?</string>
     <string name="report_field_tried">Nerede denedin?</string>
-    <string name="report_field_version">TwinnDroid sürümü</string>
+    <string name="report_field_version">Mikage sürümü</string>
     <string name="report_field_official">Bu resmî sürüm mü?</string>
     <string name="report_field_android">Android sürümü</string>
     <string name="report_field_phone">Telefon modeli</string>
@@ -532,13 +532,13 @@
     <string name="start_try_space">Bir alanda dene</string>
     <string name="start_try_sandbox">Korumalı alanı kullan</string>
     <string name="test_launch">Test başlatma</string>
-    <string name="lab_getting">TwinnDroid Lab alınıyor</string>
-    <string name="lab_downloading">TwinnDroid Lab indiriliyor…</string>
+    <string name="lab_getting">Mikage Lab alınıyor</string>
+    <string name="lab_downloading">Mikage Lab indiriliyor…</string>
     <string name="lab_err_install">Android Lab\'ı kuramadı.</string>
     <string name="lab_looking">En son Lab aranıyor…</string>
     <string name="lab_not_attached">Lab henüz en son sürüme eklenmemiş.</string>
     <string name="lab_err_signer">İndirilen dosya Lab\'ın anahtarıyla imzalanmamış, bu yüzden kurulmadı.</string>
-    <string name="lab_err_unreadable">İndirilen dosya TwinnDroid Lab olarak okunamadı.</string>
+    <string name="lab_err_unreadable">İndirilen dosya Mikage Lab olarak okunamadı.</string>
     <string name="lab_play_protect">Play Protect büyük ihtimalle Lab\'i güvenli olmayan bir uygulama olarak gösterecek, çünkü Android\'in eski bir sürümü için yapıldı. Lab\'in başka uygulamaları kendi içinde çalıştırabilmesi için bu gerekli. Yüklemek için Diğer ayrıntılar\'a, ardından Yine de yükle\'ye dokun.</string>
     <string name="hints_got_it">Anladım</string>
     <string name="hints_skip">İpuçlarını atla</string>
@@ -557,7 +557,7 @@
     <string name="hint_new_pick_more">Bu telefonda kurulu bir uygulamayı klonlayabilir ya da üstteki düğmeyle bir APK dosyasından başlayabilirsin. Sonra, derlenmeden önce adı ve simgeyi değiştirebilirsin.</string>
     <string name="hint_editor_tamper_title">Klon algılama</string>
     <string name="hint_editor_tamper_body">Bu uygulama klon olduğunu fark edip çalışmayı reddedebilir.</string>
-    <string name="hint_editor_tamper_more">Bankacılık uygulamaları ve bazı oyunlar değiştirilip değiştirilmediklerini kontrol eder. Klon olarak çalışmazsa orijinalini bunun yerine Korumalı alana veya bir alana ekle ya da TwinnDroid Lab\'da dene.</string>
+    <string name="hint_editor_tamper_more">Bankacılık uygulamaları ve bazı oyunlar değiştirilip değiştirilmediklerini kontrol eder. Klon olarak çalışmazsa orijinalini bunun yerine Korumalı alana veya bir alana ekle ya da Mikage Lab\'da dene.</string>
     <string name="hint_editor_build_title">Klonu derle</string>
     <string name="hint_editor_build_body">Bu, klonunu derler ve kurar.</string>
     <string name="hint_editor_build_more">Uygulama yeni bir paket adı ve imza alır, bu yüzden orijinale dokunmaz. İstediğin zaman geri gelip bir şeyleri değiştirebilir, sonra yeniden derleyebilirsin.</string>
@@ -600,7 +600,7 @@
     <string name="whats_new_full">Tam değişiklik günlüğü</string>
     <string-array name="whats_new_latest">
         <item>Daha hafif alanlar: Yeni alanlar artık YouTube, Kamera ve Galeri gibi her yerleşik uygulamanın bir kopyasıyla gelmiyor. Eski alanlar için alanın menüsündeki Fazla uygulamaları kaldır\'ı kullan.</item>
-        <item>Güncelleme bildirimi: TwinnDroid güncellemeleri kendisi indirecek şekilde ayarlı değilse, yeni sürüm çıktığında bir bildirim gönderir.</item>
+        <item>Güncelleme bildirimi: Mikage güncellemeleri kendisi indirecek şekilde ayarlı değilse, yeni sürüm çıktığında bir bildirim gönderir.</item>
         <item>Uygulama ekle listesi: Sandbox\'ta artık yalnızca bir kısmından değil, her yerinden kayıyor.</item>
         <item>Klon güncelleme bildirimleri artık senin dilinde.</item>
     </string-array>
@@ -609,10 +609,10 @@
         <item>Alan uygulamalarına kısayollar: uygulamanın menüsünden ekle ya da başlatıcında Korumalı alan uygulaması altından bul.</item>
         <item>Alanlar için daha fazlası: orijinal uygulamayı düzenleyiciden bir alana kur ve bir alanı yeniden başlatmaya kadar duraklat.</item>
         <item>Sorun bildir: Ayarlar → Yardım ve geri bildirim, uygulaman, sürümün ve telefonunla önceden doldurulmuş bir GitHub formu açar. GitHub\'da sen göndermeden hiçbir şey gönderilmez.</item>
-        <item>Uygulama içi güncellemeler: varsayılan olarak kapalı. Ayarlar → Güncellemeler bölümünden aç; TwinnDroid resmi güncellemeyi indirir, benim anahtarımla imzalandığını kontrol eder, sonra Android sana sorar.</item>
+        <item>Uygulama içi güncellemeler: varsayılan olarak kapalı. Ayarlar → Güncellemeler bölümünden aç; Mikage resmi güncellemeyi indirir, benim anahtarımla imzalandığını kontrol eder, sonra Android sana sorar.</item>
         <item>Lab\'ı uygulamada indir: uygulama içi güncellemelerle aynı anahtarı kullanır ve Android\'in yükleyicisi açılmadan önce Lab\'ın kendi anahtarını kontrol eder.</item>
         <item>Neden başlamıyor? Bir klonun menüsünde ve derlemeden sonra Test başlatma ekranında. Klonu birkaç saniye çalıştırır ve neden kapandığını sade sözlerle söyler.</item>
-        <item>TwinnDroid Lab: deneysel bir yardımcı uygulama ve ayrı bir indirme; Lab\'da aç bağlantısı var.</item>
+        <item>Mikage Lab: deneysel bir yardımcı uygulama ve ayrı bir indirme; Lab\'da aç bağlantısı var.</item>
         <item>İlk seferlik ipuçları: yeni kurulumda ekran başına bir kez görünür. İstediğin zaman atla, Ayarlar → Yardım ve geri bildirim → İpuçlarını tekrar göster ile geri getir.</item>
         <item>Açılış animasyonu: tema renklerinde kısa bir giriş. Görünüm\'de veya ana Ayarlar ekranında Kapalı, Hızlı veya Varsayılan seç.</item>
         <item>Yenilikler: bu liste, tam burada Ayarlar\'da.</item>

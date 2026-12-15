@@ -7,18 +7,18 @@
 -dontwarn javax.naming.**
 
 # Shizuku user service is instantiated by class name in another process.
--keep class com.twinndroid.install.ShellService { *; }
--keep class com.twinndroid.install.IShellService** { *; }
+-keep class dev.alge.mikage.install.ShellService { *; }
+-keep class dev.alge.mikage.install.IShellService** { *; }
 -keep class rikka.shizuku.** { *; }
 
 # kotlinx.serialization
 -keepattributes *Annotation*, InnerClasses
--keepclassmembers @kotlinx.serialization.Serializable class com.twinndroid.** {
+-keepclassmembers @kotlinx.serialization.Serializable class dev.alge.mikage.** {
     *** Companion;
     *** serializer(...);
     <fields>;
 }
--keep,includedescriptorclasses class com.twinndroid.**$$serializer { *; }
+-keep,includedescriptorclasses class dev.alge.mikage.**$$serializer { *; }
 
 # Launcher aliases reference MainActivity by name.
--keep class com.twinndroid.MainActivity
+-keep class dev.alge.mikage.MainActivity

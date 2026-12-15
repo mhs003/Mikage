@@ -2,8 +2,8 @@
 <!-- Cantonese (Hong Kong) translation. -->
 <resources>
     <string name="channel_updates">分身更新</string>
-    <string name="channel_app_updates">TwinnDroid 更新</string>
-    <string name="update_notice_title">TwinnDroid %1$s 出咗</string>
+    <string name="channel_app_updates">Mikage 更新</string>
+    <string name="update_notice_title">Mikage %1$s 出咗</string>
     <string name="update_notice_text">㩒一下睇有咩新嘢同更新。</string>
     <string name="clone_update_one">有分身 更新</string>
     <string name="clone_update_many">可用嘅分身 更新：%1$d 個</string>
@@ -33,41 +33,41 @@
     <string name="tap_to_return">撳任何地方返回</string>
     <string name="credit_made_by">作者</string>
     <string name="update_title">有新版本</string>
-    <string name="update_versions">TwinnDroid %1$s 出咗喇。你而家用緊 %2$s。</string>
+    <string name="update_versions">Mikage %1$s 出咗喇。你而家用緊 %2$s。</string>
     <string name="update_now">即刻更新</string>
     <string name="update_dismiss">唔使住</string>
     <string name="update_none">你已經係最新版本。</string>
     <string name="settings">設定</string>
     <string name="language">語言</string>
-    <string name="language_desc">揀 TwinnDroid 用邊種語言。唔會影響啲分身。</string>
+    <string name="language_desc">揀 Mikage 用邊種語言。唔會影響啲分身。</string>
     <string name="language_system">跟系統</string>
     <string name="language_hint">有啲翻譯可能唔係好準。歡迎喺 GitHub 幫手改。</string>
     <string name="appearance">外觀</string>
-    <string name="appearance_desc">主題、自訂顏色、字體大小同 TwinnDroid 嘅 App 圖示。</string>
+    <string name="appearance_desc">主題、自訂顏色、字體大小同 Mikage 嘅 App 圖示。</string>
     <string name="appearance_open">開外觀設定</string>
     <string name="shizuku_title">Shizuku（可選）</string>
     <string name="shizuku_ready">✓ 搞掂 — 安裝分身唔使再撳確認。</string>
-    <string name="shizuku_unauthorized">Shizuku 開咗，但係 TwinnDroid 仲未攞到授權。</string>
+    <string name="shizuku_unauthorized">Shizuku 開咗，但係 Mikage 仲未攞到授權。</string>
     <string name="shizuku_not_running">未開。裝 Shizuku 再用無線偵錯啟動（唔使 root），就可以唔使確認咁安裝，仲會喺背景自動更新。</string>
-    <string name="shizuku_authorize">授權 TwinnDroid</string>
+    <string name="shizuku_authorize">授權 Mikage</string>
     <string name="shizuku_get">下載 Shizuku</string>
     <string name="shizuku_use">用 Shizuku 安裝</string>
     <string name="shizuku_use_desc">用唔到嘅時候會轉用 Android 安裝程式。</string>
     <string name="updates">更新</string>
-    <string name="updates_desc">TwinnDroid 每隔幾個鐘會睇吓分身嘅原裝 App 有冇更新，有就話你知。重新整過啲資料同登入都唔會唔見，因為用嘅係同一條匙簽名。</string>
+    <string name="updates_desc">Mikage 每隔幾個鐘會睇吓分身嘅原裝 App 有冇更新，有就話你知。重新整過啲資料同登入都唔會唔見，因為用嘅係同一條匙簽名。</string>
     <string name="auto_update">喺背景自動更新</string>
     <string name="auto_update_desc">靜靜雞重新整同安裝。要用 Shizuku。</string>
-    <string name="check_app_updates">檢查 TwinnDroid 更新</string>
+    <string name="check_app_updates">檢查 Mikage 更新</string>
     <string name="check_app_updates_desc">開 App 嗰陣問 GitHub 有冇新版本。</string>
     <string name="check_now">即刻檢查</string>
     <string name="signing_key">簽名金鑰</string>
-    <string name="signing_key_desc">所有分身都係用呢條金鑰簽名。記得備份 — 重新裝 TwinnDroid 之後，要用返同一條金鑰先可以更新現有嘅分身。</string>
+    <string name="signing_key_desc">所有分身都係用呢條金鑰簽名。記得備份 — 重新裝 Mikage 之後，要用返同一條金鑰先可以更新現有嘅分身。</string>
     <string name="export">匯出</string>
     <string name="import_">匯入</string>
     <string name="export_failed">匯出失敗：%1$s</string>
-    <string name="key_invalid">唔係有效嘅 TwinnDroid 金鑰：%1$s</string>
+    <string name="key_invalid">唔係有效嘅 Mikage 金鑰：%1$s</string>
     <string name="backup_title">備份同還原</string>
-    <string name="backup_desc">將你嘅分身清單、簽名金鑰、匯入咗嘅 APK、圖示同設定存做一個檔案。重新裝 TwinnDroid 或者換新手機之後還原，啲分身就可以繼續更新。</string>
+    <string name="backup_desc">將你嘅分身清單、簽名金鑰、匯入咗嘅 APK、圖示同設定存做一個檔案。重新裝 Mikage 或者換新手機之後還原，啲分身就可以繼續更新。</string>
     <string name="back_up">備份</string>
     <string name="restore">還原</string>
     <string name="backup_saved">備份已儲存。</string>
@@ -75,18 +75,18 @@
     <string name="backup_restored">還原咗喇，你啲分身返嚟喇。</string>
     <string name="restore_failed">還原失敗：%1$s</string>
     <string name="about">關於</string>
-    <string name="about_desc">分身係獨立安裝嘅真 App：TwinnDroid 會改咗 APK 入面嘅套件名稱、Provider 授權同自訂權限，套用你改嘅名、圖示同權限，再重新簽名。冇嘢喺 TwinnDroid 入面行，亦唔使 root。</string>
+    <string name="about_desc">分身係獨立安裝嘅真 App：Mikage 會改咗 APK 入面嘅套件名稱、Provider 授權同自訂權限，套用你改嘅名、圖示同權限，再重新簽名。冇嘢喺 Mikage 入面行，亦唔使 root。</string>
     <string name="official_build">官方版本</string>
     <string name="unofficial_build">非官方版本</string>
     <string name="unofficial_build_desc">呢個版本唔係用官方金鑰簽名，即係唔係由 GitHub 官方發佈嚟。可能俾人改過。</string>
     <string name="access_all_files">存取所有檔案</string>
     <string name="access_install_apps">安裝不明 App</string>
     <string name="access_overlay">喺其他 App 上面顯示</string>
-    <string name="install_perm_title">TwinnDroid 要權限先裝到 App</string>
+    <string name="install_perm_title">Mikage 要權限先裝到 App</string>
     <string name="install_perm_desc">允許一次就得，或者喺設定度設定 Shizuku，咁就唔使確認。</string>
     <string name="remove_clone_title">移除 %1$s？</string>
-    <string name="remove_clone_installed">咁只會喺 TwinnDroid 度移除。已經裝咗嘅分身仲會留喺部機；想刪埋就要另外解除安裝。</string>
-    <string name="remove_clone_desc">咁會喺 TwinnDroid 度移除呢個分身嘅設定。</string>
+    <string name="remove_clone_installed">咁只會喺 Mikage 度移除。已經裝咗嘅分身仲會留喺部機；想刪埋就要另外解除安裝。</string>
+    <string name="remove_clone_desc">咁會喺 Mikage 度移除呢個分身嘅設定。</string>
     <string name="empty_title">仲未有分身</string>
     <string name="empty_desc">幫個 App 整多個副本，有自己嘅登入、名同圖示。</string>
     <string name="empty_button">整第一個分身</string>
@@ -112,7 +112,7 @@
     <string name="allowed">已允許</string>
     <string name="not_allowed">未允許</string>
     <string name="open_settings">開設定</string>
-    <string name="access_sheet_tip">貼士：喺設定授權咗 Shizuku 嘅話，TwinnDroid 撳一下就授予到。</string>
+    <string name="access_sheet_tip">貼士：喺設定授權咗 Shizuku 嘅話，Mikage 撳一下就授予到。</string>
     <string name="err_package_invalid">套件名稱無效</string>
     <string name="err_package_same">一定要同原裝套件唔同</string>
     <string name="err_package_used">已經有另一個分身用緊呢個套件</string>
@@ -147,7 +147,7 @@
     <string name="advanced">進階</string>
     <string name="debuggable">可偵錯</string>
     <string name="debuggable_desc">俾你用 adb / Android Studio 檢查個分身。</string>
-    <string name="resign_note">分身會用 TwinnDroid 嘅金鑰重新簽名。會檢查自己簽名或者用 Play Integrity 嘅 App（大部分銀行 App、部分遊戲、綁定原裝 App 嘅 Google 登入）可能唔俾你登入。</string>
+    <string name="resign_note">分身會用 Mikage 嘅金鑰重新簽名。會檢查自己簽名或者用 Play Integrity 嘅 App（大部分銀行 App、部分遊戲、綁定原裝 App 嘅 Google 登入）可能唔俾你登入。</string>
     <string name="style">款式</string>
     <string name="badge_colour">角標顏色</string>
     <string name="badge_text">角標文字（最多 2 個字）</string>
@@ -179,7 +179,7 @@
     <string name="fmt_merged">合併</string>
     <string name="fmt_apk_desc">單一個可以安裝嘅檔案。只啱冇分割 APK 嘅 App。</string>
     <string name="fmt_merged_desc">將分割檔合併做一個可以安裝嘅 APK。會重新簽名，所以唔可以更新原裝 App。</string>
-    <string name="fmt_apks_desc">原裝分割檔組合。用 SAI 或者 TwinnDroid 安裝。</string>
+    <string name="fmt_apks_desc">原裝分割檔組合。用 SAI 或者 Mikage 安裝。</string>
     <string name="fmt_xapk_desc">APKPure 款式嘅套件，有 App 資料同圖示。</string>
     <string name="fmt_apkm_desc">APKMirror 款式嘅套件（冇加密）。</string>
     <string name="fmt_apk_split_warning">呢個 App 用分割 APK，單一個 .apk 裝唔到。改揀合併 APK 啦。</string>
@@ -202,7 +202,7 @@
     <string name="material_you_desc">用你桌布嘅顏色</string>
     <string name="presets">預設主題</string>
     <string name="match_icon">圖示跟主題</string>
-    <string name="match_icon_desc">轉主題嗰陣連 TwinnDroid 嘅圖示都一齊轉</string>
+    <string name="match_icon_desc">轉主題嗰陣連 Mikage 嘅圖示都一齊轉</string>
     <string name="bg_effects">背景同效果</string>
     <string name="bg_animation">背景動畫</string>
     <string name="home_header">主頁標題列</string>
@@ -221,16 +221,16 @@
     <string name="text_size">字體大小</string>
     <string name="text_size_hint">系統字體大小嘅 %1$d%%</string>
     <string name="app_icon">App 圖示</string>
-    <string name="app_icon_desc">揀 App 抽屜度顯示嘅 TwinnDroid 圖示。</string>
+    <string name="app_icon_desc">揀 App 抽屜度顯示嘅 Mikage 圖示。</string>
     <string name="own_image">用自己張圖</string>
-    <string name="own_image_desc">Android 唔俾 App 將真正嘅圖示換做隨便一張圖，所以 TwinnDroid 會喺主畫面加個捷徑，用你張圖同個名。</string>
+    <string name="own_image_desc">Android 唔俾 App 將真正嘅圖示換做隨便一張圖，所以 Mikage 會喺主畫面加個捷徑，用你張圖同個名。</string>
     <string name="choose_image_short">揀圖</string>
     <string name="change_image">換圖</string>
     <string name="shortcut_unsupported">你個桌面程式唔支援加捷徑。</string>
     <string name="add_home">加去主畫面</string>
     <string name="switch_icon_title">轉做 %1$s 圖示？</string>
-    <string name="switch_icon_desc">離開 TwinnDroid 之後新圖示先會生效。主畫面嘅 TwinnDroid 捷徑可能會唔見咗；喺 App 抽屜再加過就得。</string>
-    <string name="bg_desc">喺 TwinnDroid 畫面後面播嘅動畫。TwinnDroid 唔喺畫面嗰陣會暫停。</string>
+    <string name="switch_icon_desc">離開 Mikage 之後新圖示先會生效。主畫面嘅 Mikage 捷徑可能會唔見咗；喺 App 抽屜再加過就得。</string>
+    <string name="bg_desc">喺 Mikage 畫面後面播嘅動畫。Mikage 唔喺畫面嗰陣會暫停。</string>
     <string name="inspired_morphe">靈感嚟自 Morphe Patcher。</string>
     <string name="preview_bg">睇吓背景</string>
     <string name="parallax_desc">斜部手機嗰陣背景會輕輕郁</string>
@@ -289,7 +289,7 @@
     <string name="tab_sandbox">沙盒</string>
     <string name="sandbox_title">沙盒</string>
     <string name="sandbox_subtitle">手機入面一個獨立空間，由 Android 本身隔開。</string>
-    <string name="sandbox_admin_desc">俾 TwinnDroid 建立同管理沙盒工作資料。佢控制唔到手機其他部分。</string>
+    <string name="sandbox_admin_desc">俾 Mikage 建立同管理沙盒工作資料。佢控制唔到手機其他部分。</string>
     <string name="sandbox_setup_title">建立你嘅沙盒</string>
     <string name="sandbox_setup_desc">沙盒入面嘅 App 有自己嘅儲存空間、帳戶同聯絡人，亦睇唔到手機其他部分。你可以原封不動咁加任何 App，連整唔到分身嘅都得，容許分身嘅 App，分身想加幾多個都得。Android 會帶你做一個簡短設定。</string>
     <string name="sandbox_setup_button">建立沙盒</string>
@@ -342,7 +342,7 @@
     <string name="perm_nearby">附近裝置</string>
     <string name="perm_sensors">身體同活動感應器</string>
     <string name="sandbox_auto_freeze">自動凍結</string>
-    <string name="sandbox_auto_freeze_desc">螢幕鎖咗就凍結呢個 App。喺 TwinnDroid 或者捷徑開返就會喚醒。</string>
+    <string name="sandbox_auto_freeze_desc">螢幕鎖咗就凍結呢個 App。喺 Mikage 或者捷徑開返就會喚醒。</string>
     <string name="sandbox_auto_freeze_running">等緊你鎖機，然後凍結沙盒 App</string>
     <string name="sandbox_skip_playing">播緊音訊時跳過</string>
     <string name="sandbox_skip_playing_desc">鎖咗機但係仲播緊嘢嗰陣，唔會凍結 App。</string>
@@ -351,7 +351,7 @@
     <string name="sandbox_shortcut">加捷徑</string>
     <string name="sandbox_send_files">傳檔案入去</string>
     <string name="sandbox_bring_files">攞檔案出嚟</string>
-    <string name="sandbox_files_saved">已儲存到沙盒入面嘅 Download/TwinnDroid。</string>
+    <string name="sandbox_files_saved">已儲存到沙盒入面嘅 Download/Mikage。</string>
     <string name="sandbox_payment">NFC 付款佔位服務</string>
     <string name="sandbox_payment_desc">令感應式付款設定出現，咁沙盒入面嘅付款 App 就用到 NFC。</string>
     <string name="chip_in_sandbox">喺沙盒入面</string>
@@ -360,7 +360,7 @@
     <string name="cell_normal">普通分身</string>
     <string name="cell_outside">同其他 App 裝埋一齊</string>
     <string name="cell_in_sandbox">裝入沙盒</string>
-    <string name="cell_in_sandbox_desc">喺 TwinnDroid 嘅工作資料入面行，同手機其他部分分開。</string>
+    <string name="cell_in_sandbox_desc">喺 Mikage 嘅工作資料入面行，同手機其他部分分開。</string>
     <string name="cell_sandbox_missing">請先喺「沙盒」分頁建立沙盒。</string>
     <string name="cell_harden">加固呢個分身</string>
     <string name="cell_harden_desc">將呢個副本同其他 App 隔開，包括你其他分身。呢個由 Android 強制執行，App 繞唔過。</string>
@@ -383,7 +383,7 @@
     <string name="cell_reinstall_warning">改簽名金鑰，或者將分身搬入或者搬出沙盒，都要重新安裝。請先解除安裝舊副本；佢嘅資料帶唔到過去。</string>
     <string name="tamper_try_sandbox">試吓「沙盒」分頁：佢會原封不動咁行原裝 App，做第二個副本。</string>
     <string name="sandbox_no_answer">沙盒冇回應。確認工作 App 開咗，再試多次。</string>
-    <string name="sandbox_files_out">已儲存到手機嘅 Download/TwinnDroid。</string>
+    <string name="sandbox_files_out">已儲存到手機嘅 Download/Mikage。</string>
     <string name="sandbox_install_blocked">沙盒要權限先裝到 App。幫佢開「允許此來源」，再試多次。</string>
     <string name="tamper_add_to_sandbox">將原裝 App 加入沙盒</string>
     <string name="cell_tamper_note">加固解決唔到呢個問題。呢個 App 會拒絕任何改過嘅副本，而分身一定係改過嘅。返去撳「將原裝 App 加入沙盒」啦。</string>
@@ -412,8 +412,8 @@
     <string name="sandbox_add_title">加入沙盒</string>
     <string name="sandbox_add_app_desc">你本身已經有嘅應用程式，冇改過嘅副本</string>
     <string name="sandbox_add_apk_desc">.apk、.apks、.xapk 或 .apkm 檔案</string>
-    <string name="sandbox_send_files_desc">將檔案複製去沙盒入面嘅 Download/TwinnDroid</string>
-    <string name="sandbox_bring_files_desc">將檔案由沙盒複製去你嘅 Download/TwinnDroid</string>
+    <string name="sandbox_send_files_desc">將檔案複製去沙盒入面嘅 Download/Mikage</string>
+    <string name="sandbox_bring_files_desc">將檔案由沙盒複製去你嘅 Download/Mikage</string>
     <string name="spaces_new">新空間</string>
     <string name="spaces_default_name">空間 %1$d</string>
     <string name="spaces_create">建立</string>
@@ -429,20 +429,20 @@
     <string name="spaces_full">呢部手機唔可以再開更多空間。</string>
     <string name="spaces_failed">唔成功：%1$s</string>
     <string name="spaces_add_hint">將應用程式未改過嘅副本加入呢個空間。佢會用全新資料開始。</string>
-    <string name="lab_title">TwinnDroid Lab（實驗性）</string>
+    <string name="lab_title">Mikage Lab（實驗性）</string>
     <string name="lab_desc">一個獨立嘅應用程式，喺自己入面行其他應用程式，數量冇上限。不過佢唔會將應用程式分開：Lab 入面嘅應用程式可以睇到彼此嘅資料，所以唔好放任何敏感嘢入去。想真正分開就用沙盒或者空間。</string>
     <string name="lab_open">開 Lab</string>
     <string name="lab_get">下載 Lab</string>
-    <string name="update_in_app">喺 TwinnDroid 入面下載同安裝更新</string>
+    <string name="update_in_app">喺 Mikage 入面下載同安裝更新</string>
     <string name="update_in_app_desc">唔使經瀏覽器。下載嘅檔案會先用官方簽署金鑰檢查。</string>
     <string name="update_downloading">正在下載更新…</string>
     <string name="update_checking">正在檢查下載嘅檔案…</string>
     <string name="update_installing">正在交畀 Android…</string>
     <string name="update_open_page">開啟發佈頁面</string>
     <string name="update_err_download">下載未完成。</string>
-    <string name="update_err_signer">下載嘅檔案唔係用 TwinnDroid 官方金鑰簽署，所以冇安裝。</string>
+    <string name="update_err_signer">下載嘅檔案唔係用 Mikage 官方金鑰簽署，所以冇安裝。</string>
     <string name="update_err_older">下載嘅版本唔比你而家嘅版本新。</string>
-    <string name="update_err_unreadable">讀唔到呢個下載檔案係 TwinnDroid 更新。</string>
+    <string name="update_err_unreadable">讀唔到呢個下載檔案係 Mikage 更新。</string>
     <string name="update_err_install">Android 裝唔到呢個更新。</string>
     <string name="spaces_pause">暫停直至重新啟動</string>
     <string name="spaces_resume">繼續空間</string>
@@ -457,7 +457,7 @@
     <plurals name="spaces_restore_title">
         <item quantity="other">要重新建立 %1$d 個空間嗎？</item>
     </plurals>
-    <string name="spaces_restore_desc">呢份備份入面有空間。TwinnDroid 可以重新建立佢哋，再加入呢部手機上已安裝嘅應用程式。空間嘅資料同登入唔喺備份入面，所以會由頭開始。需要 Shizuku。</string>
+    <string name="spaces_restore_desc">呢份備份入面有空間。Mikage 可以重新建立佢哋，再加入呢部手機上已安裝嘅應用程式。空間嘅資料同登入唔喺備份入面，所以會由頭開始。需要 Shizuku。</string>
     <string name="spaces_restore_skipped">因為呢度冇安裝而跳過咗：%1$s</string>
     <plurals name="spaces_restored">
         <item quantity="other">已重新建立 %1$d 個空間。</item>
@@ -468,9 +468,9 @@
     <string name="help_feedback_desc">發現 bug、有想法，或者有應用程式用唔到？去 GitHub 話我知。</string>
     <string name="report_title">回報問題</string>
     <string name="report_bug">Bug 回報</string>
-    <string name="report_bug_desc">TwinnDroid 有啲地方唔正常。</string>
+    <string name="report_bug_desc">Mikage 有啲地方唔正常。</string>
     <string name="report_suggestion">建議</string>
-    <string name="report_suggestion_desc">等 TwinnDroid 更好嘅一個想法。</string>
+    <string name="report_suggestion_desc">等 Mikage 更好嘅一個想法。</string>
     <string name="report_app">應用程式複製唔到或者行唔到</string>
     <string name="report_app_desc">某個應用程式作為分身、喺沙盒或者空間入面失敗。</string>
     <string name="report_send">傳送</string>
@@ -493,7 +493,7 @@
     <string name="report_field_tamper">篡改掃描結果</string>
     <string name="report_field_problem">邊度出問題？</string>
     <string name="report_field_tried">你喺邊度試過？</string>
-    <string name="report_field_version">TwinnDroid 版本</string>
+    <string name="report_field_version">Mikage 版本</string>
     <string name="report_field_official">呢個係官方版本嗎？</string>
     <string name="report_field_android">Android 版本</string>
     <string name="report_field_phone">手機型號</string>
@@ -528,13 +528,13 @@
     <string name="start_try_space">喺空間試下</string>
     <string name="start_try_sandbox">使用沙盒</string>
     <string name="test_launch">測試啟動</string>
-    <string name="lab_getting">正在取得 TwinnDroid Lab</string>
-    <string name="lab_downloading">正在下載 TwinnDroid Lab…</string>
+    <string name="lab_getting">正在取得 Mikage Lab</string>
+    <string name="lab_downloading">正在下載 Mikage Lab…</string>
     <string name="lab_err_install">Android 安裝唔到 Lab。</string>
     <string name="lab_looking">正在搵最新嘅 Lab…</string>
     <string name="lab_not_attached">最新版本入面仲未附上 Lab。</string>
     <string name="lab_err_signer">下載嘅檔案唔係用 Lab 嘅金鑰簽署，所以冇安裝。</string>
-    <string name="lab_err_unreadable">下載嘅檔案讀唔到做 TwinnDroid Lab。</string>
+    <string name="lab_err_unreadable">下載嘅檔案讀唔到做 Mikage Lab。</string>
     <string name="lab_play_protect">Play Protect 好可能會話 Lab 係唔安全嘅 App，因為佢係為舊版 Android 而整嘅。Lab 要咁樣先可以喺入面行其他 App。要安裝嘅話，撳「更多詳情」，再撳「仍要安裝」。</string>
     <string name="hints_got_it">知道</string>
     <string name="hints_skip">略過提示</string>
@@ -553,7 +553,7 @@
     <string name="hint_new_pick_more">你可以為呢部手機已安裝嘅應用程式建立分身，亦可以用上面嘅按鈕由 APK 檔案開始。建置之前仲可以改名稱同圖示。</string>
     <string name="hint_editor_tamper_title">分身偵測</string>
     <string name="hint_editor_tamper_body">呢個應用程式可能會發現自己係分身，然後唔肯執行。</string>
-    <string name="hint_editor_tamper_more">銀行類應用程式同部分遊戲會檢查自己有冇被改動。如果佢作為分身行唔到，可以改為將原版加入沙盒或者某個空間，或者喺 TwinnDroid Lab 試吓。</string>
+    <string name="hint_editor_tamper_more">銀行類應用程式同部分遊戲會檢查自己有冇被改動。如果佢作為分身行唔到，可以改為將原版加入沙盒或者某個空間，或者喺 Mikage Lab 試吓。</string>
     <string name="hint_editor_build_title">建置分身</string>
     <string name="hint_editor_build_body">呢個會建置你嘅分身並安裝。</string>
     <string name="hint_editor_build_more">應用程式會得到新嘅套件名稱同簽署，所以唔會掂到原版。你隨時可以返嚟改嘢，然後再建置。</string>
@@ -596,7 +596,7 @@
     <string name="whats_new_full">完整更新日誌</string>
     <string-array name="whats_new_latest">
         <item>更輕嘅空間：新空間唔會再自帶每個內置 App 嘅副本，例如 YouTube、相機同相簿。舊空間可以喺空間選單用移除多餘 App。</item>
-        <item>更新提示：如果 TwinnDroid 冇設定自己下載更新，有新版本嗰陣會發一個通知。</item>
+        <item>更新提示：如果 Mikage 冇設定自己下載更新，有新版本嗰陣會發一個通知。</item>
         <item>加 App 列表：喺沙盒入面而家喺任何位置都可以捲動，唔止一部分。</item>
         <item>分身 更新通知而家用你嘅語言。</item>
     </string-array>
@@ -605,10 +605,10 @@
         <item>空間應用程式嘅捷徑：可以喺應用程式選單加入，或者喺啟動器嘅沙盒應用程式下面搵到。</item>
         <item>空間嘅更多功能：可以喺編輯器將原版應用程式安裝到某個空間，亦可以將空間暫停到重新啟動。</item>
         <item>回報問題：設定 → 說明及意見會開一個已經填好你嘅應用程式、版本同手機資料嘅 GitHub 表格。喺 GitHub 提交之前，唔會送出任何嘢。</item>
-        <item>應用程式內更新：預設關閉。喺 設定 → 更新 開咗之後，TwinnDroid 會下載官方更新，檢查係咪用我嘅金鑰簽署，然後 Android 先會問你。</item>
+        <item>應用程式內更新：預設關閉。喺 設定 → 更新 開咗之後，Mikage 會下載官方更新，檢查係咪用我嘅金鑰簽署，然後 Android 先會問你。</item>
         <item>喺應用程式內取得 Lab：同應用程式內更新用同一個開關，喺 Android 嘅安裝程式開啟之前，會檢查 Lab 自己嘅金鑰。</item>
         <item>點解開唔到？佢喺分身嘅選單入面，亦都喺建置之後嘅測試啟動度。佢會執行分身幾秒，然後用淺白嘅說話話你知佢點解關閉咗。</item>
-        <item>TwinnDroid Lab：一個實驗性嘅配套應用程式，要另外下載，有個喺 Lab 開啟嘅連結。</item>
+        <item>Mikage Lab：一個實驗性嘅配套應用程式，要另外下載，有個喺 Lab 開啟嘅連結。</item>
         <item>首次提示：全新安裝嗰陣，每個畫面只會顯示一次。隨時可以略過，之後可以喺 設定 → 說明及意見 → 再次顯示提示 攞返。</item>
         <item>開場動畫：用你主題顏色播放嘅一段簡短開場。喺外觀或者設定主畫面揀關閉、快速或者預設。</item>
         <item>新變化：呢份清單，就喺設定入面。</item>

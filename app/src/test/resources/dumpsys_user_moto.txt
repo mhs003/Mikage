@@ -38,7 +38,7 @@ Users:
         mProfileApiVisibility=0
         mItemsRestrictedOnHomeScreen=false
     Ignore errors preparing storage: false
-  UserInfo{10:TwinnDroid Sandbox:1030} serialNo=10 isPrimary=false parentId=0
+  UserInfo{10:Mikage Sandbox:1030} serialNo=10 isPrimary=false parentId=0
     Type: android.os.usertype.profile.MANAGED
     Flags: 4144 (INITIALIZED|MANAGED_PROFILE|PROFILE)
     State: RUNNING_UNLOCKED

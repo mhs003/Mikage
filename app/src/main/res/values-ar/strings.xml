@@ -2,8 +2,8 @@
 <!-- Arabic translation. -->
 <resources>
     <string name="channel_updates">تحديثات النسخ</string>
-    <string name="channel_app_updates">تحديثات TwinnDroid</string>
-    <string name="update_notice_title">صدر TwinnDroid %1$s</string>
+    <string name="channel_app_updates">تحديثات Mikage</string>
+    <string name="update_notice_title">صدر Mikage %1$s</string>
     <string name="update_notice_text">انقر لمعرفة الجديد والتحديث.</string>
     <string name="clone_update_one">يتوفر تحديث لنسخة</string>
     <string name="clone_update_many">تحديثات النسخ المتوفرة: %1$d</string>
@@ -33,41 +33,41 @@
     <string name="tap_to_return">انقر في أي مكان للعودة</string>
     <string name="credit_made_by">من صنع</string>
     <string name="update_title">يتوفر تحديث</string>
-    <string name="update_versions">صدر TwinnDroid %1$s. لديك الإصدار %2$s.</string>
+    <string name="update_versions">صدر Mikage %1$s. لديك الإصدار %2$s.</string>
     <string name="update_now">حدّث الآن</string>
     <string name="update_dismiss">تجاهل</string>
     <string name="update_none">أنت تستخدم أحدث إصدار.</string>
     <string name="settings">الإعدادات</string>
     <string name="language">اللغة</string>
-    <string name="language_desc">اختر لغة TwinnDroid. لا يؤثر ذلك على النسخ.</string>
+    <string name="language_desc">اختر لغة Mikage. لا يؤثر ذلك على النسخ.</string>
     <string name="language_system">لغة النظام</string>
     <string name="language_hint">قد لا تكون بعض الترجمات دقيقة. نرحب بالتصحيحات على GitHub.</string>
     <string name="appearance">المظهر</string>
-    <string name="appearance_desc">السمات والألوان المخصصة وحجم النص وأيقونة TwinnDroid.</string>
+    <string name="appearance_desc">السمات والألوان المخصصة وحجم النص وأيقونة Mikage.</string>
     <string name="appearance_open">فتح إعدادات المظهر</string>
     <string name="shizuku_title">Shizuku (اختياري)</string>
     <string name="shizuku_ready">✓ جاهز — تُثبَّت النسخ دون نافذة تأكيد.</string>
-    <string name="shizuku_unauthorized">Shizuku يعمل، لكن لم يُمنح TwinnDroid الإذن بعد.</string>
+    <string name="shizuku_unauthorized">Shizuku يعمل، لكن لم يُمنح Mikage الإذن بعد.</string>
     <string name="shizuku_not_running">لا يعمل. ثبّت Shizuku وشغّله عبر تصحيح الأخطاء اللاسلكي (دون روت) للتثبيت دون تأكيد والتحديث التلقائي في الخلفية.</string>
-    <string name="shizuku_authorize">منح الإذن لـ TwinnDroid</string>
+    <string name="shizuku_authorize">منح الإذن لـ Mikage</string>
     <string name="shizuku_get">تنزيل Shizuku</string>
     <string name="shizuku_use">استخدام Shizuku للتثبيت</string>
     <string name="shizuku_use_desc">يُستخدم مثبّت Android عند عدم توفره.</string>
     <string name="updates">التحديثات</string>
-    <string name="updates_desc">يتحقق TwinnDroid كل بضع ساعات مما إذا كان التطبيق الأصلي لنسخة ما قد تحدّث، ويُعلمك بذلك. إعادة البناء تحافظ على بيانات النسخة وتسجيل دخولها لأنها موقّعة بالمفتاح نفسه.</string>
+    <string name="updates_desc">يتحقق Mikage كل بضع ساعات مما إذا كان التطبيق الأصلي لنسخة ما قد تحدّث، ويُعلمك بذلك. إعادة البناء تحافظ على بيانات النسخة وتسجيل دخولها لأنها موقّعة بالمفتاح نفسه.</string>
     <string name="auto_update">التحديث التلقائي في الخلفية</string>
     <string name="auto_update_desc">يعيد البناء والتثبيت بصمت. يتطلب Shizuku.</string>
-    <string name="check_app_updates">التحقق من تحديثات TwinnDroid</string>
+    <string name="check_app_updates">التحقق من تحديثات Mikage</string>
     <string name="check_app_updates_desc">يسأل GitHub عن إصدار جديد عند فتح التطبيق.</string>
     <string name="check_now">تحقق الآن</string>
     <string name="signing_key">مفتاح التوقيع</string>
-    <string name="signing_key_desc">تُوقَّع كل النسخ بهذا المفتاح. احتفظ بنسخة احتياطية منه — بعد إعادة تثبيت TwinnDroid تحتاج المفتاح نفسه لتحديث النسخ الموجودة.</string>
+    <string name="signing_key_desc">تُوقَّع كل النسخ بهذا المفتاح. احتفظ بنسخة احتياطية منه — بعد إعادة تثبيت Mikage تحتاج المفتاح نفسه لتحديث النسخ الموجودة.</string>
     <string name="export">تصدير</string>
     <string name="import_">استيراد</string>
     <string name="export_failed">فشل التصدير: %1$s</string>
-    <string name="key_invalid">ليس مفتاح TwinnDroid صالحًا: %1$s</string>
+    <string name="key_invalid">ليس مفتاح Mikage صالحًا: %1$s</string>
     <string name="backup_title">النسخ الاحتياطي والاستعادة</string>
-    <string name="backup_desc">يحفظ قائمة النسخ ومفتاح التوقيع وملفات APK المستوردة والأيقونات والإعدادات في ملف واحد. استعده بعد إعادة تثبيت TwinnDroid أو على هاتف جديد لتستمر نسخك في التحديث.</string>
+    <string name="backup_desc">يحفظ قائمة النسخ ومفتاح التوقيع وملفات APK المستوردة والأيقونات والإعدادات في ملف واحد. استعده بعد إعادة تثبيت Mikage أو على هاتف جديد لتستمر نسخك في التحديث.</string>
     <string name="back_up">نسخ احتياطي</string>
     <string name="restore">استعادة</string>
     <string name="backup_saved">تم حفظ النسخة الاحتياطية.</string>
@@ -75,18 +75,18 @@
     <string name="backup_restored">تمت الاستعادة. عادت نسخك.</string>
     <string name="restore_failed">فشلت الاستعادة: %1$s</string>
     <string name="about">حول</string>
-    <string name="about_desc">النسخ تطبيقات حقيقية مثبتة بشكل منفصل: يغيّر TwinnDroid اسم الحزمة وسلطات المزوّدين والأذونات المخصصة داخل APK، ويطبّق تعديلاتك على الاسم والأيقونة والأذونات، ثم يعيد توقيعه. لا شيء يعمل داخل TwinnDroid ولا حاجة إلى روت.</string>
+    <string name="about_desc">النسخ تطبيقات حقيقية مثبتة بشكل منفصل: يغيّر Mikage اسم الحزمة وسلطات المزوّدين والأذونات المخصصة داخل APK، ويطبّق تعديلاتك على الاسم والأيقونة والأذونات، ثم يعيد توقيعه. لا شيء يعمل داخل Mikage ولا حاجة إلى روت.</string>
     <string name="official_build">إصدار رسمي</string>
     <string name="unofficial_build">إصدار غير رسمي</string>
     <string name="unofficial_build_desc">هذه النسخة غير موقّعة بالمفتاح الرسمي، لذا لم تأتِ من الإصدارات الرسمية على GitHub. ربما تكون معدّلة.</string>
     <string name="access_all_files">الوصول إلى كل الملفات</string>
     <string name="access_install_apps">تثبيت تطبيقات غير معروفة</string>
     <string name="access_overlay">الظهور فوق التطبيقات الأخرى</string>
-    <string name="install_perm_title">يحتاج TwinnDroid إلى إذن لتثبيت التطبيقات</string>
+    <string name="install_perm_title">يحتاج Mikage إلى إذن لتثبيت التطبيقات</string>
     <string name="install_perm_desc">اسمح بذلك مرة واحدة، أو اضبط Shizuku في الإعدادات للتثبيت دون تأكيد.</string>
     <string name="remove_clone_title">إزالة %1$s؟</string>
-    <string name="remove_clone_installed">يزيلها هذا من TwinnDroid فقط. تبقى النسخة المثبتة على جهازك؛ ألغِ تثبيتها بشكل منفصل إن أردت حذفها.</string>
-    <string name="remove_clone_desc">يزيل هذا إعدادات النسخة من TwinnDroid.</string>
+    <string name="remove_clone_installed">يزيلها هذا من Mikage فقط. تبقى النسخة المثبتة على جهازك؛ ألغِ تثبيتها بشكل منفصل إن أردت حذفها.</string>
+    <string name="remove_clone_desc">يزيل هذا إعدادات النسخة من Mikage.</string>
     <string name="empty_title">لا توجد نسخ بعد</string>
     <string name="empty_desc">أنشئ نسخة ثانية من تطبيق بتسجيل دخول واسم وأيقونة خاصة بها.</string>
     <string name="empty_button">أنشئ نسختك الأولى</string>
@@ -112,7 +112,7 @@
     <string name="allowed">مسموح</string>
     <string name="not_allowed">غير مسموح بعد</string>
     <string name="open_settings">فتح الإعدادات</string>
-    <string name="access_sheet_tip">نصيحة: عند منح Shizuku الإذن في الإعدادات، يستطيع TwinnDroid منح هذه الأذونات بنقرة واحدة.</string>
+    <string name="access_sheet_tip">نصيحة: عند منح Shizuku الإذن في الإعدادات، يستطيع Mikage منح هذه الأذونات بنقرة واحدة.</string>
     <string name="err_package_invalid">اسم الحزمة غير صالح</string>
     <string name="err_package_same">يجب أن يختلف عن الحزمة الأصلية</string>
     <string name="err_package_used">تستخدم نسخة أخرى هذه الحزمة بالفعل</string>
@@ -147,7 +147,7 @@
     <string name="advanced">متقدم</string>
     <string name="debuggable">قابل لتصحيح الأخطاء</string>
     <string name="debuggable_desc">يتيح فحص النسخة باستخدام adb أو Android Studio.</string>
-    <string name="resign_note">يُعاد توقيع النسخ بمفتاح TwinnDroid. التطبيقات التي تتحقق من توقيعها أو تستخدم Play Integrity (معظم تطبيقات البنوك وبعض الألعاب وتسجيل الدخول بحساب Google المرتبط بالأصلي) قد ترفض تسجيل الدخول.</string>
+    <string name="resign_note">يُعاد توقيع النسخ بمفتاح Mikage. التطبيقات التي تتحقق من توقيعها أو تستخدم Play Integrity (معظم تطبيقات البنوك وبعض الألعاب وتسجيل الدخول بحساب Google المرتبط بالأصلي) قد ترفض تسجيل الدخول.</string>
     <string name="style">النمط</string>
     <string name="badge_colour">لون الشارة</string>
     <string name="badge_text">نص الشارة (حتى حرفين)</string>
@@ -179,7 +179,7 @@
     <string name="fmt_merged">مدمج</string>
     <string name="fmt_apk_desc">ملف واحد قابل للتثبيت. فقط للتطبيقات التي لا تستخدم APK مقسّمًا.</string>
     <string name="fmt_merged_desc">تُدمج الأجزاء في APK واحد قابل للتثبيت. يُعاد توقيعه، لذا لا يمكنه تحديث الأصلي.</string>
-    <string name="fmt_apks_desc">مجموعة الأجزاء الأصلية. ثبّتها باستخدام SAI أو TwinnDroid.</string>
+    <string name="fmt_apks_desc">مجموعة الأجزاء الأصلية. ثبّتها باستخدام SAI أو Mikage.</string>
     <string name="fmt_xapk_desc">حزمة بأسلوب APKPure مع معلومات التطبيق وأيقونته.</string>
     <string name="fmt_apkm_desc">حزمة بأسلوب APKMirror (غير مشفّرة).</string>
     <string name="fmt_apk_split_warning">يستخدم هذا التطبيق APK مقسّمًا، لذا لن يُثبَّت ملف ‎.apk واحد. اختر APK مدمجًا بدلًا منه.</string>
@@ -202,7 +202,7 @@
     <string name="material_you_desc">استخدام ألوان خلفية الشاشة</string>
     <string name="presets">السمات الجاهزة</string>
     <string name="match_icon">مطابقة أيقونة التطبيق</string>
-    <string name="match_icon_desc">تبديل أيقونة TwinnDroid مع السمة الجاهزة</string>
+    <string name="match_icon_desc">تبديل أيقونة Mikage مع السمة الجاهزة</string>
     <string name="bg_effects">الخلفية والتأثيرات</string>
     <string name="bg_animation">حركة الخلفية</string>
     <string name="home_header">رأس الصفحة الرئيسية</string>
@@ -221,16 +221,16 @@
     <string name="text_size">حجم النص</string>
     <string name="text_size_hint">%1$d%% من حجم نص النظام</string>
     <string name="app_icon">أيقونة التطبيق</string>
-    <string name="app_icon_desc">اختر أيقونة TwinnDroid الظاهرة في درج التطبيقات.</string>
+    <string name="app_icon_desc">اختر أيقونة Mikage الظاهرة في درج التطبيقات.</string>
     <string name="own_image">صورتك الخاصة</string>
-    <string name="own_image_desc">لا يسمح Android للتطبيقات باستبدال أيقونتها الحقيقية بأي صورة، لذا يضيف TwinnDroid اختصارًا على الشاشة الرئيسية بصورتك واسمك.</string>
+    <string name="own_image_desc">لا يسمح Android للتطبيقات باستبدال أيقونتها الحقيقية بأي صورة، لذا يضيف Mikage اختصارًا على الشاشة الرئيسية بصورتك واسمك.</string>
     <string name="choose_image_short">اختيار صورة</string>
     <string name="change_image">تغيير الصورة</string>
     <string name="shortcut_unsupported">مشغّلك لا يدعم إضافة الاختصارات.</string>
     <string name="add_home">إضافة إلى الشاشة الرئيسية</string>
     <string name="switch_icon_title">التبديل إلى أيقونة %1$s؟</string>
-    <string name="switch_icon_desc">تُطبَّق الأيقونة الجديدة عند مغادرة TwinnDroid. قد يختفي اختصار TwinnDroid من الشاشة الرئيسية؛ أضفه مجددًا من درج التطبيقات.</string>
-    <string name="bg_desc">الحركة التي تعمل خلف شاشات TwinnDroid. تتوقف مؤقتًا عندما لا يكون TwinnDroid على الشاشة.</string>
+    <string name="switch_icon_desc">تُطبَّق الأيقونة الجديدة عند مغادرة Mikage. قد يختفي اختصار Mikage من الشاشة الرئيسية؛ أضفه مجددًا من درج التطبيقات.</string>
+    <string name="bg_desc">الحركة التي تعمل خلف شاشات Mikage. تتوقف مؤقتًا عندما لا يكون Mikage على الشاشة.</string>
     <string name="inspired_morphe">مستوحى من Morphe Patcher.</string>
     <string name="preview_bg">معاينة الخلفية</string>
     <string name="parallax_desc">تتحرك الخلفية قليلًا عند إمالة الهاتف</string>
@@ -299,7 +299,7 @@
     <string name="tab_sandbox">العزل</string>
     <string name="sandbox_title">مساحة العزل</string>
     <string name="sandbox_subtitle">مساحة منفصلة على هاتفك يعزلها Android بنفسه.</string>
-    <string name="sandbox_admin_desc">يتيح لـ TwinnDroid إنشاء ملف العمل الخاص بمساحة العزل وإدارته. لا يتحكم في بقية هاتفك.</string>
+    <string name="sandbox_admin_desc">يتيح لـ Mikage إنشاء ملف العمل الخاص بمساحة العزل وإدارته. لا يتحكم في بقية هاتفك.</string>
     <string name="sandbox_setup_title">أنشئ مساحة العزل</string>
     <string name="sandbox_setup_desc">للتطبيقات داخل مساحة العزل تخزين وحسابات وجهات اتصال خاصة بها، ولا يمكنها رؤية بقية هاتفك. يمكنك إضافة أي تطبيق دون تغييره، حتى التي لا يمكن نسخها، وأي عدد تريده من النسخ للتطبيقات التي تسمح بذلك. سيرشدك Android خلال إعداد قصير.</string>
     <string name="sandbox_setup_button">إنشاء مساحة العزل</string>
@@ -352,7 +352,7 @@
     <string name="perm_nearby">الأجهزة القريبة</string>
     <string name="perm_sensors">مستشعرات الجسم والنشاط</string>
     <string name="sandbox_auto_freeze">التجميد التلقائي</string>
-    <string name="sandbox_auto_freeze_desc">يجمّد هذا التطبيق عند قفل الشاشة. فتحه من TwinnDroid أو من اختصار يوقظه مجددًا.</string>
+    <string name="sandbox_auto_freeze_desc">يجمّد هذا التطبيق عند قفل الشاشة. فتحه من Mikage أو من اختصار يوقظه مجددًا.</string>
     <string name="sandbox_auto_freeze_running">بانتظار قفل الهاتف لتجميد تطبيقات مساحة العزل</string>
     <string name="sandbox_skip_playing">التخطي أثناء تشغيل الصوت</string>
     <string name="sandbox_skip_playing_desc">يبقي التطبيقات نشطة على الهاتف المقفل طالما هناك ما يُشغَّل.</string>
@@ -361,7 +361,7 @@
     <string name="sandbox_shortcut">إضافة اختصار</string>
     <string name="sandbox_send_files">إرسال ملفات إلى الداخل</string>
     <string name="sandbox_bring_files">إخراج ملفات</string>
-    <string name="sandbox_files_saved">تم الحفظ في Download/TwinnDroid داخل مساحة العزل.</string>
+    <string name="sandbox_files_saved">تم الحفظ في Download/Mikage داخل مساحة العزل.</string>
     <string name="sandbox_payment">خدمة دفع NFC شكلية</string>
     <string name="sandbox_payment_desc">تُظهر إعداد الدفع اللاتلامسي لتتمكن تطبيقات الدفع داخل مساحة العزل من استخدام NFC.</string>
     <string name="chip_in_sandbox">في مساحة العزل</string>
@@ -370,7 +370,7 @@
     <string name="cell_normal">نسخة عادية</string>
     <string name="cell_outside">مثبتة بجانب تطبيقاتك الأخرى</string>
     <string name="cell_in_sandbox">التثبيت في مساحة العزل</string>
-    <string name="cell_in_sandbox_desc">تعمل داخل ملف عمل TwinnDroid، بعيدًا عن بقية هاتفك.</string>
+    <string name="cell_in_sandbox_desc">تعمل داخل ملف عمل Mikage، بعيدًا عن بقية هاتفك.</string>
     <string name="cell_sandbox_missing">أنشئ مساحة العزل أولًا من تبويبها.</string>
     <string name="cell_harden">تحصين هذه النسخة</string>
     <string name="cell_harden_desc">يعزل هذه النسخة عن التطبيقات الأخرى، بما فيها نسخك الأخرى. يفرض Android ذلك، فلا يستطيع التطبيق تجاوزه.</string>
@@ -393,7 +393,7 @@
     <string name="cell_reinstall_warning">تغيير مفتاح التوقيع، أو نقل نسخة إلى مساحة العزل أو خارجها، يتطلب تثبيتًا جديدًا. ألغِ تثبيت النسخة القديمة أولًا؛ لن تنتقل بياناتها.</string>
     <string name="tamper_try_sandbox">جرّب تبويب العزل بدلًا من ذلك: يشغّل التطبيق الأصلي دون تغيير كنسخة ثانية.</string>
     <string name="sandbox_no_answer">لم تستجب مساحة العزل. تأكد من تشغيل تطبيقات العمل ثم حاول مجددًا.</string>
-    <string name="sandbox_files_out">تم الحفظ في Download/TwinnDroid على هاتفك.</string>
+    <string name="sandbox_files_out">تم الحفظ في Download/Mikage على هاتفك.</string>
     <string name="sandbox_install_blocked">تحتاج مساحة العزل إلى إذن لتثبيت التطبيقات. فعّل \"السماح من هذا المصدر\" لها ثم حاول مجددًا.</string>
     <string name="tamper_add_to_sandbox">إضافة الأصلي إلى مساحة العزل</string>
     <string name="cell_tamper_note">التحصين لن يصلح هذا التطبيق. فهو يرفض أي نسخة معدّلة، والنسخة المستنسخة معدّلة دائمًا. ارجع وانقر على إضافة الأصلي إلى مساحة العزل.</string>
@@ -422,8 +422,8 @@
     <string name="sandbox_add_title">إضافة إلى مساحة العزل</string>
     <string name="sandbox_add_app_desc">نسخة غير معدّلة من تطبيق لديك بالفعل</string>
     <string name="sandbox_add_apk_desc">ملف ‎.apk أو ‎.apks أو ‎.xapk أو ‎.apkm</string>
-    <string name="sandbox_send_files_desc">ينسخ الملفات إلى Download/TwinnDroid داخل مساحة العزل</string>
-    <string name="sandbox_bring_files_desc">ينسخ الملفات من مساحة العزل إلى Download/TwinnDroid لديك</string>
+    <string name="sandbox_send_files_desc">ينسخ الملفات إلى Download/Mikage داخل مساحة العزل</string>
+    <string name="sandbox_bring_files_desc">ينسخ الملفات من مساحة العزل إلى Download/Mikage لديك</string>
     <string name="spaces_new">مساحة جديدة</string>
     <string name="spaces_default_name">مساحة %1$d</string>
     <string name="spaces_create">إنشاء</string>
@@ -439,20 +439,20 @@
     <string name="spaces_full">هذا الهاتف لا يسمح بمزيد من المساحات.</string>
     <string name="spaces_failed">لم ينجح ذلك: %1$s</string>
     <string name="spaces_add_hint">يضيف نسخة غير معدّلة من التطبيق إلى هذه المساحة. تبدأ ببيانات جديدة.</string>
-    <string name="lab_title">TwinnDroid Lab (تجريبي)</string>
+    <string name="lab_title">Mikage Lab (تجريبي)</string>
     <string name="lab_desc">تطبيق منفصل يشغّل التطبيقات داخله دون حد لعددها. لكنه لا يفصل بينها: يمكن لتطبيقات Lab قراءة بيانات بعضها، فلا تضع فيه أي شيء حساس. للفصل الحقيقي، استخدم مساحة العزل أو المساحات.</string>
     <string name="lab_open">افتح Lab</string>
     <string name="lab_get">احصل على Lab</string>
-    <string name="update_in_app">تنزيل التحديثات وتثبيتها داخل TwinnDroid</string>
+    <string name="update_in_app">تنزيل التحديثات وتثبيتها داخل Mikage</string>
     <string name="update_in_app_desc">يتجاوز المتصفح. يُفحص التنزيل أولًا مقابل مفتاح التوقيع الرسمي.</string>
     <string name="update_downloading">جارٍ تنزيل التحديث…</string>
     <string name="update_checking">جارٍ فحص التنزيل…</string>
     <string name="update_installing">جارٍ تسليمه إلى أندرويد…</string>
     <string name="update_open_page">فتح صفحة الإصدار</string>
     <string name="update_err_download">لم يكتمل التنزيل.</string>
-    <string name="update_err_signer">التنزيل غير موقّع بمفتاح TwinnDroid الرسمي، لذلك لم يُثبَّت.</string>
+    <string name="update_err_signer">التنزيل غير موقّع بمفتاح Mikage الرسمي، لذلك لم يُثبَّت.</string>
     <string name="update_err_older">التنزيل ليس أحدث من الإصدار الذي لديك.</string>
-    <string name="update_err_unreadable">تعذّرت قراءة التنزيل كتحديث لـ TwinnDroid.</string>
+    <string name="update_err_unreadable">تعذّرت قراءة التنزيل كتحديث لـ Mikage.</string>
     <string name="update_err_install">تعذّر على أندرويد تثبيت التحديث.</string>
     <string name="spaces_pause">إيقاف مؤقت حتى إعادة التشغيل</string>
     <string name="spaces_resume">استئناف المساحة</string>
@@ -472,7 +472,7 @@
         <item quantity="many">إعادة إنشاء %1$d مساحة؟</item>
         <item quantity="other">إعادة إنشاء %1$d مساحة؟</item>
     </plurals>
-    <string name="spaces_restore_desc">ذكرت هذه النسخة الاحتياطية مساحات. يستطيع TwinnDroid إنشاءها من جديد وإضافة التطبيقات المثبّتة على هذا الهاتف. بياناتها وتسجيلات دخولها ليست في النسخة الاحتياطية، لذا تبدأ من الصفر. يتطلب Shizuku.</string>
+    <string name="spaces_restore_desc">ذكرت هذه النسخة الاحتياطية مساحات. يستطيع Mikage إنشاءها من جديد وإضافة التطبيقات المثبّتة على هذا الهاتف. بياناتها وتسجيلات دخولها ليست في النسخة الاحتياطية، لذا تبدأ من الصفر. يتطلب Shizuku.</string>
     <string name="spaces_restore_skipped">تُركت لأنها غير مثبّتة هنا: %1$s</string>
     <plurals name="spaces_restored">
         <item quantity="zero">تمت إعادة إنشاء %1$d مساحة.</item>
@@ -488,9 +488,9 @@
     <string name="help_feedback_desc">وجدت خطأً، أو لديك فكرة، أو تطبيقًا لا يعمل؟ أخبرني عنه على GitHub.</string>
     <string name="report_title">الإبلاغ عن مشكلة</string>
     <string name="report_bug">بلاغ عن خطأ</string>
-    <string name="report_bug_desc">شيء ما في TwinnDroid لا يعمل كما ينبغي.</string>
+    <string name="report_bug_desc">شيء ما في Mikage لا يعمل كما ينبغي.</string>
     <string name="report_suggestion">اقتراح</string>
-    <string name="report_suggestion_desc">فكرة لتحسين TwinnDroid.</string>
+    <string name="report_suggestion_desc">فكرة لتحسين Mikage.</string>
     <string name="report_app">تطبيق لا يُستنسخ أو لا يعمل</string>
     <string name="report_app_desc">تطبيق معيّن يفشل كنسخة أو في مساحة العزل أو في مساحة.</string>
     <string name="report_send">إرسال</string>
@@ -513,7 +513,7 @@
     <string name="report_field_tamper">نتيجة فحص التلاعب</string>
     <string name="report_field_problem">ما الذي يسير بشكل خاطئ؟</string>
     <string name="report_field_tried">أين جرّبته؟</string>
-    <string name="report_field_version">إصدار TwinnDroid</string>
+    <string name="report_field_version">إصدار Mikage</string>
     <string name="report_field_official">هل هذا هو الإصدار الرسمي؟</string>
     <string name="report_field_android">إصدار أندرويد</string>
     <string name="report_field_phone">طراز الهاتف</string>
@@ -548,13 +548,13 @@
     <string name="start_try_space">جرّبه في مساحة</string>
     <string name="start_try_sandbox">استخدم مساحة العزل</string>
     <string name="test_launch">تشغيل تجريبي</string>
-    <string name="lab_getting">جارٍ الحصول على TwinnDroid Lab</string>
-    <string name="lab_downloading">جارٍ تنزيل TwinnDroid Lab…</string>
+    <string name="lab_getting">جارٍ الحصول على Mikage Lab</string>
+    <string name="lab_downloading">جارٍ تنزيل Mikage Lab…</string>
     <string name="lab_err_install">تعذّر على أندرويد تثبيت Lab.</string>
     <string name="lab_looking">جارٍ البحث عن أحدث إصدار من Lab…</string>
     <string name="lab_not_attached">لم يُرفق Lab بأحدث إصدار بعد.</string>
     <string name="lab_err_signer">التنزيل غير موقّع بمفتاح Lab، لذلك لم يُثبَّت.</string>
-    <string name="lab_err_unreadable">تعذّرت قراءة التنزيل على أنه TwinnDroid Lab.</string>
+    <string name="lab_err_unreadable">تعذّرت قراءة التنزيل على أنه Mikage Lab.</string>
     <string name="lab_play_protect">من المرجح أن يصف Play Protect تطبيق Lab بأنه غير آمن، لأنه مصمم لإصدار أقدم من Android. يحتاج Lab إلى ذلك ليشغّل تطبيقات أخرى بداخله. لتثبيته، انقر على مزيد من التفاصيل، ثم على التثبيت على أي حال.</string>
     <string name="hints_got_it">فهمت</string>
     <string name="hints_skip">تخطّي التلميحات</string>
@@ -573,7 +573,7 @@
     <string name="hint_new_pick_more">يمكنك استنساخ تطبيق مثبّت على هذا الهاتف، أو البدء من ملف APK بالزر في الأعلى. بعدها يمكنك تغيير الاسم والأيقونة قبل البناء.</string>
     <string name="hint_editor_tamper_title">اكتشاف النسخ</string>
     <string name="hint_editor_tamper_body">قد يلاحظ هذا التطبيق أنه نسخة ويرفض العمل.</string>
-    <string name="hint_editor_tamper_more">تطبيقات البنوك وبعض الألعاب تفحص إن كان قد جرى تعديلها. إن لم يعمل كنسخة، فأضف الأصل إلى مساحة العزل أو إلى مساحة بدلًا من ذلك، أو جرّبه في TwinnDroid Lab.</string>
+    <string name="hint_editor_tamper_more">تطبيقات البنوك وبعض الألعاب تفحص إن كان قد جرى تعديلها. إن لم يعمل كنسخة، فأضف الأصل إلى مساحة العزل أو إلى مساحة بدلًا من ذلك، أو جرّبه في Mikage Lab.</string>
     <string name="hint_editor_build_title">ابنِ النسخة</string>
     <string name="hint_editor_build_body">هذا يبني نسختك ويثبّتها.</string>
     <string name="hint_editor_build_more">يحصل التطبيق على اسم حزمة وتوقيع جديدين، فلا يمسّ الأصل. يمكنك العودة وتغيير ما تشاء في أي وقت، ثم البناء مجددًا.</string>
@@ -616,7 +616,7 @@
     <string name="whats_new_full">سجل التغييرات الكامل</string>
     <string-array name="whats_new_latest">
         <item>مساحات أخف: لم تعد المساحات الجديدة تأتي بنسخة من كل تطبيق مدمج مثل YouTube والكاميرا والمعرض. للمساحات الأقدم، استخدم إزالة التطبيقات الإضافية في قائمة المساحة.</item>
-        <item>تنبيه التحديث: إذا لم يكن TwinnDroid مضبوطًا على تنزيل التحديثات بنفسه، فسيرسل إشعارًا واحدًا عند صدور إصدار جديد.</item>
+        <item>تنبيه التحديث: إذا لم يكن Mikage مضبوطًا على تنزيل التحديثات بنفسه، فسيرسل إشعارًا واحدًا عند صدور إصدار جديد.</item>
         <item>قائمة إضافة تطبيق: في وضع الحماية أصبحت تتمرر من أي مكان فيها، لا من جزء واحد فقط.</item>
         <item>أصبحت إشعارات تحديث النسخ بلغتك.</item>
     </string-array>
@@ -625,10 +625,10 @@
         <item>اختصارات لتطبيقات المساحات: أضف اختصارًا من قائمة التطبيق، أو من مشغّلك تحت تطبيق في مساحة العزل.</item>
         <item>المزيد للمساحات: ثبّت التطبيق الأصلي في مساحة من المحرر، وأوقف مساحة مؤقتًا حتى إعادة التشغيل.</item>
         <item>الإبلاغ عن مشكلة: الإعدادات → المساعدة والملاحظات يفتح نموذج GitHub معبأً مسبقًا بتطبيقك وإصدارك وهاتفك. لا يُرسل شيء حتى ترسله أنت على GitHub.</item>
-        <item>التحديثات داخل التطبيق: متوقفة افتراضيًا. شغّلها من الإعدادات → التحديثات فينزّل TwinnDroid التحديث الرسمي ويتحقق من توقيعه بمفتاحي، ثم يسألك أندرويد.</item>
+        <item>التحديثات داخل التطبيق: متوقفة افتراضيًا. شغّلها من الإعدادات → التحديثات فينزّل Mikage التحديث الرسمي ويتحقق من توقيعه بمفتاحي، ثم يسألك أندرويد.</item>
         <item>احصل على Lab داخل التطبيق: يستخدم المفتاح نفسه الخاص بالتحديثات داخل التطبيق، ويتحقق من مفتاح Lab نفسه قبل أن يفتح مثبّت أندرويد.</item>
         <item>لماذا لا يبدأ؟ تجده في قائمة النسخة، وفي تشغيل تجريبي بعد البناء. يشغّل النسخة لبضع ثوانٍ ويخبرك بكلمات بسيطة لماذا أُغلقت.</item>
-        <item>TwinnDroid Lab: تطبيق مرافق تجريبي وتنزيل منفصل، مع رابط فتح في Lab.</item>
+        <item>Mikage Lab: تطبيق مرافق تجريبي وتنزيل منفصل، مع رابط فتح في Lab.</item>
         <item>تلميحات المرة الأولى: تظهر مرة واحدة لكل شاشة عند تثبيت جديد. تخطّها في أي وقت، وأعدها من الإعدادات → المساعدة والملاحظات → إظهار التلميحات مجددًا.</item>
         <item>حركة الافتتاح: مقدمة قصيرة بألوان سمتك. اختر إيقاف أو سريعة أو افتراضية من المظهر أو من شاشة الإعدادات الرئيسية.</item>
         <item>ما الجديد: هذه القائمة، هنا في الإعدادات.</item>

@@ -2,8 +2,8 @@
 <!-- Japanese translation. -->
 <resources>
     <string name="channel_updates">クローンの更新</string>
-    <string name="channel_app_updates">TwinnDroid の更新</string>
-    <string name="update_notice_title">TwinnDroid %1$s が出ました</string>
+    <string name="channel_app_updates">Mikage の更新</string>
+    <string name="update_notice_title">Mikage %1$s が出ました</string>
     <string name="update_notice_text">タップして新機能を見て更新します。</string>
     <string name="clone_update_one">クローンの更新があります</string>
     <string name="clone_update_many">クローンの更新: %1$d 件</string>
@@ -33,41 +33,41 @@
     <string name="tap_to_return">どこかをタップして戻る</string>
     <string name="credit_made_by">制作</string>
     <string name="update_title">アップデートがあります</string>
-    <string name="update_versions">TwinnDroid %1$s が公開されました。現在のバージョンは %2$s です。</string>
+    <string name="update_versions">Mikage %1$s が公開されました。現在のバージョンは %2$s です。</string>
     <string name="update_now">今すぐ更新</string>
     <string name="update_dismiss">閉じる</string>
     <string name="update_none">最新バージョンです。</string>
     <string name="settings">設定</string>
     <string name="language">言語</string>
-    <string name="language_desc">TwinnDroid の表示言語を選びます。クローンには影響しません。</string>
+    <string name="language_desc">Mikage の表示言語を選びます。クローンには影響しません。</string>
     <string name="language_system">システムのデフォルト</string>
     <string name="language_hint">翻訳が不完全な場合があります。修正は GitHub で歓迎しています。</string>
     <string name="appearance">外観</string>
-    <string name="appearance_desc">テーマ、カスタムカラー、文字サイズ、TwinnDroid のアプリアイコン。</string>
+    <string name="appearance_desc">テーマ、カスタムカラー、文字サイズ、Mikage のアプリアイコン。</string>
     <string name="appearance_open">外観の設定を開く</string>
     <string name="shizuku_title">Shizuku（任意）</string>
     <string name="shizuku_ready">✓ 準備完了 — クローンは確認ダイアログなしでインストールされます。</string>
-    <string name="shizuku_unauthorized">Shizuku は動作中ですが、TwinnDroid はまだ許可されていません。</string>
+    <string name="shizuku_unauthorized">Shizuku は動作中ですが、Mikage はまだ許可されていません。</string>
     <string name="shizuku_not_running">動作していません。Shizuku をインストールしてワイヤレスデバッグで起動すると（root 不要）、確認なしのインストールとバックグラウンド自動更新が使えます。</string>
-    <string name="shizuku_authorize">TwinnDroid を許可</string>
+    <string name="shizuku_authorize">Mikage を許可</string>
     <string name="shizuku_get">Shizuku を入手</string>
     <string name="shizuku_use">Shizuku でインストール</string>
     <string name="shizuku_use_desc">使えない場合は Android のインストーラーを使います。</string>
     <string name="updates">アップデート</string>
-    <string name="updates_desc">TwinnDroid は数時間ごとにクローン元のアプリが更新されたか確認し、お知らせします。同じ鍵で署名されるため、再ビルドしてもクローンのデータとログインは保持されます。</string>
+    <string name="updates_desc">Mikage は数時間ごとにクローン元のアプリが更新されたか確認し、お知らせします。同じ鍵で署名されるため、再ビルドしてもクローンのデータとログインは保持されます。</string>
     <string name="auto_update">バックグラウンドで自動更新</string>
     <string name="auto_update_desc">通知なしで再ビルドしてインストールします。Shizuku が必要です。</string>
-    <string name="check_app_updates">TwinnDroid の更新を確認</string>
+    <string name="check_app_updates">Mikage の更新を確認</string>
     <string name="check_app_updates_desc">起動時に GitHub で新しいリリースを確認します。</string>
     <string name="check_now">今すぐ確認</string>
     <string name="signing_key">署名鍵</string>
-    <string name="signing_key_desc">すべてのクローンはこの鍵で署名されます。バックアップしてください — TwinnDroid を再インストールした後、既存のクローンを更新するには同じ鍵が必要です。</string>
+    <string name="signing_key_desc">すべてのクローンはこの鍵で署名されます。バックアップしてください — Mikage を再インストールした後、既存のクローンを更新するには同じ鍵が必要です。</string>
     <string name="export">エクスポート</string>
     <string name="import_">インポート</string>
     <string name="export_failed">エクスポートに失敗しました: %1$s</string>
-    <string name="key_invalid">有効な TwinnDroid の鍵ではありません: %1$s</string>
+    <string name="key_invalid">有効な Mikage の鍵ではありません: %1$s</string>
     <string name="backup_title">バックアップと復元</string>
-    <string name="backup_desc">クローン一覧、署名鍵、インポートした APK、アイコン、設定を 1 つのファイルに保存します。TwinnDroid の再インストール後や新しいスマホで復元すれば、クローンは引き続き更新できます。</string>
+    <string name="backup_desc">クローン一覧、署名鍵、インポートした APK、アイコン、設定を 1 つのファイルに保存します。Mikage の再インストール後や新しいスマホで復元すれば、クローンは引き続き更新できます。</string>
     <string name="back_up">バックアップ</string>
     <string name="restore">復元</string>
     <string name="backup_saved">バックアップを保存しました。</string>
@@ -75,18 +75,18 @@
     <string name="backup_restored">復元しました。クローンが戻りました。</string>
     <string name="restore_failed">復元に失敗しました: %1$s</string>
     <string name="about">情報</string>
-    <string name="about_desc">クローンは個別にインストールされる本物のアプリです。TwinnDroid は APK 内のパッケージ名、プロバイダの authority、カスタム権限を書き換え、名前・アイコン・権限の変更を適用してから再署名します。TwinnDroid の中で何かが動くわけではなく、root も不要です。</string>
+    <string name="about_desc">クローンは個別にインストールされる本物のアプリです。Mikage は APK 内のパッケージ名、プロバイダの authority、カスタム権限を書き換え、名前・アイコン・権限の変更を適用してから再署名します。Mikage の中で何かが動くわけではなく、root も不要です。</string>
     <string name="official_build">公式ビルド</string>
     <string name="unofficial_build">非公式ビルド</string>
     <string name="unofficial_build_desc">このコピーは公式の鍵で署名されていないため、GitHub の公式リリースから入手したものではありません。改変されている可能性があります。</string>
     <string name="access_all_files">すべてのファイルへのアクセス</string>
     <string name="access_install_apps">不明なアプリのインストール</string>
     <string name="access_overlay">他のアプリの上に重ねて表示</string>
-    <string name="install_perm_title">TwinnDroid にアプリのインストール権限が必要です</string>
+    <string name="install_perm_title">Mikage にアプリのインストール権限が必要です</string>
     <string name="install_perm_desc">一度許可するか、設定で Shizuku を設定すると確認なしでインストールできます。</string>
     <string name="remove_clone_title">%1$s を削除しますか？</string>
-    <string name="remove_clone_installed">TwinnDroid から削除するだけです。インストール済みのクローンは端末に残るので、不要なら別途アンインストールしてください。</string>
-    <string name="remove_clone_desc">クローンの設定を TwinnDroid から削除します。</string>
+    <string name="remove_clone_installed">Mikage から削除するだけです。インストール済みのクローンは端末に残るので、不要なら別途アンインストールしてください。</string>
+    <string name="remove_clone_desc">クローンの設定を Mikage から削除します。</string>
     <string name="empty_title">クローンはまだありません</string>
     <string name="empty_desc">独自のログイン・名前・アイコンを持つアプリの 2 つ目のコピーを作りましょう。</string>
     <string name="empty_button">最初のクローンを作成</string>
@@ -112,7 +112,7 @@
     <string name="allowed">許可済み</string>
     <string name="not_allowed">未許可</string>
     <string name="open_settings">設定を開く</string>
-    <string name="access_sheet_tip">ヒント: 設定で Shizuku を許可していれば、TwinnDroid がワンタップで付与できます。</string>
+    <string name="access_sheet_tip">ヒント: 設定で Shizuku を許可していれば、Mikage がワンタップで付与できます。</string>
     <string name="err_package_invalid">無効なパッケージ名です</string>
     <string name="err_package_same">元のパッケージとは別の名前にしてください</string>
     <string name="err_package_used">このパッケージは別のクローンが使用中です</string>
@@ -147,7 +147,7 @@
     <string name="advanced">詳細設定</string>
     <string name="debuggable">デバッグ可能</string>
     <string name="debuggable_desc">adb / Android Studio でクローンを調べられるようにします。</string>
-    <string name="resign_note">クローンは TwinnDroid の鍵で再署名されます。自身の署名を確認するアプリや Play Integrity を使うアプリ（多くの銀行アプリ、一部のゲーム、元アプリに紐づく Google ログイン）はログインを拒否することがあります。</string>
+    <string name="resign_note">クローンは Mikage の鍵で再署名されます。自身の署名を確認するアプリや Play Integrity を使うアプリ（多くの銀行アプリ、一部のゲーム、元アプリに紐づく Google ログイン）はログインを拒否することがあります。</string>
     <string name="style">スタイル</string>
     <string name="badge_colour">バッジの色</string>
     <string name="badge_text">バッジの文字（2 文字まで）</string>
@@ -179,7 +179,7 @@
     <string name="fmt_merged">結合</string>
     <string name="fmt_apk_desc">インストール可能な単一ファイル。分割 APK のないアプリ専用です。</string>
     <string name="fmt_merged_desc">分割 APK を 1 つのインストール可能な APK に結合します。再署名されるため元のアプリは更新できません。</string>
-    <string name="fmt_apks_desc">元の分割 APK セット。SAI または TwinnDroid でインストールします。</string>
+    <string name="fmt_apks_desc">元の分割 APK セット。SAI または Mikage でインストールします。</string>
     <string name="fmt_xapk_desc">アプリ情報とアイコン付きの APKPure 形式のパッケージ。</string>
     <string name="fmt_apkm_desc">APKMirror 形式のパッケージ（暗号化なし）。</string>
     <string name="fmt_apk_split_warning">このアプリは分割 APK を使っているため、単一の .apk ではインストールできません。結合 APK を選んでください。</string>
@@ -202,7 +202,7 @@
     <string name="material_you_desc">壁紙の色を使用</string>
     <string name="presets">プリセット</string>
     <string name="match_icon">アプリアイコンも合わせる</string>
-    <string name="match_icon_desc">プリセットに合わせて TwinnDroid のアイコンも切り替えます</string>
+    <string name="match_icon_desc">プリセットに合わせて Mikage のアイコンも切り替えます</string>
     <string name="bg_effects">背景とエフェクト</string>
     <string name="bg_animation">背景アニメーション</string>
     <string name="home_header">ホームのヘッダー</string>
@@ -221,16 +221,16 @@
     <string name="text_size">文字サイズ</string>
     <string name="text_size_hint">システムの文字サイズの %1$d%%</string>
     <string name="app_icon">アプリアイコン</string>
-    <string name="app_icon_desc">アプリ一覧に表示される TwinnDroid のアイコンを選びます。</string>
+    <string name="app_icon_desc">アプリ一覧に表示される Mikage のアイコンを選びます。</string>
     <string name="own_image">自分の画像</string>
-    <string name="own_image_desc">Android ではアプリの本来のアイコンを任意の画像に変えられないため、TwinnDroid はあなたの画像と名前でホーム画面にショートカットを追加します。</string>
+    <string name="own_image_desc">Android ではアプリの本来のアイコンを任意の画像に変えられないため、Mikage はあなたの画像と名前でホーム画面にショートカットを追加します。</string>
     <string name="choose_image_short">画像を選択</string>
     <string name="change_image">画像を変更</string>
     <string name="shortcut_unsupported">お使いのランチャーはショートカットの追加に対応していません。</string>
     <string name="add_home">ホーム画面に追加</string>
     <string name="switch_icon_title">%1$s アイコンに切り替えますか？</string>
-    <string name="switch_icon_desc">新しいアイコンは TwinnDroid を離れたときに適用されます。ホーム画面の TwinnDroid のショートカットが消えることがあるので、アプリ一覧から追加し直してください。</string>
-    <string name="bg_desc">TwinnDroid の画面の背後で再生されるアニメーションです。TwinnDroid が画面に表示されていないときは一時停止します。</string>
+    <string name="switch_icon_desc">新しいアイコンは Mikage を離れたときに適用されます。ホーム画面の Mikage のショートカットが消えることがあるので、アプリ一覧から追加し直してください。</string>
+    <string name="bg_desc">Mikage の画面の背後で再生されるアニメーションです。Mikage が画面に表示されていないときは一時停止します。</string>
     <string name="inspired_morphe">Morphe Patcher にインスパイアされました。</string>
     <string name="preview_bg">背景をプレビュー</string>
     <string name="parallax_desc">スマホを傾けると背景がゆっくり動きます</string>
@@ -289,7 +289,7 @@
     <string name="tab_sandbox">サンドボックス</string>
     <string name="sandbox_title">サンドボックス</string>
     <string name="sandbox_subtitle">Android 自身が隔離する、スマホの中の別スペースです。</string>
-    <string name="sandbox_admin_desc">TwinnDroid がサンドボックスの仕事用プロファイルを作成・管理できるようにします。スマホの他の部分は操作しません。</string>
+    <string name="sandbox_admin_desc">Mikage がサンドボックスの仕事用プロファイルを作成・管理できるようにします。スマホの他の部分は操作しません。</string>
     <string name="sandbox_setup_title">サンドボックスを作成</string>
     <string name="sandbox_setup_desc">サンドボックス内のアプリは専用のストレージ、アカウント、連絡先を持ち、スマホの他の部分を見ることができません。クローンできないアプリも含めて、どのアプリも変更せずに追加でき、クローン可能なアプリならクローンもいくつでも追加できます。Android が短い設定を案内します。</string>
     <string name="sandbox_setup_button">サンドボックスを作成</string>
@@ -342,7 +342,7 @@
     <string name="perm_nearby">付近のデバイス</string>
     <string name="perm_sensors">身体と活動のセンサー</string>
     <string name="sandbox_auto_freeze">自動凍結</string>
-    <string name="sandbox_auto_freeze_desc">画面がロックされるとこのアプリを凍結します。TwinnDroid やショートカットから開くと再び起動します。</string>
+    <string name="sandbox_auto_freeze_desc">画面がロックされるとこのアプリを凍結します。Mikage やショートカットから開くと再び起動します。</string>
     <string name="sandbox_auto_freeze_running">スマホがロックされたらサンドボックスのアプリを凍結します</string>
     <string name="sandbox_skip_playing">音声の再生中はスキップ</string>
     <string name="sandbox_skip_playing_desc">ロック中でも何か再生している間はアプリを動かし続けます。</string>
@@ -351,7 +351,7 @@
     <string name="sandbox_shortcut">ショートカットを追加</string>
     <string name="sandbox_send_files">ファイルを送る</string>
     <string name="sandbox_bring_files">ファイルを取り出す</string>
-    <string name="sandbox_files_saved">サンドボックス内の Download/TwinnDroid に保存しました。</string>
+    <string name="sandbox_files_saved">サンドボックス内の Download/Mikage に保存しました。</string>
     <string name="sandbox_payment">NFC 決済スタブ</string>
     <string name="sandbox_payment_desc">非接触決済の設定を表示させて、サンドボックス内の決済アプリが NFC を使えるようにします。</string>
     <string name="chip_in_sandbox">サンドボックス内</string>
@@ -360,7 +360,7 @@
     <string name="cell_normal">通常のクローン</string>
     <string name="cell_outside">他のアプリと一緒にインストール</string>
     <string name="cell_in_sandbox">サンドボックスにインストール</string>
-    <string name="cell_in_sandbox_desc">TwinnDroid の仕事用プロファイル内で、スマホの他の部分と分けて実行します。</string>
+    <string name="cell_in_sandbox_desc">Mikage の仕事用プロファイル内で、スマホの他の部分と分けて実行します。</string>
     <string name="cell_sandbox_missing">先にサンドボックスタブでサンドボックスを作成してください。</string>
     <string name="cell_harden">このクローンを強化</string>
     <string name="cell_harden_desc">このコピーを他のアプリや他のクローンから隔離します。Android が強制するので、アプリは回避できません。</string>
@@ -383,7 +383,7 @@
     <string name="cell_reinstall_warning">署名鍵の変更や、クローンのサンドボックスへの出し入れには再インストールが必要です。先に古いコピーをアンインストールしてください。データは引き継げません。</string>
     <string name="tamper_try_sandbox">サンドボックスタブを試してください。元のアプリを変更せずに 2 つ目のコピーとして実行します。</string>
     <string name="sandbox_no_answer">サンドボックスが応答しませんでした。仕事用アプリがオンか確認して、もう一度お試しください。</string>
-    <string name="sandbox_files_out">スマホの Download/TwinnDroid に保存しました。</string>
+    <string name="sandbox_files_out">スマホの Download/Mikage に保存しました。</string>
     <string name="sandbox_install_blocked">サンドボックスにアプリのインストール権限が必要です。「この提供元のアプリを許可」をオンにして、もう一度お試しください。</string>
     <string name="tamper_add_to_sandbox">元のアプリをサンドボックスに追加</string>
     <string name="cell_tamper_note">強化してもこのアプリは直りません。変更されたコピーをすべて拒否し、クローンは必ず変更されたコピーです。戻って「元のアプリをサンドボックスに追加」をタップしてください。</string>
@@ -412,8 +412,8 @@
     <string name="sandbox_add_title">サンドボックスに追加</string>
     <string name="sandbox_add_app_desc">すでにあるアプリの、手を加えていないコピー</string>
     <string name="sandbox_add_apk_desc">.apk、.apks、.xapk、.apkm ファイル</string>
-    <string name="sandbox_send_files_desc">サンドボックス内の Download/TwinnDroid にファイルをコピーします</string>
-    <string name="sandbox_bring_files_desc">サンドボックスからあなたの Download/TwinnDroid にファイルをコピーします</string>
+    <string name="sandbox_send_files_desc">サンドボックス内の Download/Mikage にファイルをコピーします</string>
+    <string name="sandbox_bring_files_desc">サンドボックスからあなたの Download/Mikage にファイルをコピーします</string>
     <string name="spaces_new">新しいスペース</string>
     <string name="spaces_default_name">スペース %1$d</string>
     <string name="spaces_create">作成</string>
@@ -429,20 +429,20 @@
     <string name="spaces_full">このスマホではこれ以上スペースを作れません。</string>
     <string name="spaces_failed">うまくいきませんでした: %1$s</string>
     <string name="spaces_add_hint">このスペースに、手を加えていないアプリのコピーを追加します。データは新しい状態から始まります。</string>
-    <string name="lab_title">TwinnDroid Lab（実験的）</string>
+    <string name="lab_title">Mikage Lab（実験的）</string>
     <string name="lab_desc">アプリを自分の中で動かす別のアプリで、数の制限はありません。ただしアプリ同士を分離しません。Lab 内のアプリは互いのデータを読めるので、大切なものは入れないでください。本当に分けたいときはサンドボックスかスペースを使ってください。</string>
     <string name="lab_open">Lab を開く</string>
     <string name="lab_get">Lab を入手</string>
-    <string name="update_in_app">TwinnDroid 内でアップデートをダウンロードしてインストール</string>
+    <string name="update_in_app">Mikage 内でアップデートをダウンロードしてインストール</string>
     <string name="update_in_app_desc">ブラウザを経由しません。ダウンロードは先に公式の署名キーで確認されます。</string>
     <string name="update_downloading">アップデートをダウンロード中…</string>
     <string name="update_checking">ダウンロードを確認中…</string>
     <string name="update_installing">Android に渡しています…</string>
     <string name="update_open_page">リリースページを開く</string>
     <string name="update_err_download">ダウンロードが完了しませんでした。</string>
-    <string name="update_err_signer">ダウンロードが TwinnDroid の公式キーで署名されていないため、インストールしませんでした。</string>
+    <string name="update_err_signer">ダウンロードが Mikage の公式キーで署名されていないため、インストールしませんでした。</string>
     <string name="update_err_older">ダウンロードは今お使いのバージョンより新しくありません。</string>
-    <string name="update_err_unreadable">ダウンロードを TwinnDroid のアップデートとして読み取れませんでした。</string>
+    <string name="update_err_unreadable">ダウンロードを Mikage のアップデートとして読み取れませんでした。</string>
     <string name="update_err_install">Android がアップデートをインストールできませんでした。</string>
     <string name="spaces_pause">再起動まで一時停止</string>
     <string name="spaces_resume">スペースを再開</string>
@@ -457,7 +457,7 @@
     <plurals name="spaces_restore_title">
         <item quantity="other">%1$d 個のスペースを再作成しますか？</item>
     </plurals>
-    <string name="spaces_restore_desc">このバックアップにはスペースが含まれていました。TwinnDroid はスペースを作り直し、このスマホにインストール済みのアプリを追加できます。スペースのデータとログインはバックアップに含まれないので、新しい状態から始まります。Shizuku が必要です。</string>
+    <string name="spaces_restore_desc">このバックアップにはスペースが含まれていました。Mikage はスペースを作り直し、このスマホにインストール済みのアプリを追加できます。スペースのデータとログインはバックアップに含まれないので、新しい状態から始まります。Shizuku が必要です。</string>
     <string name="spaces_restore_skipped">このスマホにインストールされていないため除外しました: %1$s</string>
     <plurals name="spaces_restored">
         <item quantity="other">%1$d 個のスペースを再作成しました。</item>
@@ -468,9 +468,9 @@
     <string name="help_feedback_desc">不具合や要望、動かないアプリはありませんか？ GitHub で教えてください。</string>
     <string name="report_title">問題を報告</string>
     <string name="report_bug">バグ報告</string>
-    <string name="report_bug_desc">TwinnDroid の動作がおかしい。</string>
+    <string name="report_bug_desc">Mikage の動作がおかしい。</string>
     <string name="report_suggestion">提案</string>
-    <string name="report_suggestion_desc">TwinnDroid をよくするためのアイデア。</string>
+    <string name="report_suggestion_desc">Mikage をよくするためのアイデア。</string>
     <string name="report_app">アプリをクローンできない、または起動しない</string>
     <string name="report_app_desc">特定のアプリが、クローン、サンドボックス、スペースで動きません。</string>
     <string name="report_send">送信</string>
@@ -493,7 +493,7 @@
     <string name="report_field_tamper">改ざんスキャンの結果</string>
     <string name="report_field_problem">何がうまくいきませんか？</string>
     <string name="report_field_tried">どこで試しましたか？</string>
-    <string name="report_field_version">TwinnDroid のバージョン</string>
+    <string name="report_field_version">Mikage のバージョン</string>
     <string name="report_field_official">公式ビルドですか？</string>
     <string name="report_field_android">Android のバージョン</string>
     <string name="report_field_phone">スマホの機種</string>
@@ -528,13 +528,13 @@
     <string name="start_try_space">スペースで試す</string>
     <string name="start_try_sandbox">サンドボックスを使う</string>
     <string name="test_launch">テスト起動</string>
-    <string name="lab_getting">TwinnDroid Lab を取得中</string>
-    <string name="lab_downloading">TwinnDroid Lab をダウンロード中…</string>
+    <string name="lab_getting">Mikage Lab を取得中</string>
+    <string name="lab_downloading">Mikage Lab をダウンロード中…</string>
     <string name="lab_err_install">Android が Lab をインストールできませんでした。</string>
     <string name="lab_looking">最新の Lab を探しています…</string>
     <string name="lab_not_attached">Lab はまだ最新リリースに添付されていません。</string>
     <string name="lab_err_signer">ダウンロードしたファイルは Lab の鍵で署名されていないため、インストールしませんでした。</string>
-    <string name="lab_err_unreadable">ダウンロードしたファイルを TwinnDroid Lab として読み取れませんでした。</string>
+    <string name="lab_err_unreadable">ダウンロードしたファイルを Mikage Lab として読み取れませんでした。</string>
     <string name="lab_play_protect">Lab は古いバージョンの Android 向けに作られているため、Play プロテクトで安全でないアプリと表示される可能性が高いです。Lab がほかのアプリを中で動かすには、そうする必要があります。インストールするには、[詳細] をタップしてから [インストールする] をタップしてください。</string>
     <string name="hints_got_it">OK</string>
     <string name="hints_skip">ヒントをスキップ</string>
@@ -553,7 +553,7 @@
     <string name="hint_new_pick_more">このスマホにインストールされているアプリをクローンするか、上のボタンから APK ファイルで始められます。ビルドの前に、名前とアイコンを変えられます。</string>
     <string name="hint_editor_tamper_title">クローン検出</string>
     <string name="hint_editor_tamper_body">このアプリは、クローンだと気づいて起動を拒否することがあります。</string>
-    <string name="hint_editor_tamper_more">銀行アプリや一部のゲームは、改変されていないかを確認します。クローンで動かないときは、代わりに元のアプリをサンドボックスかスペースに入れるか、TwinnDroid Lab で試してください。</string>
+    <string name="hint_editor_tamper_more">銀行アプリや一部のゲームは、改変されていないかを確認します。クローンで動かないときは、代わりに元のアプリをサンドボックスかスペースに入れるか、Mikage Lab で試してください。</string>
     <string name="hint_editor_build_title">クローンをビルド</string>
     <string name="hint_editor_build_body">クローンをビルドしてインストールします。</string>
     <string name="hint_editor_build_more">アプリには新しいパッケージ名と署名が付くので、元のアプリには触れません。いつでも戻って変更し、もう一度ビルドできます。</string>
@@ -596,7 +596,7 @@
     <string name="whats_new_full">変更履歴の全文</string>
     <string-array name="whats_new_latest">
         <item>軽くなったスペース：新しいスペースに YouTube、カメラ、ギャラリーなどのプリインストールアプリのコピーが入らなくなりました。前からあるスペースでは、スペースのメニューの「余分なアプリを削除」を使ってください。</item>
-        <item>更新の通知：TwinnDroid が更新を自分でダウンロードする設定でなければ、新しいバージョンが出たときに通知を1回送ります。</item>
+        <item>更新の通知：Mikage が更新を自分でダウンロードする設定でなければ、新しいバージョンが出たときに通知を1回送ります。</item>
         <item>アプリを追加の一覧：サンドボックスで、一部分だけでなくどこからでもスクロールできるようになりました。</item>
         <item>クローンの更新通知がお使いの言語で表示されるようになりました。</item>
     </string-array>
@@ -605,10 +605,10 @@
         <item>スペースのアプリへのショートカット：アプリのメニューから追加するか、ランチャーのサンドボックスのアプリから追加できます。</item>
         <item>スペースのさらなる機能：エディターから元のアプリをスペースにインストールでき、再起動までスペースを一時停止できます。</item>
         <item>問題を報告：設定 → ヘルプとフィードバックを開くと、アプリ、バージョン、スマホの情報が入力済みの GitHub フォームが開きます。GitHub で送信するまで何も送られません。</item>
-        <item>アプリ内アップデート：初期設定ではオフです。設定 → アップデートでオンにすると、TwinnDroid が公式アップデートをダウンロードし、私の鍵で署名されているか確認してから、Android が確認を出します。</item>
+        <item>アプリ内アップデート：初期設定ではオフです。設定 → アップデートでオンにすると、Mikage が公式アップデートをダウンロードし、私の鍵で署名されているか確認してから、Android が確認を出します。</item>
         <item>アプリ内で Lab を入手：アプリ内アップデートと同じスイッチを使い、Android のインストーラーが開く前に Lab 自身の鍵を確認します。</item>
         <item>なぜ起動しない？：クローンのメニューと、ビルド後のテスト起動にあります。クローンを数秒間実行し、なぜ閉じたのかを平易な言葉で教えてくれます。</item>
-        <item>TwinnDroid Lab：実験的な別アプリで、別ダウンロードです。Lab で開くリンクがあります。</item>
+        <item>Mikage Lab：実験的な別アプリで、別ダウンロードです。Lab で開くリンクがあります。</item>
         <item>初回ヒント：新規インストールでは、画面ごとに一度だけ表示されます。いつでもスキップでき、設定 → ヘルプとフィードバック → ヒントをもう一度表示で元に戻せます。</item>
         <item>起動アニメーション：テーマの色の短いイントロです。外観か設定のメイン画面で、オフ、高速、標準から選べます。</item>
         <item>新機能：このリストが、設定の中にあります。</item>

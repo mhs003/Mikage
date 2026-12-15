@@ -8,28 +8,28 @@ plugins {
 }
 
 android {
-    namespace = "com.twinndroid"
+    namespace = "dev.alge.mikage"
     compileSdk = 36
     buildToolsVersion = "36.0.0"
 
     defaultConfig {
-        applicationId = "com.twinndroid"
+        applicationId = "dev.alge.mikage"
         minSdk = 26
         targetSdk = 36
         versionCode = 15
         versionName = "3.0.1"
     }
 
-    // Release key: keystore.properties next to the project, in ~/.twinndroid-signing/, or TWINN_KEYSTORE_* env vars.
+    // Release key: keystore.properties next to the project, in ~/.mikage-signing/, or MIKAGE_KEYSTORE_* env vars.
     // Never committed. Without it, release builds fall back to the debug key.
     val keyProps = Properties().apply {
-        listOf(rootProject.file("keystore.properties"), File(System.getProperty("user.home"), ".twinndroid-signing/keystore.properties"))
+        listOf(rootProject.file("keystore.properties"), File(System.getProperty("user.home"), ".mikage-signing/keystore.properties"))
             .firstOrNull { it.exists() }?.inputStream()?.use { load(it) }
-        System.getenv("TWINN_KEYSTORE_FILE")?.let {
+        System.getenv("MIKAGE_KEYSTORE_FILE")?.let {
             this["storeFile"] = it
-            this["storePassword"] = System.getenv("TWINN_KEYSTORE_PASSWORD")
-            this["keyAlias"] = System.getenv("TWINN_KEY_ALIAS") ?: "twinndroid"
-            this["keyPassword"] = System.getenv("TWINN_KEY_PASSWORD") ?: System.getenv("TWINN_KEYSTORE_PASSWORD")
+            this["storePassword"] = System.getenv("MIKAGE_KEYSTORE_PASSWORD")
+            this["keyAlias"] = System.getenv("MIKAGE_KEY_ALIAS") ?: "mikage"
+            this["keyPassword"] = System.getenv("MIKAGE_KEY_PASSWORD") ?: System.getenv("MIKAGE_KEYSTORE_PASSWORD")
         }
     }
     signingConfigs {
@@ -126,7 +126,7 @@ dependencies {
 
 tasks.withType<Test>().configureEach {
     // Forward the engine test inputs (see CloneEngineTest)
-    listOf("TWINN_TEST_APKS", "TWINN_TEST_PKG").forEach { k -> System.getenv(k)?.let { environment(k, it) } }
+    listOf("MIKAGE_TEST_APKS", "MIKAGE_TEST_PKG").forEach { k -> System.getenv(k)?.let { environment(k, it) } }
     testLogging { showStandardStreams = true; events("passed", "failed", "skipped") }
     outputs.upToDateWhen { false }
 }
