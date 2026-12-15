@@ -1,8 +1,9 @@
-# Signs Mikage and publishes the APK as a GitHub Release.
+# Signs Mikage and publishes it as a GitHub Release.
 #
-# Runs when you push a version tag (`git tag v4.0.0 && git push origin v4.0.0`), so
-# only releases you choose become releases. Every commit on main is still checked
-# by the Build workflow. You can also run it by hand from the Actions tab.
+# Runs on every push to main. It reads versionName from app/build.gradle.kts and
+# compares it with the newest existing v<version> tag: if the version was bumped,
+# it tags that commit, builds, signs and publishes Mikage.apk. If not, it stops
+# after the check and does nothing.
 #
 # The release is signed with Mikage's release key, which lives in two repository
 # secrets: MIKAGE_KEYSTORE_BASE64 (the .jks file, base64-encoded) and
@@ -11,18 +12,54 @@ name: Release
 
 on:
   push:
-    tags: ['v*']
+    branches: [main]
   workflow_dispatch:
 
 permissions:
-  contents: write # create the release and upload the APK to it
+  contents: write # create the tag, the release, and upload the APK
 
 concurrency:
-  group: release-${{ github.ref }}
+  group: release
   cancel-in-progress: false
 
 jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    outputs:
+      release: ${{ steps.version.outputs.release }}
+      version: ${{ steps.version.outputs.version }}
+      tag: ${{ steps.version.outputs.tag }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Is this commit a new version?
+        id: version
+        run: |
+          version=$(sed -n 's/^ *versionName *= *"\(.*\)"/\1/p' app/build.gradle.kts | head -1)
+          if [ -z "$version" ]; then
+            echo "::error::Couldn't read versionName from app/build.gradle.kts."
+            exit 1
+          fi
+          echo "version=$version" >> "$GITHUB_OUTPUT"
+          echo "app/build.gradle.kts says versionName $version."
+
+          # The highest v<version> tag that exists, version-wise (not alphabetically).
+          latest=$(git ls-remote --tags --refs origin 'refs/tags/v*' \
+            | sed 's#.*refs/tags/v##' | sort -V | tail -1)
+          echo "Newest existing release tag: ${latest:-none}."
+          if [ "$version" = "$latest" ]; then
+            echo "release=false" >> "$GITHUB_OUTPUT"
+            echo "versionName hasn't changed, so there's nothing to release."
+          else
+            echo "release=true" >> "$GITHUB_OUTPUT"
+            echo "tag=v$version" >> "$GITHUB_OUTPUT"
+            echo "Releasing Mikage $version."
+          fi
+
   release:
+    needs: check
+    if: needs.check.outputs.release == 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:
@@ -69,22 +106,34 @@ jobs:
             exit 1
           fi
 
-      - name: Publish the release
-        if: startsWith(github.ref, 'refs/tags/v')
+      - name: Tag and publish the release
         env:
           GH_TOKEN: ${{ github.token }}
-          TAG: ${{ github.ref_name }}
+          TAG: ${{ needs.check.outputs.tag }}
+          VERSION: ${{ needs.check.outputs.version }}
         run: |
           cp app/build/outputs/apk/release/app-release.apk "$RUNNER_TEMP/Mikage.apk"
-          # The tag's own notes come from the CHANGELOG when there's a section for it, else from commits.
+          # A tag with the same name shouldn't exist, but don't fail if a rerun finds one.
+          if gh release view "$TAG" >/dev/null 2>&1; then
+            echo "::error::Release $TAG already exists."
+            exit 1
+          fi
           gh release create "$TAG" "$RUNNER_TEMP/Mikage.apk#Mikage.apk" \
-            --title "Mikage ${TAG#v}" \
-            --generate-notes \
+            --target "$GITHUB_SHA" \
+            --title "Mikage $VERSION" \
+            --notes "Mikage $VERSION. What changed is in [CHANGELOG.md](https://github.com/$GITHUB_REPOSITORY/blob/main/CHANGELOG.md). The APK is signed with Mikage's release key; its fingerprint is in [SECURITY.md](https://github.com/$GITHUB_REPOSITORY/blob/main/SECURITY.md)." \
             --verify-tag
 
-      - name: Keep the APK for manual runs
-        if: github.ref_type != 'tag'
-        uses: actions/upload-artifact@v4
-        with:
-          name: Mikage-release-apk
-          path: app/build/outputs/apk/release/app-release.apk
+      - name: Build the source archive for this version
+        run: |
+          mkdir -p "$RUNNER_TEMP/src"
+          git archive --format=zip --prefix="Mikage-${{ needs.check.outputs.version }}/" \
+            -o "$RUNNER_TEMP/Mikage-${{ needs.check.outputs.version }}-source.zip" HEAD
+
+      - name: Attach the source archive (GPLv3)
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ needs.check.outputs.tag }}
+        run: |
+          # Section 6 of the GPL: whoever distributes the binary offers the matching source.
+          gh release upload "$TAG" "$RUNNER_TEMP/Mikage-${{ needs.check.outputs.version }}-source.zip" --clobber

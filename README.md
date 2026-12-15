@@ -368,14 +368,13 @@ Where things live (under `app/src/main/java/dev/alge/mikage/`):
 
 Every push to `main` and every pull request runs the **Build** workflow: it builds a debug APK and runs the tests and lint, and uploads nothing.
 
-A release is made by pushing a version tag. Pushing `v4.0.0` runs the **Release** workflow, which signs `Mikage.apk` with Mikage's release key and publishes it as a GitHub Release:
+A release happens on `main` itself. On each push, the **Release** workflow reads `versionName` from `app/build.gradle.kts` and compares it with the newest `v<version>` tag. If it's the same, the workflow stops after the check and does nothing. If it's higher, it tags that commit, builds, signs `Mikage.apk` with Mikage's release key, and publishes a GitHub Release with the APK and a source archive:
 
-```bash
-git tag v4.0.0
-git push origin v4.0.0
-```
+1. Bump `versionCode` and `versionName` in `app/build.gradle.kts`.
+2. Add the entry to `CHANGELOG.md`.
+3. Commit and push to `main`. The version is released automatically.
 
-Bump `versionCode` and `versionName` in `app/build.gradle.kts` first, and add the entry to `CHANGELOG.md`. The workflow refuses to publish an APK unless it's signed with Mikage's key (the SHA-256 in [SECURITY.md](SECURITY.md)), so a misconfigured secret fails loudly instead of shipping a wrong key.
+The workflow refuses to publish an APK unless it's signed with Mikage's key (the SHA-256 in [SECURITY.md](SECURITY.md)), so a misconfigured secret fails loudly instead of shipping a wrong key. Each release also carries a `Mikage-<version>-source.zip` of the exact commit, since the GPL requires the source to be offered with the binary.
 
 The key is kept out of the repository. Two GitHub repository secrets hold it:
 
@@ -384,7 +383,7 @@ The key is kept out of the repository. Two GitHub repository secrets hold it:
 | `MIKAGE_KEYSTORE_BASE64` | `base64 -w0 mikage-release.jks` |
 | `MIKAGE_KEYSTORE_PASSWORD` | the keystore and key password (alias `mikage`) |
 
-You can also run the Release workflow by hand from the Actions tab; it builds and signs the APK and keeps it as a workflow artifact instead of publishing it.
+You can also run the Release workflow by hand from the Actions tab, but it uses the same version check, so it only releases when `versionName` is ahead of the newest tag.
 
 </details>
 
