@@ -8,12 +8,17 @@ Copies on other sites weren't uploaded by me and may be old or modified. Mikage 
 
 ## Checking your copy is official
 
-Every Mikage release is signed with Mikage's release key. Its SHA-256 certificate fingerprint will be listed here once the first release is signed with it.
+Every Mikage release is signed with Mikage's release key:
 
-Until then, here is how Mikage decides:
+```
+CN=Monzurul Hasan, O=Alge.dev, OU=alge.dev, L=Dhaka, ST=Dhaka, C=BD
+SHA-256  D6:A2:D6:A8:5B:FA:ED:79:A2:E8:D9:10:F6:02:E7:88:C2:1E:94:88:02:D8:E9:53:B3:39:C2:F9:3C:90:8F:EF
+```
+
+Here is how Mikage decides:
 
 - **In the app:** **Settings → About** shows **Official build** with a tick when the running copy is signed with a real key, and **Unofficial build** when it's a plain debug build whose key is public. Mikage reads its own signer to decide, so its in-app updater always checks a download against the key of the copy that's running, whichever key that is.
-- **On a computer:** `apksigner verify --print-certs Mikage.apk` and compare the `SHA-256 digest` line with the fingerprint published on the release page.
+- **On a computer:** `apksigner verify --print-certs Mikage.apk` and compare the `SHA-256 digest` line with the fingerprint above. It's the key every release is signed with, so it stays the same from one update to the next.
 
 Android also won't let a differently signed copy install over an official one, so if an "update" from somewhere else refuses to install, that's why.
 
