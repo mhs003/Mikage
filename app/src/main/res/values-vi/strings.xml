@@ -595,10 +595,9 @@
     <string name="whats_new_removed_h">Đã gỡ</string>
     <string name="whats_new_full">Nhật ký thay đổi đầy đủ</string>
     <string-array name="whats_new_latest">
-        <item>Không gian gọn hơn: không gian mới không còn kèm bản sao của mọi ứng dụng có sẵn như YouTube, Máy ảnh và Thư viện. Với không gian cũ, dùng Gỡ ứng dụng thừa trong menu của không gian.</item>
-        <item>Thông báo cập nhật: nếu Mikage không được đặt để tự tải bản cập nhật, nó gửi một thông báo khi có phiên bản mới.</item>
-        <item>Danh sách Thêm ứng dụng: trong sandbox giờ cuộn được từ bất kỳ chỗ nào, không chỉ một phần.</item>
-        <item>Thông báo cập nhật bản sao giờ hiện bằng ngôn ngữ của bạn.</item>
+        <item>Mikage: ứng dụng giờ tên là Mikage, với gói, biểu tượng và khóa phát hành riêng. Các bản sao của bạn vẫn giữ nguyên.</item>
+        <item>Cập nhật: Mikage giờ tự kiểm tra và cài các bản phát hành của chính nó, được ký bằng khóa riêng, thay vì tìm TwinnDroid.</item>
+        <item>Lab đang tắt vì chưa được phát hành kèm Mikage. Mọi thứ khác vẫn hoạt động như cũ.</item>
     </string-array>
     <string-array name="whats_new_added">
         <item>Không gian: tab Sandbox có thể tạo thêm không gian trên điện thoại cho phép. Ứng dụng vào nguyên bản cùng dữ liệu riêng, nên các ứng dụng từ chối bản sao vẫn chạy được nhiều lần.</item>

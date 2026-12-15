@@ -595,10 +595,9 @@
     <string name="whats_new_removed_h">Dihapus</string>
     <string name="whats_new_full">Changelog lengkap</string>
     <string-array name="whats_new_latest">
-        <item>Ruang lebih ringan: ruang baru tidak lagi berisi salinan setiap aplikasi bawaan, seperti YouTube, Kamera, dan Galeri. Untuk ruang lama, pakai Hapus aplikasi tambahan di menu ruang.</item>
-        <item>Notifikasi pembaruan: jika Mikage tidak diatur untuk mengunduh pembaruan sendiri, ia mengirim satu notifikasi saat versi baru keluar.</item>
-        <item>Daftar Tambah aplikasi: di sandbox sekarang bisa digulir dari mana saja, bukan hanya dari satu bagian.</item>
-        <item>Notifikasi pembaruan klon sekarang dalam bahasamu.</item>
+        <item>Mikage: aplikasinya sekarang bernama Mikage, dengan paket, ikon dan kunci rilisnya sendiri. Klon kamu tetap di tempatnya.</item>
+        <item>Pembaruan: Mikage kini memeriksa dan memasang rilis miliknya sendiri, ditandatangani dengan kuncinya sendiri, alih-alih mencari TwinnDroid.</item>
+        <item>Lab dimatikan, karena belum ikut dalam Mikage. Yang lain berjalan seperti biasa.</item>
     </string-array>
     <string-array name="whats_new_added">
         <item>Ruang: tab Sandbox bisa membuat ruang tambahan di ponsel yang mengizinkannya. Aplikasi masuk tanpa diubah dan dengan datanya sendiri, jadi aplikasi yang menolak klon tetap bisa dijalankan lebih dari sekali.</item>

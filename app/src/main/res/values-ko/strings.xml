@@ -595,10 +595,9 @@
     <string name="whats_new_removed_h">제거됨</string>
     <string name="whats_new_full">전체 변경 내역</string>
     <string-array name="whats_new_latest">
-        <item>더 가벼운 공간: 새 공간에 YouTube, 카메라, 갤러리 같은 기본 앱의 복사본이 더 이상 들어가지 않아요. 예전 공간은 공간 메뉴의 추가 앱 제거를 사용하세요.</item>
-        <item>업데이트 알림: Mikage가 업데이트를 직접 다운로드하도록 설정되어 있지 않으면, 새 버전이 나올 때 알림을 한 번 보내요.</item>
-        <item>앱 추가 목록: 샌드박스에서 이제 한 부분만이 아니라 어디서든 스크롤돼요.</item>
-        <item>클론 업데이트 알림이 이제 사용자 언어로 표시돼요.</item>
+        <item>Mikage: 앱 이름이 Mikage로 바뀌었고, 자체 패키지, 아이콘, 릴리스 키를 사용합니다. 클론은 그대로 유지됩니다.</item>
+        <item>업데이트: 이제 Mikage는 TwinnDroid를 찾는 대신 자체 키로 서명된 자체 릴리스만 확인하고 설치합니다.</item>
+        <item>Lab은 아직 Mikage에 포함되지 않아 꺼져 있습니다. 나머지는 모두 이전과 같습니다.</item>
     </string-array>
     <string-array name="whats_new_added">
         <item>공간: 지원하는 휴대폰에서는 샌드박스 탭에서 추가 공간을 만들 수 있습니다. 앱이 변경 없이 자기만의 데이터와 함께 들어가므로, 클론을 거부하는 앱도 여러 번 실행할 수 있어요.</item>

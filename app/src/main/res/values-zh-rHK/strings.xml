@@ -595,10 +595,9 @@
     <string name="whats_new_removed_h">移除</string>
     <string name="whats_new_full">完整更新日誌</string>
     <string-array name="whats_new_latest">
-        <item>更輕嘅空間：新空間唔會再自帶每個內置 App 嘅副本，例如 YouTube、相機同相簿。舊空間可以喺空間選單用移除多餘 App。</item>
-        <item>更新提示：如果 Mikage 冇設定自己下載更新，有新版本嗰陣會發一個通知。</item>
-        <item>加 App 列表：喺沙盒入面而家喺任何位置都可以捲動，唔止一部分。</item>
-        <item>分身 更新通知而家用你嘅語言。</item>
+        <item>Mikage：應用程式現在叫 Mikage，有自己的套件名稱、圖示和發佈金鑰。你的分身維持不變。</item>
+        <item>更新：Mikage 現在會檢查並安裝由自己金鑰簽署的 Mikage 版本，而不再尋找 TwinnDroid。</item>
+        <item>Lab 已關閉，因為它尚未隨 Mikage 一同發佈。其他一切照常。</item>
     </string-array>
     <string-array name="whats_new_added">
         <item>空間：喺容許嘅手機上，沙盒分頁可以建立額外嘅空間。應用程式原樣放入，並帶住自己嘅資料，所以唔肯俾人複製嘅應用程式都可以執行多次。</item>

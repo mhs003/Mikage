@@ -599,10 +599,9 @@
     <string name="whats_new_removed_h">Removed</string>
     <string name="whats_new_full">Full changelog</string>
     <string-array name="whats_new_latest">
-        <item>Lighter spaces: new spaces no dey come with copy of every built-in app again, like YouTube, Camera and Gallery. For old spaces, use Comot extra apps for di space menu.</item>
-        <item>Update ping: if Mikage no dey set to download updates by itself, e go send one notification when new version comot.</item>
-        <item>Add app list: for di sandbox, e dey scroll from anywhere on top am now, no be only one part.</item>
-        <item>Clone update notifications dey for your language now.</item>
+        <item>Mikage: the app name na Mikage now, with im own package, icon and release key. Your clones dey stay where dem dey.</item>
+        <item>Updates: Mikage now dey check and install im own releases, wey im own key sign, instead of looking for TwinnDroid.</item>
+        <item>Lab dey off, because e no dey ship with Mikage yet. Everything else dey work the same.</item>
     </string-array>
     <string-array name="whats_new_added">
         <item>Spaces: the Sandbox tab fit make extra spaces for phones wey allow am. Apps dey enter as dem be with their own data, so apps wey refuse clone fit still run more than once.</item>

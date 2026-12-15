@@ -2,7 +2,15 @@
 
 Everything that's changed in Mikage, newest first. You can grab any version's APK from the [Releases](../../releases) page.
 
-The entries below from 3.0.1 down are the history Mikage inherited from [TwinnDroid](https://github.com/starlightjulie/TwinnDroid), the project it's forked from, exactly as that project shipped it. Mikage's own changes start with the next release.
+The entries below from 3.0.1 down are the history Mikage inherited from [TwinnDroid](https://github.com/starlightjulie/TwinnDroid), the project it's forked from, exactly as that project shipped it. Mikage's own changes start with 4.0.0.
+
+## 4.0.0
+
+- **This is Mikage.** The app is now called Mikage, with its own package name (`dev.alge.mikage`), icon and release key, and it's maintained separately from TwinnDroid. Cloning, the sandbox, spaces, themes, backups and all 23 languages work as before.
+- **Its own updates.** Mikage checks for Mikage releases and installs them only when they're signed with Mikage's key. Settings → About shows **Official build** on a signed copy, and the update buttons check against the key on the phone.
+- **Mikage's own colours and name** run through the app: the theme preset and matching icon, the opening animation, the notifications and the settings text.
+- **Nothing from the old app carries over automatically.** Because the package name changed, this installs alongside TwinnDroid rather than over it, and it doesn't see TwinnDroid's clones. Back up in TwinnDroid and restore in Mikage to bring your clones and signing key across.
+- **Lab is switched off for now.** It's a separate companion app that isn't shipped with Mikage yet, so its buttons are hidden.
 
 ## 3.0.1
 

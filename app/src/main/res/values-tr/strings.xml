@@ -599,10 +599,9 @@
     <string name="whats_new_removed_h">Kaldırıldı</string>
     <string name="whats_new_full">Tam değişiklik günlüğü</string>
     <string-array name="whats_new_latest">
-        <item>Daha hafif alanlar: Yeni alanlar artık YouTube, Kamera ve Galeri gibi her yerleşik uygulamanın bir kopyasıyla gelmiyor. Eski alanlar için alanın menüsündeki Fazla uygulamaları kaldır\'ı kullan.</item>
-        <item>Güncelleme bildirimi: Mikage güncellemeleri kendisi indirecek şekilde ayarlı değilse, yeni sürüm çıktığında bir bildirim gönderir.</item>
-        <item>Uygulama ekle listesi: Sandbox\'ta artık yalnızca bir kısmından değil, her yerinden kayıyor.</item>
-        <item>Klon güncelleme bildirimleri artık senin dilinde.</item>
+        <item>Mikage: uygulamanın adı artık Mikage, kendi paketi, simgesi ve sürüm anahtarı var. Kopyalarınız yerinde kalır.</item>
+        <item>Güncellemeler: Mikage artık TwinnDroid\'ü aramak yerine kendi anahtarıyla imzalanmış kendi sürümlerini denetleyip kuruyor.</item>
+        <item>Lab kapalı, çünkü henüz Mikage ile birlikte gelmiyor. Diğer her şey aynı çalışıyor.</item>
     </string-array>
     <string-array name="whats_new_added">
         <item>Alanlar: Korumalı alan sekmesi, izin veren telefonlarda ek alanlar oluşturabilir. Uygulamalar kendi verileriyle ve değiştirilmeden girer, böylece klonu reddeden uygulamalar da birden fazla kez çalışabilir.</item>

@@ -599,10 +599,9 @@
     <string name="whats_new_removed_h">Entfernt</string>
     <string name="whats_new_full">Vollständiges Changelog</string>
     <string-array name="whats_new_latest">
-        <item>Schlankere Bereiche: Neue Bereiche bekommen keine Kopie jeder vorinstallierten App mehr, etwa YouTube, Kamera und Galerie. Für ältere Bereiche gibt es Zusätzliche Apps entfernen im Menü des Bereichs.</item>
-        <item>Update-Hinweis: Wenn Mikage Updates nicht selbst herunterlädt, schickt es eine Benachrichtigung, sobald eine neue Version da ist.</item>
-        <item>App-hinzufügen-Liste: In der Sandbox scrollt sie jetzt von überall aus, nicht nur in einem Teil.</item>
-        <item>Benachrichtigungen zu Klon-Updates sind jetzt in deiner Sprache.</item>
+        <item>Mikage: Die App heißt jetzt Mikage, mit eigenem Paketnamen, eigener Ikone und eigenem Releaseschlüssel. Deine Klone bleiben, wo sie sind.</item>
+        <item>Updates: Mikage prüft und installiert jetzt seine eigenen Releases, signiert mit seinem eigenen Schlüssel, statt nach TwinnDroid zu suchen.</item>
+        <item>Lab ist abgeschaltet, weil es noch nicht mit Mikage ausgeliefert wird. Alles andere funktioniert wie bisher.</item>
     </string-array>
     <string-array name="whats_new_added">
         <item>Bereiche: Der Sandbox-Tab kann auf Handys, die es erlauben, zusätzliche Bereiche anlegen. Apps kommen unverändert mit eigenen Daten hinein, sodass auch Apps, die Klone ablehnen, mehrfach laufen können.</item>

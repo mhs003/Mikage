@@ -599,10 +599,9 @@
     <string name="whats_new_removed_h">Eliminado</string>
     <string name="whats_new_full">Registro de cambios completo</string>
     <string-array name="whats_new_latest">
-        <item>Espacios más ligeros: los espacios nuevos ya no traen una copia de cada app preinstalada, como YouTube, Cámara y Galería. Para los espacios anteriores, usa Quitar apps de sobra en el menú del espacio.</item>
-        <item>Aviso de actualización: si Mikage no está configurado para descargar las actualizaciones por sí mismo, envía una notificación cuando sale una versión nueva.</item>
-        <item>Lista de Añadir app: en el sandbox ahora se desplaza desde cualquier parte, no solo desde una zona.</item>
-        <item>Las notificaciones de actualización de clones ahora están en tu idioma.</item>
+        <item>Mikage: la app ahora se llama Mikage, con su propio paquete, icono y clave de publicación. Tus clones siguen donde están.</item>
+        <item>Actualizaciones: Mikage ahora comprueba e instala sus propias versiones, firmadas con su propia clave, en lugar de buscar TwinnDroid.</item>
+        <item>Lab está desactivado, porque todavía no se distribuye con Mikage. Todo lo demás funciona igual.</item>
     </string-array>
     <string-array name="whats_new_added">
         <item>Espacios: la pestaña Sandbox puede crear espacios extra en los teléfonos que lo permiten. Las apps entran sin cambios y con sus propios datos, así que las que rechazan los clones pueden ejecutarse más de una vez.</item>
