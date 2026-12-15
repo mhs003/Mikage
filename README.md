@@ -374,6 +374,8 @@ A release happens on `main` itself. On each push, the **Release** workflow reads
 2. Add the entry to `CHANGELOG.md`.
 3. Commit and push to `main`. The version is released automatically.
 
+Each release carries `app-release.apk` (works on any phone), `app-<abi>-release.apk` for each CPU type (`arm64-v8a`, `armeabi-v7a`, `x86`, `x86_64`), `app-debug.apk` for testing, `SHA256SUMS.txt` with a checksum of each APK, and the source archive.
+
 The workflow refuses to publish an APK unless it's signed with Mikage's key (the SHA-256 in [SECURITY.md](SECURITY.md)), so a misconfigured secret fails loudly instead of shipping a wrong key. Each release also carries a `Mikage-<version>-source.zip` of the exact commit, since the GPL requires the source to be offered with the binary.
 
 The key is kept out of the repository. Two GitHub repository secrets hold it:

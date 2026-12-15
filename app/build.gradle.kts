@@ -16,8 +16,8 @@ android {
         applicationId = "dev.alge.mikage"
         minSdk = 26
         targetSdk = 36
-        versionCode = 18
-        versionName = "4.0.2"
+        versionCode = 19
+        versionName = "4.0.3"
 
         // Lab is a separate, experimental project that isn't shipped with Mikage yet. With it off,
         // the Get Lab / Open in Lab buttons are hidden and nothing can download Lab's APK.
@@ -88,12 +88,18 @@ android {
         abortOnError = false
         disable += setOf("QueryAllPackagesPermission", "RequestInstallPackagesPolicy")
     }
-}
 
-// Prints the Android SDK path this build uses, for tools outside Gradle (see the release workflow).
-tasks.register("printSdkDir") {
-    val sdk = android.sdkDirectory.absolutePath
-    doLast { println(sdk) }
+    // One APK per architecture (app-<abi>-release.apk) alongside the universal build, so each phone
+    // gets only its own native libraries. Mikage has little native code of its own, but the few
+    // libraries that ship some would otherwise stow every ABI in one APK.
+    splits {
+        abi {
+            isEnable = true
+            reset()
+            include("armeabi-v7a", "arm64-v8a", "x86", "x86_64")
+            isUniversalApk = true
+        }
+    }
 }
 
 // Any JDK 17 or newer may compile (a newer one targeting Java 17 is fine; see compileOptions).

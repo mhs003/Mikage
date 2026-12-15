@@ -4,6 +4,11 @@ Everything that's changed in Mikage, newest first. You can grab any version's AP
 
 The entries below from 3.0.1 down are the history Mikage inherited from [TwinnDroid](https://github.com/starlightjulie/TwinnDroid), the project it's forked from, exactly as that project shipped it. Mikage's own changes start with 4.0.0.
 
+## 4.0.3
+
+- **One APK per phone.** Each release now has `app-release.apk` for any phone, plus `app-arm64-v8a-release.apk`, `app-armeabi-v7a-release.apk`, `app-x86-release.apk` and `app-x86_64-release.apk` for each CPU type, and `app-debug.apk` for testing. `SHA256SUMS.txt` has a checksum for every file. Mikage has very little native code, so the per-CPU builds are only a few kilobytes smaller.
+- **The first release that installs over 4.0.2.** No app changes this time; versions up to 4.0.2 were published with the same key, so they update normally.
+
 ## 4.0.2
 
 - **The first Mikage you can install from GitHub.** 4.0.1 was built and signed but the release check on GitHub couldn't find the Android signing tool, so no release was published for it. This fixes how the check finds it, so the APK is now published and can be installed.
