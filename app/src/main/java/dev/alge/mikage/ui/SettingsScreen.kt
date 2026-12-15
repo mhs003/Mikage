@@ -47,6 +47,9 @@ import androidx.compose.ui.text.font.FontFamily
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import androidx.compose.foundation.layout.size
+import android.content.ClipData
+import android.content.ClipboardManager
+import androidx.compose.material.icons.rounded.ContentCopy
 import androidx.compose.material.icons.rounded.LocalCafe
 import androidx.compose.material.icons.rounded.Translate
 import androidx.compose.material.icons.rounded.Verified
@@ -240,7 +243,22 @@ fun SettingsScreen(vm: MainViewModel) {
                     style = MaterialTheme.typography.bodyMedium,
                 )
                 Spacer(Modifier.height(8.dp))
-                Text("SHA-256", style = MaterialTheme.typography.labelMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                Row(verticalAlignment = Alignment.CenterVertically) {
+                    Text(
+                        stringResource(R.string.fingerprint_title),
+                        style = MaterialTheme.typography.labelMedium,
+                        color = MaterialTheme.colorScheme.onSurfaceVariant,
+                        modifier = Modifier.weight(1f),
+                    )
+                    // The fingerprint is long and hard to select by hand, so offer it ready to copy.
+                    IconButton(onClick = {
+                        val clipboard = context.getSystemService(ClipboardManager::class.java)
+                        clipboard.setPrimaryClip(ClipData.newPlainText("SHA-256", fingerprint))
+                        Toast.makeText(context, R.string.fingerprint_copied, Toast.LENGTH_SHORT).show()
+                    }) {
+                        Icon(Icons.Rounded.ContentCopy, stringResource(R.string.fingerprint_copy), Modifier.size(18.dp))
+                    }
+                }
                 Text(fingerprint, fontFamily = FontFamily.Monospace, fontSize = 11.sp, lineHeight = 14.sp)
                 Spacer(Modifier.height(12.dp))
                 ButtonRow {
@@ -266,6 +284,7 @@ fun SettingsScreen(vm: MainViewModel) {
                 Text(stringResource(R.string.help_feedback_desc), style = MaterialTheme.typography.bodyMedium)
                 Spacer(Modifier.height(12.dp))
                 ButtonRow {
+                    // Start on the choice of bug / suggestion / app, not on a blank bug report.
                     OutlinedButton(onClick = { reporting = true }) { Text(stringResource(R.string.report_title)) }
                     OutlinedButton(onClick = {
                         HintPrefs(context).apply { reset(); decided = true; enabled = true }

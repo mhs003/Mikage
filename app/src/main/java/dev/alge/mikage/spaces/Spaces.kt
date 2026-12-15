@@ -8,6 +8,7 @@ import android.os.Process
 import android.os.UserHandle
 import android.os.UserManager
 import androidx.core.content.edit
+import dev.alge.mikage.install.ShellArgs
 import dev.alge.mikage.install.ShizukuInstaller
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
@@ -121,11 +122,15 @@ object Spaces {
      */
     suspend fun adopt(context: Context): Int = withContext(Dispatchers.IO) {
         val known = load(context).map { it.userId }.toSet()
-        val found = ShizukuInstaller.shell(context).listSpaces().lines().mapNotNull { line ->
+        // Shizuku can be gone by now (it stops on every reboot), so a failed call means "nothing found".
+        val listing = runCatching { ShizukuInstaller.shell(context).listSpaces() }.getOrNull()
+        if (listing == null || listing.startsWith("Failure")) return@withContext 0
+        val found = listing.lines().mapNotNull { line ->
             val parts = line.split('|')
-            val id = parts.getOrNull(0)?.toIntOrNull() ?: return@mapNotNull null
-            val number = parts.getOrNull(1)?.toIntOrNull() ?: 0
-            val apps = parts.getOrNull(2).orEmpty().split(',').filter { it.isNotBlank() }
+            if (parts.size != 3) return@mapNotNull null
+            val id = parts[0].toIntOrNull() ?: return@mapNotNull null
+            val number = parts[1].toIntOrNull() ?: return@mapNotNull null
+            val apps = parts[2].split(',').filter { ShellArgs.isPackageName(it) }
             Space(id, "Space $number", apps, number).takeIf { id !in known }
         }
         found.forEach { remember(context, it) }

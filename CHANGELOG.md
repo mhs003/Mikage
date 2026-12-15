@@ -4,6 +4,12 @@ Everything that's changed in Mikage, newest first. You can grab any version's AP
 
 The entries below from 3.0.1 down are the history Mikage inherited from [TwinnDroid](https://github.com/starlightjulie/TwinnDroid), the project it's forked from, exactly as that project shipped it. Mikage's own changes start with 4.0.0.
 
+## 4.0.1
+
+- **Copy the fingerprint.** In **Settings → Signing key**, the SHA-256 line has a copy button now, so you can hand it to someone without selecting a long hex string by hand.
+- **Spaces are found again more reliably.** If Shizuku has gone away when Mikage looks for spaces made before it was reinstalled or its data was cleared, it now just finds none and says so, instead of failing.
+- The **Report an issue** button in Settings still opens on the choice of bug, suggestion or app, as before.
+
 ## 4.0.0
 
 - **This is Mikage.** The app is now called Mikage, with its own package name (`dev.alge.mikage`), icon and release key, and it's maintained separately from TwinnDroid. Cloning, the sandbox, spaces, themes, backups and all 23 languages work as before.

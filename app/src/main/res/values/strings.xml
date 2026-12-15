@@ -73,6 +73,9 @@
     <string name="check_app_updates_desc">Asks GitHub for a new release when the app starts.</string>
     <string name="check_now">Check now</string>
     <string name="signing_key">Signing key</string>
+    <string name="fingerprint_title">SHA-256</string>
+    <string name="fingerprint_copy">Copy fingerprint</string>
+    <string name="fingerprint_copied">Fingerprint copied</string>
     <string name="signing_key_desc">All clones are signed with this key. Back it up — after reinstalling Mikage you need the same key to update existing clones.</string>
     <string name="export">Export</string>
     <string name="import_">Import</string>
