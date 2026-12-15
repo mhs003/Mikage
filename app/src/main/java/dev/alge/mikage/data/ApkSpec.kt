@@ -7,7 +7,7 @@ import android.content.Context
  * Mikage and Lab, and each spec only ever accepts its own asset name, package and signing key.
  */
 data class ApkSpec(
-    /** Exact release asset name, for example `Mikage.apk`. */
+    /** Exact release asset name, for example `app-release.apk`. */
     val assetName: String,
     /** The package the archive must declare. */
     val packageName: String,
@@ -28,7 +28,7 @@ object ApkSpecs {
         }
 
     /** Stand-in for [mikage] in unit tests, which have no installed APK to read a key from. */
-    val MIKAGE_FOR_TESTS = ApkSpec("Mikage.apk", "dev.alge.mikage", OfficialBuild.CERT_FOR_TESTS, true)
+    val MIKAGE_FOR_TESTS = ApkSpec("app-release.apk", "dev.alge.mikage", OfficialBuild.CERT_FOR_TESTS, true)
 
     /** Mikage Lab: its own package and its own key. Any version may be installed. */
     val LAB = ApkSpec(

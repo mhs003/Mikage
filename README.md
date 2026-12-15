@@ -77,7 +77,7 @@ Mikage releases are signed with Mikage's own key. **Settings → About** shows *
 
 ## 🚀 Getting started
 
-1. Grab `Mikage.apk` from the [latest release](../../releases/latest).
+1. Grab `app-release.apk` from the [latest release](../../releases/latest). It works on every phone. If you'd rather have the build for your phone's CPU, pick `app-arm64-v8a-release.apk` for most phones, or `app-armeabi-v7a-release.apk` for older ones.
 2. Open it on your phone. If Android asks, let your browser or file manager install unknown apps.
 3. Open Mikage and go to the **New clone** tab (or just swipe left).
 4. Pick the app you want to copy, or tap **From an APK file**.
@@ -175,7 +175,7 @@ Put the two together and you get a hardened clone inside the sandbox, which is a
 
 When a new version is out, Mikage shows a pop-up when you open it with what's new. If it isn't set to download updates itself, it also sends one notification about it. **Update now** takes you to the latest release here, and the new APK installs straight over your current one. You can turn the check off in **Settings → Updates**.
 
-You can also let Mikage download the update itself. **Download and install updates in Mikage** is off by default. When it's on, Mikage only downloads `Mikage.apk` from this repo's releases, checks it's signed with Mikage's key and is newer than your version, and then Android's installer asks you to confirm. If the check fails, nothing installs. On a copy signed with a different key the switch stays off.
+You can also let Mikage download the update itself. **Download and install updates in Mikage** is off by default. When it's on, Mikage only downloads `app-release.apk` from this repo's releases, checks it's signed with Mikage's key and is newer than your version, and then Android's installer asks you to confirm. If the check fails, nothing installs. On a copy signed with a different key the switch stays off.
 
 ## 🆕 What's new
 
@@ -368,7 +368,7 @@ Where things live (under `app/src/main/java/dev/alge/mikage/`):
 
 Every push to `main` and every pull request runs the **Build** workflow: it builds a debug APK and runs the tests and lint, and uploads nothing.
 
-A release happens on `main` itself. On each push, the **Release** workflow reads `versionName` from `app/build.gradle.kts` and compares it with the newest `v<version>` tag. If it's the same, the workflow stops after the check and does nothing. If it's higher, it tags that commit, builds, signs `Mikage.apk` with Mikage's release key, and publishes a GitHub Release with the APK and a source archive:
+A release happens on `main` itself. On each push, the **Release** workflow reads `versionName` from `app/build.gradle.kts` and compares it with the newest `v<version>` tag. If it's the same, the workflow stops after the check and does nothing. If it's higher, it tags that commit, builds, signs the APKs with Mikage's release key, and publishes a GitHub Release with the APKs and a source archive:
 
 1. Bump `versionCode` and `versionName` in `app/build.gradle.kts`.
 2. Add the entry to `CHANGELOG.md`.

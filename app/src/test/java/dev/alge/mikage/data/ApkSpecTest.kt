@@ -10,7 +10,7 @@ class ApkSpecTest {
 
     @Test
     fun specsHoldTheExpectedValues() {
-        assertEquals(ApkSpec("Mikage.apk", "dev.alge.mikage", OfficialBuild.CERT_FOR_TESTS, true), ApkSpecs.MIKAGE_FOR_TESTS)
+        assertEquals(ApkSpec("app-release.apk", "dev.alge.mikage", OfficialBuild.CERT_FOR_TESTS, true), ApkSpecs.MIKAGE_FOR_TESTS)
         assertEquals(ApkSpec("Mikage_Lab.apk", "com.twinndroid.lab", labCert, false), ApkSpecs.LAB)
     }
 

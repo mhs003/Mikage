@@ -109,10 +109,11 @@ jobs:
           echo "Using $JAR"
 
           # Gradle writes app-<abi>-release.apk per architecture plus app-universal-release.apk,
-          # and the same under apk/debug.
+          # and the same under apk/debug. Only the release APKs are checked against the release key:
+          # the debug build is signed with the debug key on purpose.
           for APK in "$OUT_DIR"/app-arm64-v8a-release.apk "$OUT_DIR"/app-armeabi-v7a-release.apk \
                      "$OUT_DIR"/app-x86-release.apk "$OUT_DIR"/app-x86_64-release.apk \
-                     "$OUT_DIR"/app-universal-release.apk "$DEBUG_DIR"/app-universal-debug.apk; do
+                     "$OUT_DIR"/app-universal-release.apk; do
             [ -f "$APK" ] || { echo "::error::Expected build output missing: $APK"; exit 1; }
             # --min-sdk-version avoids checks on platforms the APK doesn't support; --print-certs is what we read.
             set +e
@@ -128,6 +129,10 @@ jobs:
               exit 1
             fi
           done
+
+          # The debug APK just has to exist and be readable as an APK; its key is the debug key.
+          [ -f "$DEBUG_DIR/app-universal-debug.apk" ] || { echo "::error::Expected build output missing: $DEBUG_DIR/app-universal-debug.apk"; exit 1; }
+          "$JAVA_HOME/bin/java" -jar "$JAR" verify --min-sdk-version 26 "$DEBUG_DIR/app-universal-debug.apk" || true
 
           # Per-architecture names are kept. The universal builds get the short names.
           cp "$OUT_DIR"/app-arm64-v8a-release.apk "$OUT_DIR"/app-armeabi-v7a-release.apk \

@@ -18,7 +18,7 @@ SHA-256  D6:A2:D6:A8:5B:FA:ED:79:A2:E8:D9:10:F6:02:E7:88:C2:1E:94:88:02:D8:E9:53
 Here is how Mikage decides:
 
 - **In the app:** **Settings → About** shows **Official build** with a tick when the running copy is signed with a real key, and **Unofficial build** when it's a plain debug build whose key is public. Mikage reads its own signer to decide, so its in-app updater always checks a download against the key of the copy that's running, whichever key that is.
-- **On a computer:** `apksigner verify --print-certs Mikage.apk` and compare the `SHA-256 digest` line with the fingerprint above. It's the key every release is signed with, so it stays the same from one update to the next.
+- **On a computer:** `apksigner verify --print-certs app-release.apk` and compare the `SHA-256 digest` line with the fingerprint above. It's the key every release is signed with, so it stays the same from one update to the next.
 
 Android also won't let a differently signed copy install over an official one, so if an "update" from somewhere else refuses to install, that's why.
 
@@ -35,7 +35,7 @@ There are no analytics, ads or trackers.
 
 The switch is off by default and stays off on a copy signed with a key other than Mikage's. When it's on, Mikage checks all of this before it hands anything to Android's installer:
 
-- It only asks for an address that starts with `https://github.com/mhs003/Mikage/releases/download/`, followed by a tag and a file named exactly `Mikage.apk`. Anything else, including any other asset in the release, is ignored. GitHub redirects that address to its own storage, and Mikage follows the redirect without checking where it ends up, so the checks below on the file itself are what you rely on.
+- It only asks for an address that starts with `https://github.com/mhs003/Mikage/releases/download/`, followed by a tag and a file named exactly `app-release.apk`. Anything else, including any other asset in the release, is ignored. GitHub redirects that address to its own storage, and Mikage follows the redirect without checking where it ends up, so the checks below on the file itself are what you rely on.
 - The downloaded APK must be Mikage's own package (`dev.alge.mikage`), and every signer on it must match Mikage's release-key fingerprint. A file with no signer, or with an extra one, fails.
 - Its version code must be higher than the one installed, so it can't be used to move you back to an older version.
 - Android's own installer then asks you to confirm. Mikage never installs an update silently.

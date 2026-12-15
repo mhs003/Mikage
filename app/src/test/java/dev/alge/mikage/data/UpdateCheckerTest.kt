@@ -15,7 +15,7 @@ import org.junit.Test
 class UpdateCheckerTest {
 
     private val good =
-        "https://github.com/mhs003/Mikage/releases/download/3.0.1/Mikage.apk"
+        "https://github.com/mhs003/Mikage/releases/download/3.0.1/app-release.apk"
 
     private fun release(vararg assets: Pair<String, String>): JsonObject = buildJsonObject {
         putJsonArray("assets") {
@@ -30,7 +30,7 @@ class UpdateCheckerTest {
 
     @Test
     fun pickAssetTakesLabWhenBothAreAttached() {
-        val r = release("Mikage.apk" to good, "Mikage_Lab.apk" to labGood)
+        val r = release("app-release.apk" to good, "Mikage_Lab.apk" to labGood)
         assertEquals(labGood, UpdateChecker.pickAsset(r, ApkSpecs.LAB.assetName))
         assertEquals(good, UpdateChecker.pickAsset(r, ApkSpecs.MIKAGE_FOR_TESTS.assetName))
     }
@@ -46,21 +46,21 @@ class UpdateCheckerTest {
             ),
         )
         // A Mikage-only release has no Lab to offer.
-        assertNull(UpdateChecker.pickAsset(release("Mikage.apk" to good), lab))
+        assertNull(UpdateChecker.pickAsset(release("app-release.apk" to good), lab))
     }
 
     @Test
     fun lookupSeparatesFailedFromNotAttached() {
         val lab = ApkSpecs.LAB.assetName
         assertEquals(AssetLookup.Failed, UpdateChecker.lookup(null, lab))
-        assertEquals(AssetLookup.NotAttached, UpdateChecker.lookup(release("Mikage.apk" to good), lab))
+        assertEquals(AssetLookup.NotAttached, UpdateChecker.lookup(release("app-release.apk" to good), lab))
         assertEquals(AssetLookup.Found(labGood), UpdateChecker.lookup(release("Mikage_Lab.apk" to labGood), lab))
     }
 
     @Test
     fun officialUrlIsPerAssetName() {
         assertTrue(UpdateChecker.isOfficialAssetUrl(labGood, "Mikage_Lab.apk"))
-        assertFalse(UpdateChecker.isOfficialAssetUrl(labGood, "Mikage.apk"))
+        assertFalse(UpdateChecker.isOfficialAssetUrl(labGood, "app-release.apk"))
         assertFalse(UpdateChecker.isOfficialAssetUrl(good, "Mikage_Lab.apk"))
     }
 
@@ -83,40 +83,42 @@ class UpdateCheckerTest {
         )
         for (url in tricks) {
             assertFalse("should refuse <$url>", UpdateChecker.isOfficialAssetUrl(url, "Mikage_Lab.apk"))
-            assertFalse("should refuse <$url>", UpdateChecker.isOfficialAssetUrl(url, "Mikage.apk"))
+            assertFalse("should refuse <$url>", UpdateChecker.isOfficialAssetUrl(url, "app-release.apk"))
         }
     }
 
     @Test
     fun pickApkTakesExactNameAndOfficialUrl() {
-        assertEquals(good, pickTd(release("Mikage.apk" to good)))
+        assertEquals(good, pickTd(release("app-release.apk" to good)))
     }
 
     @Test
     fun pickApkAcceptsRealWorldTags() {
         for (tag in listOf("3.0.1", "v3.0.1", "3.0.1-rc1")) {
             val url = good.replace("3.0.1/", "$tag/")
-            assertEquals(url, pickTd(release("Mikage.apk" to url)))
+            assertEquals(url, pickTd(release("app-release.apk" to url)))
         }
     }
 
     @Test
     fun pickApkSkipsLabAndTakesTheRealOne() {
-        val lab = good.replace("Mikage.apk", "Mikage_Lab.apk")
+        val lab = good.replace("app-release.apk", "Mikage_Lab.apk")
         assertEquals(
             good,
-            pickTd(release("Mikage_Lab.apk" to lab, "Mikage.apk" to good)),
+            pickTd(release("Mikage_Lab.apk" to lab, "app-release.apk" to good)),
         )
     }
 
     @Test
     fun pickApkRefusesLookalikes() {
         val bad = listOf(
-            "Mikage.apk.zip" to good.replace("Mikage.apk", "Mikage.apk.zip"),
-            "mikage.apk" to good.replace("Mikage.apk", "mikage.apk"),
-            "Mikage.apk" to good.replace("mhs003/Mikage", "someone-else/Mikage"),
-            "Mikage.apk" to good.replace("https://", "http://"),
-            "Mikage.apk" to "https://github.com.evil.io/mhs003/Mikage/releases/download/x/Mikage.apk",
+            "app-release.apk.zip" to good.replace("app-release.apk", "app-release.apk.zip"),
+            "APP-RELEASE.APK" to good.replace("app-release.apk", "APP-RELEASE.APK"),
+            // A per-architecture build isn't the asset the in-app updater installs.
+            "app-arm64-v8a-release.apk" to good.replace("app-release.apk", "app-arm64-v8a-release.apk"),
+            "app-release.apk" to good.replace("mhs003/Mikage", "someone-else/Mikage"),
+            "app-release.apk" to good.replace("https://", "http://"),
+            "app-release.apk" to "https://github.com.evil.io/mhs003/Mikage/releases/download/x/app-release.apk",
         )
         for ((name, url) in bad) {
             assertNull("should refuse $name $url", pickTd(release(name to url)))
@@ -127,45 +129,45 @@ class UpdateCheckerTest {
     fun pickApkRefusesUrlTricks() {
         val tricks = listOf(
             // userinfo: the real host is evil.io
-            "https://github.com@evil.io/mhs003/Mikage/releases/download/x/Mikage.apk",
-            "https://github.com:pw@evil.io/mhs003/Mikage/releases/download/x/Mikage.apk",
-            "https://starlightjulie@github.com/mhs003/Mikage/releases/download/x/Mikage.apk",
+            "https://github.com@evil.io/mhs003/Mikage/releases/download/x/app-release.apk",
+            "https://github.com:pw@evil.io/mhs003/Mikage/releases/download/x/app-release.apk",
+            "https://starlightjulie@github.com/mhs003/Mikage/releases/download/x/app-release.apk",
             // other port
-            "https://github.com:8443/mhs003/Mikage/releases/download/x/Mikage.apk",
-            "https://github.com:443/mhs003/Mikage/releases/download/x/Mikage.apk",
+            "https://github.com:8443/mhs003/Mikage/releases/download/x/app-release.apk",
+            "https://github.com:443/mhs003/Mikage/releases/download/x/app-release.apk",
             // dot segments climbing out of the prefix
-            "https://github.com/mhs003/Mikage/releases/download/../../../../evil/x/releases/download/x/Mikage.apk",
-            "https://github.com/mhs003/Mikage/releases/download/x/../Mikage.apk",
-            "https://github.com/mhs003/Mikage/releases/download/./Mikage.apk",
+            "https://github.com/mhs003/Mikage/releases/download/../../../../evil/x/releases/download/x/app-release.apk",
+            "https://github.com/mhs003/Mikage/releases/download/x/../app-release.apk",
+            "https://github.com/mhs003/Mikage/releases/download/./app-release.apk",
             // percent-encoded dots, slashes and letters
-            "https://github.com/mhs003/Mikage/releases/download/%2e%2e/%2e%2e/evil/Mikage.apk",
-            "https://github.com/mhs003/Mikage/releases/download/x%2FMikage.apk",
-            "https://github.com/mhs003/Mik%61ge/releases/download/x/Mikage.apk",
+            "https://github.com/mhs003/Mikage/releases/download/%2e%2e/%2e%2e/evil/app-release.apk",
+            "https://github.com/mhs003/Mikage/releases/download/x%2Fapp-release.apk",
+            "https://github.com/mhs003/Mik%61ge/releases/download/x/app-release.apk",
             "https://github.com/mhs003/Mikage/releases/download/x/Mikage%2Eapk",
             // case in host or path
-            "https://GitHub.com/mhs003/Mikage/releases/download/x/Mikage.apk",
-            "https://github.com/StarlightJulie/Mikage/releases/download/x/Mikage.apk",
+            "https://GitHub.com/mhs003/Mikage/releases/download/x/app-release.apk",
+            "https://github.com/StarlightJulie/Mikage/releases/download/x/app-release.apk",
             // query or fragment tacked on
-            "https://github.com/mhs003/Mikage/releases/download/x/Mikage.apk?a=b",
-            "https://github.com/mhs003/Mikage/releases/download/x/Mikage.apk#frag",
+            "https://github.com/mhs003/Mikage/releases/download/x/app-release.apk?a=b",
+            "https://github.com/mhs003/Mikage/releases/download/x/app-release.apk#frag",
             // backslash, whitespace, control chars
-            "https://github.com\\@evil.io/mhs003/Mikage/releases/download/x/Mikage.apk",
-            " https://github.com/mhs003/Mikage/releases/download/x/Mikage.apk",
-            "https://github.com/mhs003/Mikage/releases/download/x/Mikage.apk ",
+            "https://github.com\\@evil.io/mhs003/Mikage/releases/download/x/app-release.apk",
+            " https://github.com/mhs003/Mikage/releases/download/x/app-release.apk",
+            "https://github.com/mhs003/Mikage/releases/download/x/app-release.apk ",
             // wrong schemes, empty tag, extra path depth
-            "ftp://github.com/mhs003/Mikage/releases/download/x/Mikage.apk",
-            "//github.com/mhs003/Mikage/releases/download/x/Mikage.apk",
-            "https://github.com/mhs003/Mikage/releases/download//Mikage.apk",
-            "https://github.com/mhs003/Mikage/releases/download/a/b/Mikage.apk",
-            "https://github.com/mhs003/Mikage/releases/download/Mikage.apk",
+            "ftp://github.com/mhs003/Mikage/releases/download/x/app-release.apk",
+            "//github.com/mhs003/Mikage/releases/download/x/app-release.apk",
+            "https://github.com/mhs003/Mikage/releases/download//app-release.apk",
+            "https://github.com/mhs003/Mikage/releases/download/a/b/app-release.apk",
+            "https://github.com/mhs003/Mikage/releases/download/app-release.apk",
             // sibling repo with the same prefix text
-            "https://github.com/mhs003/Mikage-evil/releases/download/x/Mikage.apk",
-            "https://github.com/mhs003/Mikage/releases/downloadx/x/Mikage.apk",
+            "https://github.com/mhs003/Mikage-evil/releases/download/x/app-release.apk",
+            "https://github.com/mhs003/Mikage/releases/downloadx/x/app-release.apk",
             "",
         )
-        for (name in listOf("Mikage.apk", "Mikage_Lab.apk")) {
+        for (name in listOf("app-release.apk", "Mikage_Lab.apk")) {
             for (trick in tricks) {
-                val url = trick.replace("Mikage.apk", name)
+                val url = trick.replace("app-release.apk", name)
                 assertFalse("should refuse <$url> for $name", UpdateChecker.isOfficialAssetUrl(url, name))
                 assertNull("should refuse <$url> for $name", UpdateChecker.pickAsset(release(name to url), name))
             }
@@ -185,7 +187,7 @@ class UpdateCheckerTest {
 
     @Test
     fun pickApkIgnoresLabAsset() {
-        val lab = good.replace("Mikage.apk", "Mikage_Lab.apk")
+        val lab = good.replace("app-release.apk", "Mikage_Lab.apk")
         assertNull(pickTd(release("Mikage_Lab.apk" to lab)))
     }
 
@@ -193,16 +195,16 @@ class UpdateCheckerTest {
     fun pickApkHandlesMissingOrOddAssets() {
         assertNull(pickTd(Json.parseToJsonElement("{}").jsonObject))
         assertNull(pickTd(Json.parseToJsonElement("""{"assets":"x"}""").jsonObject))
-        assertNull(pickTd(Json.parseToJsonElement("""{"assets":[1,{"name":"Mikage.apk"}]}""").jsonObject))
-        assertNull(pickTd(Json.parseToJsonElement("""{"assets":[{"name":"Mikage.apk","browser_download_url":null}]}""").jsonObject))
+        assertNull(pickTd(Json.parseToJsonElement("""{"assets":[1,{"name":"app-release.apk"}]}""").jsonObject))
+        assertNull(pickTd(Json.parseToJsonElement("""{"assets":[{"name":"app-release.apk","browser_download_url":null}]}""").jsonObject))
     }
 
     @Test
     fun pickApkIgnoresAnEvilAssetAndTakesALaterGoodOne() {
-        val evil = "https://evil.io/mhs003/Mikage/releases/download/x/Mikage.apk"
+        val evil = "https://evil.io/mhs003/Mikage/releases/download/x/app-release.apk"
         assertEquals(
             good,
-            pickTd(release("Mikage.apk" to evil, "Mikage.apk" to good)),
+            pickTd(release("app-release.apk" to evil, "app-release.apk" to good)),
         )
     }
 

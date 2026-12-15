@@ -37,14 +37,14 @@ sealed interface AssetLookup {
  * Checks the official GitHub repo for a newer release. It only ever talks to GitHub's public API.
  * The release page link is always [LATEST_RELEASE_URL]. The only link taken from the response is
  * the APK address, and [pickAsset] accepts it only when the asset is named exactly the wanted name
- * (`Mikage.apk` or `Mikage_Lab.apk`) and the address is exactly
+ * (`app-release.apk` or `Mikage_Lab.apk`) and the address is exactly
  * `[DOWNLOAD_PREFIX]<tag>/<name>` (https, github.com, no login part, port, query, encoding or dot
  * segments).
  */
 object UpdateChecker {
     const val REPO = "mhs003/Mikage"
     /** Mikage's own release APK; its key is whatever the installed copy was signed with. */
-    const val MIKAGE_ASSET = "Mikage.apk"
+    const val MIKAGE_ASSET = "app-release.apk"
     const val LATEST_RELEASE_URL = "https://github.com/$REPO/releases/latest"
     /** The list of all releases; Lab's APK is only on the release it shipped with, not always the latest. */
     const val RELEASES_URL = "https://github.com/$REPO/releases"
