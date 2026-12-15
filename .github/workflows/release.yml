@@ -132,11 +132,11 @@ jobs:
             echo "::error::Release $TAG already exists."
             exit 1
           fi
+          # --target creates the tag at this commit; --verify-tag would instead demand one already exist.
           gh release create "$TAG" "$RUNNER_TEMP/Mikage.apk#Mikage.apk" \
             --target "$GITHUB_SHA" \
             --title "Mikage $VERSION" \
-            --notes "Mikage $VERSION. What changed is in [CHANGELOG.md](https://github.com/$GITHUB_REPOSITORY/blob/main/CHANGELOG.md). The APK is signed with Mikage's release key; its fingerprint is in [SECURITY.md](https://github.com/$GITHUB_REPOSITORY/blob/main/SECURITY.md)." \
-            --verify-tag
+            --notes "Mikage $VERSION. What changed is in [CHANGELOG.md](https://github.com/$GITHUB_REPOSITORY/blob/main/CHANGELOG.md). The APK is signed with Mikage's release key; its fingerprint is in [SECURITY.md](https://github.com/$GITHUB_REPOSITORY/blob/main/SECURITY.md)."
 
       - name: Build the source archive for this version
         run: |
