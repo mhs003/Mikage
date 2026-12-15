@@ -110,7 +110,9 @@ jobs:
           set -e
           echo "$OUT" | grep -v '^WARNING' || true
 
-          DIGEST=$(sed -n 's/^Signer #1 certificate SHA-256 digest: //p' <<<"$OUT" | tr '[:upper:]' '[:lower:]' | head -1)
+          # The line's prefix differs by apksigner version ("Signer #1 certificate …" vs "V2 Signer: certificate …"),
+          # so match the part that doesn't.
+          DIGEST=$(sed -n 's/.*certificate SHA-256 digest: //p' <<<"$OUT" | tr -d '\r' | tr '[:upper:]' '[:lower:]' | head -1)
           echo "APK signer SHA-256: ${DIGEST:-<none>}"
           if [ "$DIGEST" != "$EXPECTED" ]; then
             echo "::error::The APK isn't signed with Mikage's release key. Check the secrets."
