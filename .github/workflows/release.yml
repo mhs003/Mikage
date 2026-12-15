@@ -89,6 +89,7 @@ jobs:
           MIKAGE_KEYSTORE_PASSWORD: ${{ secrets.MIKAGE_KEYSTORE_PASSWORD }}
           MIKAGE_KEY_ALIAS: mikage
           MIKAGE_KEY_PASSWORD: ${{ secrets.MIKAGE_KEYSTORE_PASSWORD }}
+        # One build per release: skip the tests here, the Build workflow runs them on the same commit.
         run: ./gradlew --no-daemon assembleRelease
 
       - name: Check the APK is signed with Mikage's key
@@ -97,22 +98,25 @@ jobs:
           APK="app/build/outputs/apk/release/app-release.apk"
           EXPECTED="d6a2d6a85bfaed79a2e8d910f602e788c21e948802d8e953b339c2f93c908fef"
 
-          # Let Gradle say where the Android SDK is, so the check uses the same one the build did.
-          SDK="$(./gradlew --no-daemon -q :app:printSdkDir 2>/dev/null | tail -1 || true)"
-          SDK="${SDK:-${ANDROID_HOME:-${ANDROID_SDK_ROOT:-}}}"
-          [ -n "$SDK" ] || { echo "::error::Can't tell where the Android SDK is."; exit 1; }
+          # apksigner is a thin shell wrapper. Some SDK versions print nothing useful on this
+          # runner, so call its jar straight through Java, which we know is installed.
+          JAR="$(find "$ANDROID_SDK_ROOT/build-tools" -name apksigner.jar -type f | sort -V | tail -1)"
+          [ -n "$JAR" ] || { echo "::error::No apksigner.jar under $ANDROID_SDK_ROOT/build-tools."; exit 1; }
+          echo "Using $JAR"
 
-          APKSIGNER="$(ls -d "$SDK"/build-tools/*/ | sort -V | tail -1)apksigner"
-          [ -x "$APKSIGNER" ] || { echo "::error::apksigner not found under $SDK/build-tools."; exit 1; }
-          echo "Using $APKSIGNER"
+          # --min-sdk-version avoids checks on platforms the APK doesn't support; --print-certs is what we read.
+          set +e
+          OUT=$("$JAVA_HOME/bin/java" -jar "$JAR" verify --print-certs --min-sdk-version 26 "$APK" 2>&1)
+          set -e
+          echo "$OUT" | grep -v '^WARNING' || true
 
-          DIGEST=$("$APKSIGNER" verify --print-certs "$APK" 2>/dev/null \
-            | sed -n 's/^Signer #1 certificate SHA-256 digest: //p' | tr '[:upper:]' '[:lower:]')
+          DIGEST=$(sed -n 's/^Signer #1 certificate SHA-256 digest: //p' <<<"$OUT" | tr '[:upper:]' '[:lower:]' | head -1)
           echo "APK signer SHA-256: ${DIGEST:-<none>}"
           if [ "$DIGEST" != "$EXPECTED" ]; then
             echo "::error::The APK isn't signed with Mikage's release key. Check the secrets."
             exit 1
           fi
+          echo "Signed with Mikage's release key."
 
       - name: Tag and publish the release
         env:
