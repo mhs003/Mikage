@@ -58,7 +58,10 @@ jobs:
         run: |
           APK="app/build/outputs/apk/release/app-release.apk"
           EXPECTED="d6a2d6a85bfaed79a2e8d910f602e788c21e948802d8e953b339c2f93c908fef"
-          DIGEST=$(apksigner verify --print-certs "$APK" \
+          # apksigner lives in the SDK's build-tools and isn't on PATH on the runner.
+          APKSIGNER="$(ls -d "$ANDROID_HOME"/build-tools/*/ 2>/dev/null | sort -V | tail -1)apksigner"
+          [ -x "$APKSIGNER" ] || { echo "::error::apksigner not found under $ANDROID_HOME/build-tools"; exit 1; }
+          DIGEST=$("$APKSIGNER" verify --print-certs "$APK" \
             | sed -n 's/^Signer #1 certificate SHA-256 digest: //p' | tr '[:upper:]' '[:lower:]')
           echo "APK signer SHA-256: $DIGEST"
           if [ "$DIGEST" != "$EXPECTED" ]; then
