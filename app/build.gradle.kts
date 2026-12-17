@@ -16,8 +16,8 @@ android {
         applicationId = "dev.alge.mikage"
         minSdk = 26
         targetSdk = 36
-        versionCode = 19
-        versionName = "4.0.3"
+        versionCode = 20
+        versionName = "4.0.4"
 
         // Lab is a separate, experimental project that isn't shipped with Mikage yet. With it off,
         // the Get Lab / Open in Lab buttons are hidden and nothing can download Lab's APK.
