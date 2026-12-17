@@ -56,6 +56,14 @@
     <string name="appearance">Appearance</string>
     <string name="appearance_desc">Themes, custom colours, text size and the Mikage app icon.</string>
     <string name="appearance_open">Open appearance settings</string>
+    <string name="install_check_title">Stop Android deleting downloaded apps</string>
+    <string name="install_check_desc">Android\'s install checker can remove an app right after it is installed, which looks like the clone \"vanishing\". Turning it off only affects apps installed from files, not the Play Store. Needs Shizuku.</string>
+    <string name="install_check_on">Install checking is on (Android\'s default)</string>
+    <string name="install_check_off">Install checking is off</string>
+    <string name="install_check_turn_off">Turn it off</string>
+    <string name="install_check_turn_on">Turn it back on</string>
+    <string name="install_check_failed">Couldn\'t change it: %1$s</string>
+    <string name="install_check_done">Done. Apps installed from files stay put now.</string>
     <string name="installer_title">Who installs clones</string>
     <string name="installer_desc">Mikage builds the clone; the installer you pick below puts it on the phone.</string>
     <string name="installer_current">Now: %1$s</string>

@@ -174,6 +174,13 @@ class ShellService() : IShellService.Stub() {
         return LaunchLog.capReply(listOf(if (pids.isEmpty()) "DEAD" else "ALIVE") + amLines + kept)
     }
 
+    /** Runs a settings command from the fixed list in DeviceSettings. */
+    override fun deviceSetting(id: String): String {
+        val cmd = DeviceSettings.COMMANDS[id] ?: return "Failure: setting not allowed"
+        val out = run(*cmd.toTypedArray())
+        return if (out.isEmpty()) "Success" else if (out.startsWith("Failure:")) out else "Failure: $out"
+    }
+
     private fun isOurSpace(userId: Int): Boolean = UserDump.isSpace(run("dumpsys", "user"), run("pm", "list", "users"), userId)
 
     private companion object {

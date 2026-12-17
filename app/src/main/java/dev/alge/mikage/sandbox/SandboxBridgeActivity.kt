@@ -92,27 +92,9 @@ class SandboxBridgeActivity : ComponentActivity() {
             Sandbox.CMD_SET_RULES -> SandboxPolicy.setRules(this, Sandbox.rulesFromIntent(intent))
             Sandbox.CMD_COPY_OUT -> return copyOut(pkg)
             Sandbox.CMD_DELETE_SANDBOX -> getSystemService(DevicePolicyManager::class.java).wipeData(0)
-            Sandbox.CMD_SHELL -> return runShell()
             else -> throw SandboxException("Unknown command: $command")
         }
         return Bundle.EMPTY
-    }
-
-    /**
-     * Runs one of a short list of device-wide shell commands through Shizuku, which is what makes
-     * updates (and anything else the phone only lets its own settings apps change) reachable from a
-     * clone. The list is fixed here rather than taken from the caller, so nothing arbitrary can run.
-     */
-    private suspend fun runShell(): Bundle {
-        val id = intent.getStringExtra(Sandbox.ARG_COMMAND).orEmpty()
-        val cmd = Sandbox.SHELL_COMMANDS[id] ?: throw SandboxException("Not a command Shizuku may run")
-        val out = withContext(Dispatchers.IO) {
-            val proc = ProcessBuilder(cmd).redirectErrorStream(true).start()
-            val text = proc.inputStream.bufferedReader().readText()
-            proc.waitFor()
-            text.trim()
-        }
-        return bundleOf(Sandbox.ARG_OUTPUT to out, Sandbox.ARG_OK to !out.startsWith("Error"))
     }
 
     /**

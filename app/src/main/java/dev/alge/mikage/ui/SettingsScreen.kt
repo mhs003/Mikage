@@ -65,6 +65,7 @@ import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.TextButton
 import androidx.lifecycle.viewmodel.compose.viewModel
 import dev.alge.mikage.engine.SigningKeys
+import dev.alge.mikage.install.DeviceSettings
 import dev.alge.mikage.install.InstallerChoice
 import dev.alge.mikage.install.Installers
 import dev.alge.mikage.install.ShizukuInstaller
@@ -94,6 +95,8 @@ fun SettingsScreen(vm: MainViewModel) {
     // The stored installer, as the settings list shows it, and whether its picker is open.
     var installer by remember { mutableStateOf(Installers.stored(context)) }
     var installerPicker by remember { mutableStateOf(false) }
+    // Android's install checker, remembered for this screen; it is read back from the phone on entry.
+    var installCheckOff by remember { mutableStateOf(false) }
     val spaces: SpacesViewModel = viewModel()
     // Spaces a restored backup listed, kept until the user recreates them or says no.
     var spacePlans by remember { mutableStateOf<List<SpacePlan>>(emptyList()) }
@@ -256,6 +259,26 @@ fun SettingsScreen(vm: MainViewModel) {
                 )
                 Spacer(Modifier.height(8.dp))
                 OutlinedButton(onClick = { installerPicker = true }) { Text(stringResource(R.string.installer_change)) }
+                if (ShizukuInstaller.isUsable(context)) {
+                    Spacer(Modifier.height(14.dp))
+                    Text(stringResource(R.string.install_check_title), style = MaterialTheme.typography.labelLarge)
+                    Spacer(Modifier.height(4.dp))
+                    Text(
+                        stringResource(R.string.install_check_desc),
+                        style = MaterialTheme.typography.bodySmall,
+                        color = MaterialTheme.colorScheme.onSurfaceVariant,
+                    )
+                    Spacer(Modifier.height(8.dp))
+                    Text(
+                        stringResource(if (installCheckOff) R.string.install_check_off else R.string.install_check_on),
+                        style = MaterialTheme.typography.bodySmall,
+                        color = if (installCheckOff) MaterialTheme.colorScheme.primary else MaterialTheme.colorScheme.onSurfaceVariant,
+                    )
+                    Spacer(Modifier.height(6.dp))
+                    OutlinedButton(
+                        onClick = { vm.toggleInstallCheck(!installCheckOff) { off -> installCheckOff = off } },
+                    ) { Text(stringResource(if (installCheckOff) R.string.install_check_turn_on else R.string.install_check_turn_off)) }
+                }
             }
 
             SettingsCard(stringResource(R.string.updates)) {

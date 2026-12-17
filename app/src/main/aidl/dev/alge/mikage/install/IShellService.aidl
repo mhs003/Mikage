@@ -35,4 +35,7 @@ interface IShellService {
 
     /** Takes built-in apps with an icon out of a Mikage space, apart from [keep] (see SpaceTrim). "Success:<count>" or "Failure: ...". */
     String trimSpace(int userId, in List<String> keep) = 13;
+
+    /** Runs one of the fixed device settings in DeviceSettings (an id, never a command). "Success" or "Failure: ...". */
+    String deviceSetting(String id) = 14;
 }

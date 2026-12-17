@@ -40,6 +40,7 @@ import dev.alge.mikage.install.ShizukuInstaller
 import dev.alge.mikage.install.SpecialAccess
 import dev.alge.mikage.engine.TamperReport
 import dev.alge.mikage.engine.TamperRisk
+import dev.alge.mikage.install.DeviceSettings
 import dev.alge.mikage.install.InstallResult
 import dev.alge.mikage.sandbox.Sandbox
 import dev.alge.mikage.sandbox.SandboxStatus
@@ -331,6 +332,18 @@ class MainViewModel(app: Application) : AndroidViewModel(app) {
     }
 
     fun rebuild(config: CloneConfig) = runBuild(config)
+
+    /**
+     * Turns Android's install checker off (or on) through Shizuku, then reports the new state to the
+     * settings screen. Not every phone lets it be read back, so the requested state is what is shown.
+     */
+    fun toggleInstallCheck(off: Boolean, done: (Boolean) -> Unit) = viewModelScope.launch {
+        val error = DeviceSettings.setInstallCheck(ctx, off)
+        if (error != null) message = ctx.getString(R.string.install_check_failed, error) else {
+            done(off)
+            message = ctx.getString(R.string.install_check_done)
+        }
+    }
 
     /** Puts a clone that is no longer installed back, using the build that was kept. */
     fun install(config: CloneConfig) = runInstall(config)

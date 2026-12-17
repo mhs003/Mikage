@@ -95,6 +95,17 @@ object ShizukuInstaller {
         svc.allowAppOp(packageName, op).startsWith("Success")
     }
 
+    /** Runs one fixed device setting (see [DeviceSettings]). Null when it worked, else the reason. */
+    suspend fun runDeviceSetting(context: Context, id: String): String? = withContext(Dispatchers.IO) {
+        val svc = try {
+            shell(context)
+        } catch (e: ServiceUnavailable) {
+            return@withContext e.message
+        }
+        val out = runCatching { svc.deviceSetting(id) }.getOrElse { return@withContext (it.message ?: "Shizuku refused") }
+        if (out == "Success") null else out.removePrefix("Failure:").trim()
+    }
+
     /**
      * Starts [component] (`package/.Activity`), waits [seconds] and reports whether it is still alive,
      * with the filtered log. See [IShellService.testLaunch] for the output format.
