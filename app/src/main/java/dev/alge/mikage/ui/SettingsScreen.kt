@@ -48,6 +48,7 @@ import androidx.compose.ui.unit.sp
 import androidx.compose.foundation.layout.size
 import android.content.ClipData
 import android.content.ClipboardManager
+import androidx.compose.material.icons.rounded.Check
 import androidx.compose.material.icons.rounded.ContentCopy
 import androidx.compose.material.icons.rounded.Translate
 import androidx.compose.material.icons.rounded.Verified
@@ -64,6 +65,8 @@ import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.TextButton
 import androidx.lifecycle.viewmodel.compose.viewModel
 import dev.alge.mikage.engine.SigningKeys
+import dev.alge.mikage.install.InstallerChoice
+import dev.alge.mikage.install.Installers
 import dev.alge.mikage.install.ShizukuInstaller
 import dev.alge.mikage.ui.hints.HintCatalog
 import dev.alge.mikage.ui.hints.HintIds
@@ -88,6 +91,9 @@ fun SettingsScreen(vm: MainViewModel) {
     var autoUpdate by remember { mutableStateOf(vm.settings.autoUpdate) }
     var checkUpdates by remember { mutableStateOf(vm.settings.checkUpdates) }
     var installInApp by remember { mutableStateOf(vm.settings.installUpdatesInApp) }
+    // The stored installer, as the settings list shows it, and whether its picker is open.
+    var installer by remember { mutableStateOf(Installers.stored(context)) }
+    var installerPicker by remember { mutableStateOf(false) }
     val spaces: SpacesViewModel = viewModel()
     // Spaces a restored backup listed, kept until the user recreates them or says no.
     var spacePlans by remember { mutableStateOf<List<SpacePlan>>(emptyList()) }
@@ -226,6 +232,30 @@ fun SettingsScreen(vm: MainViewModel) {
                 ToggleRow(stringResource(R.string.shizuku_use), stringResource(R.string.shizuku_use_desc), useShizuku) {
                     useShizuku = it; vm.settings.useShizuku = it
                 }
+            }
+
+            if (installerPicker) {
+                InstallerPicker(
+                    current = installer,
+                    onDismiss = { installerPicker = false },
+                    onPick = { id ->
+                        installer = id
+                        vm.settings.installer = id
+                        installerPicker = false
+                    },
+                )
+            }
+
+            SettingsCard(stringResource(R.string.installer_title)) {
+                Text(stringResource(R.string.installer_desc), style = MaterialTheme.typography.bodyMedium)
+                Spacer(Modifier.height(6.dp))
+                Text(
+                    stringResource(R.string.installer_current, installerLabel(context, installer)),
+                    style = MaterialTheme.typography.labelLarge,
+                    color = MaterialTheme.colorScheme.primary,
+                )
+                Spacer(Modifier.height(8.dp))
+                OutlinedButton(onClick = { installerPicker = true }) { Text(stringResource(R.string.installer_change)) }
             }
 
             SettingsCard(stringResource(R.string.updates)) {
@@ -380,5 +410,63 @@ private fun ToggleRow(title: String, subtitle: String, checked: Boolean, enabled
         }
         Spacer(Modifier.width(12.dp))
         Switch(checked = checked, onCheckedChange = onChange, enabled = enabled)
+    }
+}
+
+/** The name of whatever is set to install clones, for the settings list. */
+private fun installerLabel(context: android.content.Context, stored: String): String = when {
+    stored == InstallerChoice.SHIZUKU -> "Shizuku"
+    stored.isNotBlank() -> InstallerChoice.packageOf(stored)?.let { pkg ->
+        runCatching { context.packageManager.getApplicationLabel(context.packageManager.getApplicationInfo(pkg, 0)).toString() }
+            .getOrDefault(pkg)
+    } ?: InstallerChoice.packageOf(stored).orEmpty()
+    else -> "Android"
+}
+
+/** Every installer on the phone, plus Shizuku and Android's own prompt, as a list to choose from. */
+@Composable
+private fun InstallerPicker(current: String, onDismiss: () -> Unit, onPick: (String) -> Unit) {
+    val context = LocalContext.current
+    // Read once when the list opens: querying every app for its label isn't worth doing on each frame.
+    val apps = remember { Installers.all(context) }
+    AlertDialog(
+        onDismissRequest = onDismiss,
+        title = { Text(stringResource(R.string.installer_title)) },
+        text = {
+            Column(Modifier.verticalScroll(rememberScrollState())) {
+                InstallerRow("Android", stringResource(R.string.installer_android_desc), current.isEmpty()) { onPick(InstallerChoice.SYSTEM) }
+                InstallerRow(
+                    "Shizuku",
+                    stringResource(R.string.installer_shizuku_desc),
+                    current == InstallerChoice.SHIZUKU,
+                ) { onPick(InstallerChoice.SHIZUKU) }
+                if (apps.isEmpty()) {
+                    Spacer(Modifier.height(8.dp))
+                    Text(
+                        stringResource(R.string.installer_none),
+                        style = MaterialTheme.typography.bodySmall,
+                        color = MaterialTheme.colorScheme.onSurfaceVariant,
+                    )
+                }
+                for (app in apps) {
+                    InstallerRow(app.label, app.packageName, current == app.id) { onPick(app.id) }
+                }
+            }
+        },
+        confirmButton = { TextButton(onClick = onDismiss) { Text(stringResource(R.string.cancel)) } },
+    )
+}
+
+@Composable
+private fun InstallerRow(title: String, subtitle: String, selected: Boolean, onClick: () -> Unit) {
+    Row(
+        Modifier.fillMaxWidth().clickable(onClick = onClick).padding(vertical = 8.dp),
+        verticalAlignment = Alignment.CenterVertically,
+    ) {
+        Column(Modifier.weight(1f)) {
+            Text(title, style = MaterialTheme.typography.bodyLarge)
+            Text(subtitle, style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+        }
+        if (selected) Icon(Icons.Rounded.Check, null, Modifier.size(18.dp), tint = MaterialTheme.colorScheme.primary)
     }
 }

@@ -32,6 +32,7 @@ import androidx.compose.material.icons.automirrored.rounded.HelpOutline
 import androidx.compose.material.icons.automirrored.rounded.OpenInNew
 import androidx.compose.material.icons.rounded.AdminPanelSettings
 import androidx.compose.material.icons.rounded.Build
+import androidx.compose.material.icons.rounded.InstallMobile
 import androidx.compose.material.icons.rounded.Delete
 import androidx.compose.material.icons.rounded.Edit
 import androidx.compose.material.icons.rounded.MoreVert
@@ -119,6 +120,7 @@ fun ClonesPage(vm: MainViewModel, onNewClone: () -> Unit, active: Boolean = true
                 ),
                 onOpen = { vm.open(item.config) },
                 onBuild = { vm.rebuild(item.config) },
+                onInstall = { vm.install(item.config) },
                 onEdit = { vm.edit(item.config) },
                 onUninstall = {
                     if (item.config.inSandbox) vm.uninstallFromSandbox(item.config)
@@ -197,6 +199,7 @@ private fun CloneCard(
     modifier: Modifier,
     onOpen: () -> Unit,
     onBuild: () -> Unit,
+    onInstall: () -> Unit,
     onEdit: () -> Unit,
     onUninstall: () -> Unit,
     onDelete: () -> Unit,
@@ -250,6 +253,10 @@ private fun CloneCard(
                     IconButton(onClick = { menu = true }) { Icon(Icons.Rounded.MoreVert, stringResource(R.string.more)) }
                     DropdownMenu(expanded = menu, onDismissRequest = { menu = false }) {
                         DropdownMenuItem(text = { Text(stringResource(R.string.edit)) }, leadingIcon = { Icon(Icons.Rounded.Edit, null) }, onClick = { menu = false; onEdit() })
+                        if (item.hasBuild && item.installedVersion == null) {
+                            // The main button installs the kept build; building a fresh one stays one tap away.
+                            DropdownMenuItem(text = { Text(stringResource(R.string.build_install)) }, leadingIcon = { Icon(Icons.Rounded.Build, null) }, onClick = { menu = false; onBuild() })
+                        }
                         DropdownMenuItem(text = { Text(stringResource(R.string.rebuild)) }, leadingIcon = { Icon(Icons.Rounded.Build, null) }, onClick = { menu = false; onBuild() })
                         if (item.installedVersion != null) {
                             DropdownMenuItem(text = { Text(stringResource(R.string.uninstall_clone)) }, leadingIcon = { Icon(Icons.Rounded.Delete, null) }, onClick = { menu = false; onUninstall() })
@@ -273,7 +280,11 @@ private fun CloneCard(
                     item.updateAvailable -> FilledTonalButton(onClick = onBuild, modifier = grow, contentPadding = TightButtonPadding) {
                         Icon(Icons.Rounded.SystemUpdate, null, Modifier.size(18.dp)); Spacer(Modifier.width(6.dp)); OneLine(stringResource(R.string.update))
                     }
-                    item.installedVersion == null -> FilledTonalButton(onClick = onBuild, modifier = grow, contentPadding = TightButtonPadding) {
+                    // A kept build means the clone can go back on the phone as it is, without building it again.
+                    item.hasBuild -> FilledTonalButton(onClick = onInstall, modifier = grow, contentPadding = TightButtonPadding) {
+                        Icon(Icons.Rounded.InstallMobile, null, Modifier.size(18.dp)); Spacer(Modifier.width(6.dp)); OneLine(stringResource(R.string.install))
+                    }
+                    else -> FilledTonalButton(onClick = onBuild, modifier = grow, contentPadding = TightButtonPadding) {
                         Icon(Icons.Rounded.Build, null, Modifier.size(18.dp)); Spacer(Modifier.width(6.dp)); OneLine(stringResource(R.string.build_install))
                     }
                 }

@@ -11,6 +11,11 @@ class Settings(context: Context) {
         get() = prefs.getBoolean("use_shizuku", true)
         set(v) = prefs.edit { putBoolean("use_shizuku", v) }
 
+    /** Who installs clones: `""` for Android's own prompt, `shizuku:<id>`, or `other:<package>`. */
+    var installer: String
+        get() = prefs.getString("installer", "") ?: ""
+        set(v) = prefs.edit { putString("installer", v) }
+
     /** Rebuild + reinstall clones in the background when their original app updates (needs Shizuku). */
     var autoUpdate: Boolean
         get() = prefs.getBoolean("auto_update", false)

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- APKs handed to another installer. Only the files a hand-off explicitly shared are reachable. -->
+<paths>
+    <files-path name="handoff" path="handoff/" />
+</paths>

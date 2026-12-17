@@ -28,6 +28,7 @@ import dev.alge.mikage.data.Settings
 import dev.alge.mikage.data.SourceKind
 import dev.alge.mikage.engine.ApkExporter
 import dev.alge.mikage.engine.ApkSources
+import dev.alge.mikage.engine.BuiltClone
 import dev.alge.mikage.engine.CrashClassifier
 import dev.alge.mikage.engine.CrashCause
 import dev.alge.mikage.engine.CrashResult
@@ -61,6 +62,8 @@ data class CloneItem(
     val updateAvailable: Boolean,
     /** Special accesses the installed clone asks for, and whether each is granted. */
     val access: List<Pair<SpecialAccess, Boolean>> = emptyList(),
+    /** A build of this clone is kept, so it can be put back without building it again. */
+    val hasBuild: Boolean = false,
 ) {
     val missingAccess: List<SpecialAccess> get() = access.filterNot { it.second }.map { it.first }
 }
@@ -183,7 +186,7 @@ class MainViewModel(app: Application) : AndroidViewModel(app) {
                     }
                 }.getOrNull()
                 val access = if (installed != null && !c.inSandbox) SpecialAccess.forPackage(ctx, c.clonePackage) else emptyList()
-                CloneItem(c, icon?.toBitmap(128, 128)?.asImageBitmap(), installed, c.id in outdated, access)
+                CloneItem(c, icon?.toBitmap(128, 128)?.asImageBitmap(), installed, c.id in outdated, access, BuiltClone.exists(ctx, c))
             }
         }
     }
@@ -329,6 +332,9 @@ class MainViewModel(app: Application) : AndroidViewModel(app) {
 
     fun rebuild(config: CloneConfig) = runBuild(config)
 
+    /** Puts a clone that is no longer installed back, using the build that was kept. */
+    fun install(config: CloneConfig) = runInstall(config)
+
     private fun runBuild(config: CloneConfig) {
         if (build?.running == true) return
         val icon = (editorPreviewFor(config) ?: clones.firstOrNull { it.config.id == config.id }?.icon)
@@ -336,17 +342,7 @@ class MainViewModel(app: Application) : AndroidViewModel(app) {
         viewModelScope.launch {
             val result = try {
                 CloneOperations.buildAndInstall(ctx, config) { line ->
-                    viewModelScope.launch(Dispatchers.Main) {
-                        build?.let {
-                            val stage = when {
-                                line.startsWith("Patching") -> 1
-                                line.startsWith("Signing") -> 2
-                                line.startsWith("Installing") || line.startsWith("Waiting") -> 3
-                                else -> it.stage
-                            }
-                            build = it.copy(logs = it.logs + line, stage = maxOf(stage, it.stage))
-                        }
-                    }
+                    viewModelScope.launch(Dispatchers.Main) { addLog(line) }
                 }
             } catch (t: Throwable) {
                 InstallResult(false, t.message ?: t.javaClass.simpleName).also {
@@ -355,6 +351,36 @@ class MainViewModel(app: Application) : AndroidViewModel(app) {
             }
             build?.let { build = it.copy(running = false, result = result, stage = if (result.success) 4 else it.stage) }
             refreshClones()
+        }
+    }
+
+    private fun runInstall(config: CloneConfig) {
+        if (build?.running == true) return
+        val icon = (editorPreviewFor(config) ?: clones.firstOrNull { it.config.id == config.id }?.icon)
+        build = BuildState(config.clonePackage, config.label, icon, running = true, logs = listOf("Installing the build of ${config.label}…"), inSandbox = config.inSandbox)
+        viewModelScope.launch {
+            val result = try {
+                CloneOperations.installExisting(ctx, config) { line ->
+                    viewModelScope.launch(Dispatchers.Main) { addLog(line) }
+                }
+            } catch (t: Throwable) {
+                InstallResult(false, t.message ?: t.javaClass.simpleName).also { addLog("✗ ${it.message}") }
+            }
+            build?.let { build = it.copy(running = false, result = result, stage = if (result.success) 4 else it.stage) }
+            refreshClones()
+        }
+    }
+
+    /** Adds one line to the progress screen; installing starts at the installing step, which is stage 3. */
+    private fun addLog(line: String) {
+        build?.let {
+            val stage = when {
+                line.startsWith("Patching") -> 1
+                line.startsWith("Signing") -> 2
+                line.startsWith("Installing") || line.startsWith("Waiting") -> 3
+                else -> it.stage
+            }
+            build = it.copy(logs = it.logs + line, stage = maxOf(stage, it.stage))
         }
     }
 

@@ -21,8 +21,11 @@ import kotlin.coroutines.resumeWithException
 object ShizukuInstaller {
     const val PERMISSION_REQUEST_CODE = 4711
 
-    /** How long to wait for the shell service to start. Weak phones take a while to load a second dex. */
-    private const val BIND_SECONDS = 30L
+    /**
+     * How long to wait for the shell service. Shizuku gives up on a service that hasn't started after
+     * 30s, so waiting much longer only makes the failure slower to appear.
+     */
+    private const val BIND_SECONDS = 32L
 
     private const val TAG = "MikageShizuku"
 
@@ -123,7 +126,7 @@ object ShizukuInstaller {
             // Without a record of its own, Shizuku shows its prompt ("Allow Mikage to use Shizuku?")
             // rather than starting anything, so this is the user's turn, not a fault.
             throw ServiceUnavailable(
-                "Shizuku asked for the shell service but never started it. Open Shizuku, turn Mikage off and back on in its app list, then try again.",
+                "Shizuku has Mikage at the top of its list, but the shell service never starts. Run Shizuku with wireless debugging again (it writes a record of allowed apps in the old format), or reboot and start it that way.",
             )
         }
     }

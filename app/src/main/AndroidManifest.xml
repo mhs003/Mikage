@@ -137,6 +137,16 @@
             android:authorities="${applicationId}.sandboxfiles"
             android:exported="false"
             android:grantUriPermissions="true" />
+        <!-- Built clone APKs, handed to whichever installer the user picked. -->
+        <provider
+            android:name="androidx.core.content.FileProvider"
+            android:authorities="${applicationId}.install"
+            android:exported="false"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/install_paths" />
+        </provider>
 
         <activity
             android:name=".MainActivity"

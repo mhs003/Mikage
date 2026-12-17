@@ -93,6 +93,18 @@ object Sandbox {
     const val CMD_SET_AUTO_FREEZE = "set_auto_freeze"
     const val CMD_RECEIVE_FILES = "receive_files"
     const val CMD_BRING_OUT = "bring_out"
+    const val CMD_SHELL = "shell"
+
+    /**
+     * The only commands Shizuku may run on the device: the two Android keeps from ordinary apps but
+     * allows adb/shell, so an app that has Shizuku can turn them on or off. Added to by hand, never
+     * taken from a caller.
+     */
+    val SHELL_COMMANDS = mapOf(
+        "verifier_off" to listOf("settings", "put", "global", "package_verifier_enable", "0"),
+        "verifier_install_off" to listOf("settings", "put", "global", "verifier_verify_adb_installs", "0"),
+        "user_verifier_off" to listOf("settings", "put", "global", "package_verifier_user_consent", "-1"),
+    )
 
     const val ARG_PACKAGE = "package"
     const val ARG_ON = "on"
@@ -106,6 +118,8 @@ object Sandbox {
     const val ARG_WIDGETS = "widgets"
     const val ARG_INTERACTION = "interaction"
     const val ARG_AUTO_FREEZE = "auto_freeze"
+    const val ARG_COMMAND = "command"
+    const val ARG_OUTPUT = "output"
 
     /** True in the copy of Mikage living inside the sandbox, which never shows its own UI. */
     fun isInside(context: Context): Boolean = SandboxPolicy.isOwner(context)
