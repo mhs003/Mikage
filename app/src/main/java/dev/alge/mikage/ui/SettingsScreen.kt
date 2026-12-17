@@ -72,6 +72,9 @@ import dev.alge.mikage.ui.hints.ScreenHints
 import dev.alge.mikage.ui.hints.hintTarget
 import dev.alge.mikage.ui.theme.ThemeRepository
 import androidx.compose.runtime.collectAsState
+import androidx.compose.runtime.LaunchedEffect
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.withContext
 import android.widget.Toast
 import rikka.shizuku.Shizuku
 
@@ -171,11 +174,16 @@ fun SettingsScreen(vm: MainViewModel) {
             Modifier.fillMaxSize().padding(padding).verticalScroll(rememberScrollState()).padding(16.dp),
             verticalArrangement = Arrangement.spacedBy(16.dp),
         ) {
-            val running = remember(tick) { ShizukuInstaller.isRunning() }
-            // The runtime permission Shizuku hands out, as opposed to shell access, which is declared in the manifest.
-            val granted = remember(tick) { ShizukuInstaller.hasPermission() }
-            val shell = remember(tick) { ShizukuInstaller.hasShellPermission(context) }
-            val ready = running && granted && shell
+            // Asked off the main thread: every Shizuku call goes through the system server's binder
+            // pool, which stalls for seconds on a busy phone and would freeze the screen with it.
+            var running by remember(tick) { mutableStateOf(false) }
+            var granted by remember(tick) { mutableStateOf(false) }
+            LaunchedEffect(tick) {
+                val state = withContext(Dispatchers.IO) { ShizukuInstaller.isRunning() to ShizukuInstaller.hasPermission() }
+                running = state.first
+                granted = state.second
+            }
+            val ready = running && granted
 
             SettingsCard(stringResource(R.string.language)) {
                 Text(stringResource(R.string.language_desc), style = MaterialTheme.typography.bodyMedium)
@@ -202,7 +210,6 @@ fun SettingsScreen(vm: MainViewModel) {
                 Text(
                     when {
                         ready -> stringResource(R.string.shizuku_ready)
-                        running && !shell -> stringResource(R.string.shizuku_no_shell)
                         running -> stringResource(R.string.shizuku_unauthorized)
                         else -> stringResource(R.string.shizuku_not_running)
                     },
@@ -211,11 +218,6 @@ fun SettingsScreen(vm: MainViewModel) {
                 Spacer(Modifier.height(8.dp))
                 when {
                     ready -> Unit
-                    running && !shell -> Text(
-                        stringResource(R.string.shizuku_no_shell_desc),
-                        style = MaterialTheme.typography.bodySmall,
-                        color = MaterialTheme.colorScheme.onSurfaceVariant,
-                    )
                     running && !granted -> Button(onClick = ShizukuInstaller::requestPermission) { Text(stringResource(R.string.shizuku_authorize)) }
                     !running -> OutlinedButton(onClick = {
                         context.startActivity(Intent(Intent.ACTION_VIEW, Uri.parse("https://shizuku.rikka.app/download/")))

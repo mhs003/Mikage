@@ -156,6 +156,7 @@ class MainViewModel(app: Application) : AndroidViewModel(app) {
     private var afterPermission: (() -> Unit)? = null
     private val permissionListener = Shizuku.OnRequestPermissionResultListener { code, result ->
         if (code != ShizukuInstaller.PERMISSION_REQUEST_CODE) return@OnRequestPermissionResultListener
+        ShizukuInstaller.onPermissionResult(result == PackageManager.PERMISSION_GRANTED)
         val next = afterPermission
         afterPermission = null
         if (result == PackageManager.PERMISSION_GRANTED && next != null) viewModelScope.launch(Dispatchers.Main) { next() }
