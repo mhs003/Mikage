@@ -81,6 +81,7 @@ import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.text.font.FontWeight
@@ -198,6 +199,15 @@ fun EditorScreen(vm: MainViewModel) {
                         style = MaterialTheme.typography.labelMedium,
                         color = MaterialTheme.colorScheme.secondary,
                     )
+                    // What putting it back costs in disk, when a build is kept.
+                    val ctx = LocalContext.current
+                    state.buildBytes?.let { bytes ->
+                        Text(
+                            stringResource(R.string.kept_build, android.text.format.Formatter.formatShortFileSize(ctx, bytes)),
+                            style = MaterialTheme.typography.labelSmall,
+                            color = MaterialTheme.colorScheme.onSurfaceVariant,
+                        )
+                    }
                 }
             }
 

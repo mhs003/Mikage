@@ -129,6 +129,7 @@ fun ClonesPage(vm: MainViewModel, onNewClone: () -> Unit, active: Boolean = true
                 onDelete = { confirmDelete = item },
                 onAccess = { accessFor = item.config.id },
                 onWhyNot = { vm.checkStart(item.config.clonePackage) },
+                onForgetBuild = { vm.forgetBuild(item.config) },
             )
         }
     }
@@ -205,6 +206,7 @@ private fun CloneCard(
     onDelete: () -> Unit,
     onAccess: () -> Unit,
     onWhyNot: () -> Unit,
+    onForgetBuild: () -> Unit,
 ) {
     val c = item.config
     val ctx = LocalContext.current
@@ -253,13 +255,20 @@ private fun CloneCard(
                     IconButton(onClick = { menu = true }) { Icon(Icons.Rounded.MoreVert, stringResource(R.string.more)) }
                     DropdownMenu(expanded = menu, onDismissRequest = { menu = false }) {
                         DropdownMenuItem(text = { Text(stringResource(R.string.edit)) }, leadingIcon = { Icon(Icons.Rounded.Edit, null) }, onClick = { menu = false; onEdit() })
-                        if (item.hasBuild && item.installedVersion == null) {
+                        if (item.buildBytes != null && item.installedVersion == null) {
                             // The main button installs the kept build; building a fresh one stays one tap away.
                             DropdownMenuItem(text = { Text(stringResource(R.string.build_install)) }, leadingIcon = { Icon(Icons.Rounded.Build, null) }, onClick = { menu = false; onBuild() })
                         }
                         DropdownMenuItem(text = { Text(stringResource(R.string.rebuild)) }, leadingIcon = { Icon(Icons.Rounded.Build, null) }, onClick = { menu = false; onBuild() })
                         if (item.installedVersion != null) {
                             DropdownMenuItem(text = { Text(stringResource(R.string.uninstall_clone)) }, leadingIcon = { Icon(Icons.Rounded.Delete, null) }, onClick = { menu = false; onUninstall() })
+                        }
+                        if (item.buildBytes != null) {
+                            DropdownMenuItem(
+                                text = { Text(stringResource(R.string.forget_build)) },
+                                leadingIcon = { Icon(Icons.Rounded.Delete, null) },
+                                onClick = { menu = false; onForgetBuild() },
+                            )
                         }
                         // Sandbox clones live in another profile, where this check can't start them.
                         if (item.installedVersion != null && !c.inSandbox) {
@@ -281,7 +290,7 @@ private fun CloneCard(
                         Icon(Icons.Rounded.SystemUpdate, null, Modifier.size(18.dp)); Spacer(Modifier.width(6.dp)); OneLine(stringResource(R.string.update))
                     }
                     // A kept build means the clone can go back on the phone as it is, without building it again.
-                    item.hasBuild -> FilledTonalButton(onClick = onInstall, modifier = grow, contentPadding = TightButtonPadding) {
+                    item.buildBytes != null -> FilledTonalButton(onClick = onInstall, modifier = grow, contentPadding = TightButtonPadding) {
                         Icon(Icons.Rounded.InstallMobile, null, Modifier.size(18.dp)); Spacer(Modifier.width(6.dp)); OneLine(stringResource(R.string.install))
                     }
                     else -> FilledTonalButton(onClick = onBuild, modifier = grow, contentPadding = TightButtonPadding) {

@@ -68,6 +68,7 @@
     <string name="installer_desc">Mikage builds the clone; the installer you pick below puts it on the phone.</string>
     <string name="installer_current">Now: %1$s</string>
     <string name="installer_change">Change installer</string>
+    <string name="installer_gone">Android (the app you picked was removed)</string>
     <string name="installer_android_desc">Android\'s own prompt: one tap to confirm each install.</string>
     <string name="installer_shizuku_desc">No confirmation. Needs Shizuku running and Mikage allowed in it.</string>
     <string name="installer_none">No other installer apps were found on this phone.</string>
@@ -126,6 +127,8 @@
     <string name="remove_from_list">Remove from list</string>
     <string name="build_install">Build &amp; install</string>
     <string name="install">Install</string>
+    <string name="forget_build">Delete kept build</string>
+    <string name="kept_build">Kept build: %1$s</string>
     <string name="customize">Customize</string>
     <string name="status_update">Update available</string>
     <string name="status_installed">Installed · %1$s</string>

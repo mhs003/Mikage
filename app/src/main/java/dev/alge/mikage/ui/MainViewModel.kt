@@ -61,10 +61,10 @@ data class CloneItem(
     val icon: ImageBitmap?,
     val installedVersion: Long?,
     val updateAvailable: Boolean,
+    /** Size on disk of the build that is kept, or null when there isn't one. */
+    val buildBytes: Long? = null,
     /** Special accesses the installed clone asks for, and whether each is granted. */
     val access: List<Pair<SpecialAccess, Boolean>> = emptyList(),
-    /** A build of this clone is kept, so it can be put back without building it again. */
-    val hasBuild: Boolean = false,
 ) {
     val missingAccess: List<SpecialAccess> get() = access.filterNot { it.second }.map { it.first }
 }
@@ -78,6 +78,8 @@ data class EditorState(
     val preview: ImageBitmap?,
     val tamper: TamperReport = TamperReport(TamperRisk.NONE, null, ""),
     val packageError: String? = null,
+    /** Size of the clone's kept build, when there is one. */
+    val buildBytes: Long? = null,
 )
 
 /**
@@ -187,7 +189,11 @@ class MainViewModel(app: Application) : AndroidViewModel(app) {
                     }
                 }.getOrNull()
                 val access = if (installed != null && !c.inSandbox) SpecialAccess.forPackage(ctx, c.clonePackage) else emptyList()
-                CloneItem(c, icon?.toBitmap(128, 128)?.asImageBitmap(), installed, c.id in outdated, access, BuiltClone.exists(ctx, c))
+                CloneItem(
+                    c, icon?.toBitmap(128, 128)?.asImageBitmap(), installed, c.id in outdated,
+                    BuiltClone.apks(ctx, c).sumOf { it.length() }.takeIf { it > 0 },
+                    access,
+                )
             }
         }
     }
@@ -268,6 +274,7 @@ class MainViewModel(app: Application) : AndroidViewModel(app) {
             sourceVersion = source.versionName,
             permissions = source.requestedPermissions.distinct().sorted(),
             preview = preview(config, source.icon),
+            buildBytes = BuiltClone.apks(ctx, config).sumOf { it.length() }.takeIf { it > 0 },
             tamper = source.tamper,
         )
         screen = Screen.Editor
@@ -422,7 +429,14 @@ class MainViewModel(app: Application) : AndroidViewModel(app) {
         repo.remove(config.id)
         SigningKeys.deleteCloneKey(ctx, config.id)
         ApkSources.sourceDir(ctx, config.id).deleteRecursively()
+        BuiltClone.delete(ctx, config)
         config.customIconPath?.let { File(it).delete() }
+    }
+
+    /** Throws away a clone's kept build, so its card offers building again rather than installing. */
+    fun forgetBuild(config: CloneConfig) {
+        BuiltClone.delete(ctx, config)
+        refreshClones()
     }
 
     fun launchIntent(packageName: String): Intent? = ctx.packageManager.getLaunchIntentForPackage(packageName)
@@ -526,6 +540,7 @@ class MainViewModel(app: Application) : AndroidViewModel(app) {
             screen = Screen.Home
             onReady(
                 EditorState(
+                    buildBytes = BuiltClone.apks(ctx, c).sumOf { it.length() }.takeIf { it > 0 },
                     config = c,
                     isNew = false,
                     sourceIcon = source.icon,

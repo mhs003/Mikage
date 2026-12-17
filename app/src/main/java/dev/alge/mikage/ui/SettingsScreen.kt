@@ -439,10 +439,15 @@ private fun ToggleRow(title: String, subtitle: String, checked: Boolean, enabled
 /** The name of whatever is set to install clones, for the settings list. */
 private fun installerLabel(context: android.content.Context, stored: String): String = when {
     stored == InstallerChoice.SHIZUKU -> "Shizuku"
-    stored.isNotBlank() -> InstallerChoice.packageOf(stored)?.let { pkg ->
-        runCatching { context.packageManager.getApplicationLabel(context.packageManager.getApplicationInfo(pkg, 0)).toString() }
-            .getOrDefault(pkg)
-    } ?: InstallerChoice.packageOf(stored).orEmpty()
+    stored.isNotBlank() -> {
+        val pkg = InstallerChoice.packageOf(stored)
+        // A chosen installer that has since been uninstalled can't do anything, so say what happens next
+        // instead of naming an app that is no longer there.
+        val installed = pkg != null && runCatching { context.packageManager.getApplicationInfo(pkg, 0) }.isSuccess
+        if (!installed) context.getString(R.string.installer_gone) else
+            runCatching { context.packageManager.getApplicationLabel(context.packageManager.getApplicationInfo(pkg!!, 0)).toString() }
+                .getOrDefault(pkg)
+    }
     else -> "Android"
 }
 

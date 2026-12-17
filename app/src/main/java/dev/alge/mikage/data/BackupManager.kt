@@ -24,7 +24,7 @@ import java.util.zip.ZipOutputStream
 object BackupManager {
     private const val MARKER = "mikage-backup.txt"
     private val FILES = listOf("clones.json", "signing.p12")
-    private val DIRS = listOf("sources", "icons", "keys")
+    private val DIRS = listOf("sources", "icons", "keys", "built")
     private val PREFS = listOf("settings", "theme")
     private const val SPACES = "spaces.json"
 
