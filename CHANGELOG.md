@@ -4,6 +4,13 @@ Everything that's changed in Mikage, newest first. You can grab any version's AP
 
 The entries below from 3.0.1 down are the history Mikage inherited from [TwinnDroid](https://github.com/starlightjulie/TwinnDroid), the project it's forked from, exactly as that project shipped it. Mikage's own changes start with 4.0.0.
 
+## Unreleased
+
+- **Pick who installs your clones.** Settings → **Who installs clones** lists Android's own installer, Shizuku, and every installer app on the phone (InstallerX, a store with an installer, a file manager that has one). Mikage builds the clone and hands the APKs to the app you picked, so the install screen you know is the one you get.
+- **Uninstalled by mistake? Install it back.** The last build of every clone is kept, so a clone that isn't on the phone shows **Install** instead of **Build & install**, and it goes back on as it was without being rebuilt. Building a fresh one is still in the card's menu.
+- **No more "unsafe app" interruptions.** Mikage can now turn off Android's install verifier for sideloaded clones, which was deleting them right after installing on some phones.
+- **Shizuku says what's wrong.** When Shizuku can't run the install service, the build screen now says so in plain words instead of waiting and then reporting a timeout.
+
 ## 4.0.3
 
 - **One APK per phone.** Each release now has `app-release.apk` for any phone, plus `app-arm64-v8a-release.apk`, `app-armeabi-v7a-release.apk`, `app-x86-release.apk` and `app-x86_64-release.apk` for each CPU type, and `app-debug.apk` for testing. `SHA256SUMS.txt` has a checksum for every file. Mikage has very little native code, so the per-CPU builds are only a few kilobytes smaller.

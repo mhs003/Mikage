@@ -79,6 +79,7 @@ Mikage releases are signed with Mikage's own key. **Settings → About** shows *
 
 1. Grab `app-release.apk` from the [latest release](../../releases/latest). It works on every phone. If you'd rather have the build for your phone's CPU, pick `app-arm64-v8a-release.apk` for most phones, or `app-armeabi-v7a-release.apk` for older ones.
 2. Open it on your phone. If Android asks, let your browser or file manager install unknown apps.
+   The clones you make are installed by whichever installer you choose in **Settings → Who installs clones**: Android's own prompt, Shizuku, or an installer app already on your phone. The last build of each clone is kept, so a clone you uninstalled shows **Install** and goes back without being rebuilt.
 3. Open Mikage and go to the **New clone** tab (or just swipe left).
 4. Pick the app you want to copy, or tap **From an APK file**.
 5. Change the name, icon or permissions if you want, then tap **Clone & install**.
