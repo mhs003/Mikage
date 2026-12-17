@@ -31,7 +31,6 @@
     <string name="tab_new_clone">Новый клон</string>
     <string name="tab_extract">Извлечь</string>
     <string name="tap_to_return">Коснитесь, чтобы вернуться</string>
-    <string name="credit_made_by">Автор:</string>
     <string name="update_title">Доступно обновление</string>
     <string name="update_versions">Вышел Mikage %1$s. У вас %2$s.</string>
     <string name="update_now">Обновить</string>

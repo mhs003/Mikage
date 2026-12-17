@@ -24,7 +24,6 @@ import androidx.compose.material.icons.rounded.Verified
 import androidx.compose.material3.CircularProgressIndicator
 import androidx.compose.ui.draw.scale
 import androidx.compose.ui.graphics.vector.ImageVector
-import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
@@ -35,12 +34,10 @@ import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.rememberScrollState
-import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.rounded.ArrowBack
 import androidx.compose.material.icons.rounded.Check
-import androidx.compose.material.icons.rounded.LocalCafe
 import androidx.compose.material.icons.rounded.SystemUpdate
 import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.Button
@@ -80,7 +77,6 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.platform.LocalContext
-import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
@@ -90,47 +86,10 @@ import dev.alge.mikage.data.AppUpdate
 import dev.alge.mikage.data.Languages
 import dev.alge.mikage.data.UpdateChecker
 
-const val CREATOR_GITHUB = "https://github.com/starlightjulie"
-const val CREATOR_KOFI = "https://ko-fi.com/vvanadium"
 const val LICENSE_URL = "https://github.com/mhs003/Mikage/blob/main/ADDITIONAL-TERMS.md"
 
 fun Context.openUrl(url: String) {
     runCatching { startActivity(Intent(Intent.ACTION_VIEW, Uri.parse(url)).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)) }
-}
-
-/** Small "Made by StarlightJulie · Ko-fi" line that sits above the tab bar. */
-@Composable
-fun CreatorCredit(modifier: Modifier = Modifier) {
-    val context = LocalContext.current
-    val dim = MaterialTheme.colorScheme.onSurfaceVariant.copy(alpha = 0.8f)
-    Row(
-        modifier.fillMaxWidth(),
-        horizontalArrangement = Arrangement.Center,
-        verticalAlignment = Alignment.CenterVertically,
-    ) {
-        Text(stringResource(R.string.credit_made_by), style = MaterialTheme.typography.labelSmall, color = dim)
-        CreditLink(
-            icon = { Icon(painterResource(R.drawable.ic_github), null, Modifier.size(13.dp), tint = dim) },
-            label = "StarlightJulie",
-        ) { context.openUrl(CREATOR_GITHUB) }
-        Text("·", style = MaterialTheme.typography.labelSmall, color = dim)
-        CreditLink(
-            icon = { Icon(Icons.Rounded.LocalCafe, null, Modifier.size(14.dp), tint = dim) },
-            label = "Ko-fi",
-        ) { context.openUrl(CREATOR_KOFI) }
-    }
-}
-
-@Composable
-private fun CreditLink(icon: @Composable () -> Unit, label: String, onClick: () -> Unit) {
-    Row(
-        Modifier.clip(RoundedCornerShape(8.dp)).clickable(onClick = onClick).padding(horizontal = 6.dp, vertical = 3.dp),
-        verticalAlignment = Alignment.CenterVertically,
-    ) {
-        icon()
-        Spacer(Modifier.width(4.dp))
-        Text(label, style = MaterialTheme.typography.labelSmall, fontWeight = FontWeight.SemiBold, color = MaterialTheme.colorScheme.primary)
-    }
 }
 
 /** Startup pop-up when GitHub has a newer release. A thin wrapper over [ApkInstallDialog]. */

@@ -36,7 +36,7 @@ class UpdateWorker(context: Context, params: WorkerParameters) : CoroutineWorker
         val outdated = CloneOperations.outdated(ctx)
         if (outdated.isEmpty()) return Result.success()
 
-        val remaining = if (settings.autoUpdate && settings.useShizuku && ShizukuInstaller.hasPermission()) {
+        val remaining = if (settings.autoUpdate && settings.useShizuku && ShizukuInstaller.isUsable(ctx)) {
             outdated.filterNot { c ->
                 runCatching { CloneOperations.buildAndInstall(ctx, c, allowPrompt = false) {}.success }.getOrDefault(false)
             }

@@ -21,6 +21,18 @@
         android:name="android.hardware.nfc.hce"
         android:required="false" />
 
+    <!-- Shizuku (optional, for prompt-free installs). Both are needed: the runtime permission is the
+         one Shizuku grants, but the server only accepts calls from apps that also declare shell
+         access, so without ADB_SHELL every request is refused and installs fall back to the
+         system installer. It is declared here because, without root, Shizuku gets its shell from
+         adb. -->
+    <uses-permission
+        android:name="moe.shizuku.manager.permission.API_V23"
+        tools:ignore="ProtectedPermissions" />
+    <uses-permission
+        android:name="moe.shizuku.manager.permission.ADB_SHELL"
+        tools:ignore="ProtectedPermissions" />
+
     <!-- Keeps the sandbox bridge to apps signed with Mikage's own key -->
     <permission
         android:name="dev.alge.mikage.permission.SANDBOX_BRIDGE"

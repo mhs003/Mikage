@@ -15,7 +15,6 @@ import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.rememberScrollState
-import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.rounded.ArrowBack
@@ -50,11 +49,9 @@ import androidx.compose.foundation.layout.size
 import android.content.ClipData
 import android.content.ClipboardManager
 import androidx.compose.material.icons.rounded.ContentCopy
-import androidx.compose.material.icons.rounded.LocalCafe
 import androidx.compose.material.icons.rounded.Translate
 import androidx.compose.material.icons.rounded.Verified
 import androidx.compose.material.icons.rounded.WarningAmber
-import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.res.pluralStringResource
 import androidx.compose.ui.res.stringResource
 import dev.alge.mikage.BuildConfig
@@ -175,7 +172,10 @@ fun SettingsScreen(vm: MainViewModel) {
             verticalArrangement = Arrangement.spacedBy(16.dp),
         ) {
             val running = remember(tick) { ShizukuInstaller.isRunning() }
+            // The runtime permission Shizuku hands out, as opposed to shell access, which is declared in the manifest.
             val granted = remember(tick) { ShizukuInstaller.hasPermission() }
+            val shell = remember(tick) { ShizukuInstaller.hasShellPermission(context) }
+            val ready = running && granted && shell
 
             SettingsCard(stringResource(R.string.language)) {
                 Text(stringResource(R.string.language_desc), style = MaterialTheme.typography.bodyMedium)
@@ -201,7 +201,8 @@ fun SettingsScreen(vm: MainViewModel) {
             SettingsCard(stringResource(R.string.shizuku_title)) {
                 Text(
                     when {
-                        granted -> stringResource(R.string.shizuku_ready)
+                        ready -> stringResource(R.string.shizuku_ready)
+                        running && !shell -> stringResource(R.string.shizuku_no_shell)
                         running -> stringResource(R.string.shizuku_unauthorized)
                         else -> stringResource(R.string.shizuku_not_running)
                     },
@@ -209,6 +210,12 @@ fun SettingsScreen(vm: MainViewModel) {
                 )
                 Spacer(Modifier.height(8.dp))
                 when {
+                    ready -> Unit
+                    running && !shell -> Text(
+                        stringResource(R.string.shizuku_no_shell_desc),
+                        style = MaterialTheme.typography.bodySmall,
+                        color = MaterialTheme.colorScheme.onSurfaceVariant,
+                    )
                     running && !granted -> Button(onClick = ShizukuInstaller::requestPermission) { Text(stringResource(R.string.shizuku_authorize)) }
                     !running -> OutlinedButton(onClick = {
                         context.startActivity(Intent(Intent.ACTION_VIEW, Uri.parse("https://shizuku.rikka.app/download/")))
@@ -339,19 +346,6 @@ fun SettingsScreen(vm: MainViewModel) {
                     )
                 }
                 WhatsNewSection(whatsNewOpen)
-                Spacer(Modifier.height(8.dp))
-                ButtonRow {
-                    OutlinedButton(onClick = { context.openUrl(CREATOR_GITHUB) }) {
-                        Icon(painterResource(R.drawable.ic_github), null, Modifier.size(16.dp))
-                        Spacer(Modifier.width(6.dp))
-                        Text("StarlightJulie")
-                    }
-                    OutlinedButton(onClick = { context.openUrl(CREATOR_KOFI) }) {
-                        Icon(Icons.Rounded.LocalCafe, null, Modifier.size(16.dp))
-                        Spacer(Modifier.width(6.dp))
-                        Text("Ko-fi")
-                    }
-                }
                 Spacer(Modifier.height(8.dp))
                 Text(
                     stringResource(R.string.license_notice),

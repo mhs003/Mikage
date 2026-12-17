@@ -31,7 +31,6 @@
     <string name="tab_new_clone">새 클론</string>
     <string name="tab_extract">추출</string>
     <string name="tap_to_return">아무 곳이나 탭하면 돌아갑니다</string>
-    <string name="credit_made_by">제작</string>
     <string name="update_title">업데이트 가능</string>
     <string name="update_versions">Mikage %1$s 버전이 나왔습니다. 현재 버전은 %2$s입니다.</string>
     <string name="update_now">지금 업데이트</string>

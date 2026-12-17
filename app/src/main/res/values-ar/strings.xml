@@ -31,7 +31,6 @@
     <string name="tab_new_clone">نسخة جديدة</string>
     <string name="tab_extract">استخراج</string>
     <string name="tap_to_return">انقر في أي مكان للعودة</string>
-    <string name="credit_made_by">من صنع</string>
     <string name="update_title">يتوفر تحديث</string>
     <string name="update_versions">صدر Mikage %1$s. لديك الإصدار %2$s.</string>
     <string name="update_now">حدّث الآن</string>

@@ -79,7 +79,7 @@ fun ClonesPage(vm: MainViewModel, onNewClone: () -> Unit, active: Boolean = true
     var confirmDelete by remember { mutableStateOf<CloneItem?>(null) }
     var accessFor by remember { mutableStateOf<String?>(null) }
     val canInstall = context.packageManager.canRequestPackageInstalls() ||
-        (vm.settings.useShizuku && ShizukuInstaller.hasPermission())
+        (vm.settings.useShizuku && ShizukuInstaller.isUsable(context))
 
     LazyColumn(
         Modifier.fillMaxSize(),

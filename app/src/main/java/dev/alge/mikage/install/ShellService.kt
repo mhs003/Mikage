@@ -24,28 +24,42 @@ class ShellService() : IShellService.Stub() {
     override fun destroy() = exitProcess(0)
 
     override fun installApks(apks: List<ParcelFileDescriptor>, sizes: LongArray): String {
-        val create = run(ShellArgs.SLOW_SECONDS, "pm", "install-create", "--user", "current", "-r", "-S", sizes.sum().toString())
-        val session = Regex("\\[(\\d+)]").find(create)?.groupValues?.get(1)
-            ?: return if (create.startsWith("Failure:")) create else "Failure: $create"
+        if (apks.isEmpty() || apks.size != sizes.size) return "Failure: nothing to install"
+        // Not merged streams: Android 14+ writes the session id on stderr while it also prints status on
+        // stdout, so reading one stream can miss it. Both are kept and searched.
+        val create = exec(ShellArgs.SLOW_SECONDS, "pm", "install-create", "--user", "current", "-r", "-S", sizes.sum().toString())
+        val session = ShellArgs.sessionId(create.output) ?: return ShellArgs.createFailure(create.output)
+        var committed = false
         try {
             apks.forEachIndexed { i, fd ->
                 val proc = ProcessBuilder("pm", "install-write", "-S", sizes[i].toString(), session, "$i.apk", "-")
                     .redirectErrorStream(true)
                     .start()
-                ParcelFileDescriptor.AutoCloseInputStream(fd).use { input ->
-                    proc.outputStream.use { input.copyTo(it) }
+                // A broken pipe here means pm rejected the write (session gone, storage full); its own
+                // message is read below and is the one worth reporting.
+                try {
+                    ParcelFileDescriptor.AutoCloseInputStream(fd).use { input ->
+                        proc.outputStream.use { input.copyTo(it) }
+                    }
+                } catch (_: java.io.IOException) {
+                    proc.outputStream.close()
                 }
                 val out = proc.inputStream.bufferedReader().readText()
-                proc.waitFor()
-                if (!out.contains("Success")) {
-                    run("pm", "install-abandon", session)
-                    return if (out.startsWith("Failure:")) out else "Failure: $out"
+                if (!proc.waitFor(ShellArgs.SLOW_SECONDS, TimeUnit.SECONDS)) {
+                    proc.destroyForcibly()
+                    return "Failure: install-write timed out"
                 }
+                if (!out.contains("Success")) return ShellArgs.writeFailure(out)
             }
-            return run(ShellArgs.SLOW_SECONDS, "pm", "install-commit", session)
+            // Reading pm's "Success" doesn't install anything by itself; the commit below does.
+            committed = true
+            val commit = run(ShellArgs.SLOW_SECONDS, "pm", "install-commit", session)
+            return if (commit.startsWith("Failure:")) ShellArgs.writeFailure(commit) else commit
         } catch (t: Throwable) {
-            run("pm", "install-abandon", session)
-            return "Failure: ${t.message}"
+            return "Failure: ${t.message ?: t.javaClass.simpleName}"
+        } finally {
+            // Only an abandoned session is dropped; a committed one is the system's business now.
+            if (!committed) run("pm", "install-abandon", session)
         }
     }
 
@@ -171,26 +185,43 @@ class ShellService() : IShellService.Stub() {
         )
     }
 
+    /** What a command printed, with its two streams kept apart. */
+    class Exec(val stdout: String, val stderr: String, val timedOut: Boolean) {
+        val output: String get() = listOf(stdout, stderr).filter { it.isNotEmpty() }.joinToString("\n")
+        val success: Boolean get() = !timedOut && stderr.isEmpty() && !stdout.startsWith("Failure")
+    }
+
     /** Runs a fixed command with the quick time limit. */
     private fun run(vararg cmd: String): String = run(ShellArgs.QUICK_SECONDS, *cmd)
 
     /** Runs a fixed command and returns its output. Gives up after [seconds] and then returns [ShellArgs.TIMED_OUT]. */
     private fun run(seconds: Long, vararg cmd: String): String {
-        val proc = ProcessBuilder(*cmd).redirectErrorStream(true).start()
+        val result = exec(seconds, *cmd)
+        return ShellArgs.result(result.output.trim(), result.timedOut)
+    }
+
+    /**
+     * Runs a fixed command with both streams read separately. Reading them merged loses output when a
+     * command writes to stderr and Android kills it straight after.
+     */
+    private fun exec(seconds: Long, vararg cmd: String): Exec {
+        val proc = ProcessBuilder(*cmd).start()
         val out = StringBuffer()
+        val err = StringBuffer()
         // Read on the side so a full pipe can't stall the command
-        val reader = Thread { try { proc.inputStream.bufferedReader().forEachLine { out.append(it).append('\n') } } catch (_: Exception) {} }
-        reader.isDaemon = true
-        reader.start()
+        val readers = listOf(
+            Thread { try { proc.inputStream.bufferedReader().forEachLine { out.append(it).append('\n') } } catch (_: Exception) {} },
+            Thread { try { proc.errorStream.bufferedReader().forEachLine { err.append(it).append('\n') } } catch (_: Exception) {} },
+        ).onEach { it.isDaemon = true; it.start() }
         var timedOut = false
         try {
             if (!proc.waitFor(seconds, TimeUnit.SECONDS)) { timedOut = true; proc.destroyForcibly() }
-            reader.join(2000)
         } catch (_: InterruptedException) {
             Thread.currentThread().interrupt()
             timedOut = true
             proc.destroyForcibly()
         }
-        return ShellArgs.result(out.toString().trim(), timedOut)
+        readers.forEach { it.join(2000) }
+        return Exec(out.toString().trim(), err.toString().trim(), timedOut)
     }
 }

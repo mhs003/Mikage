@@ -31,7 +31,6 @@
     <string name="tab_new_clone">Yeni klon</string>
     <string name="tab_extract">Çıkar</string>
     <string name="tap_to_return">Geri dönmek için herhangi bir yere dokun</string>
-    <string name="credit_made_by">Yapan:</string>
     <string name="update_title">Güncelleme mevcut</string>
     <string name="update_versions">Mikage %1$s çıktı. Sende %2$s var.</string>
     <string name="update_now">Şimdi güncelle</string>

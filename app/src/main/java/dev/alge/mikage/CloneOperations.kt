@@ -46,8 +46,10 @@ object CloneOperations {
             }
         } else if (settings.useShizuku && ShizukuInstaller.hasPermission()) {
             log("Installing with Shizuku…")
-            ShizukuInstaller.install(context, outputs)
+            ShizukuInstaller.install(context, outputs).also { if (!it.success) log("Shizuku couldn't install: ${it.message}") }
         } else if (allowPrompt) {
+            // Shizuku is switched on but can't be used: say why, or nobody knows what the prompt is for.
+            if (settings.useShizuku) ShizukuInstaller.problem(context)?.let { log("$it Installing with Android's installer instead.") }
             log("Waiting for Android installer confirmation…")
             SessionInstaller.install(context, config.clonePackage, outputs)
         } else {

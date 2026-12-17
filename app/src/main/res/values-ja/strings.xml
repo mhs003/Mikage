@@ -31,7 +31,6 @@
     <string name="tab_new_clone">新規クローン</string>
     <string name="tab_extract">抽出</string>
     <string name="tap_to_return">どこかをタップして戻る</string>
-    <string name="credit_made_by">制作</string>
     <string name="update_title">アップデートがあります</string>
     <string name="update_versions">Mikage %1$s が公開されました。現在のバージョンは %2$s です。</string>
     <string name="update_now">今すぐ更新</string>

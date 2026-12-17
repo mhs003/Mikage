@@ -223,7 +223,6 @@ private fun MainTabs(vm: MainViewModel) {
                 }
             }
         }
-        CreatorCredit(Modifier.padding(top = 2.dp))
         PillTabBar(
             tabs = tabs(),
             selected = pager.targetPage,

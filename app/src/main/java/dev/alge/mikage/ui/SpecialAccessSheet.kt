@@ -38,7 +38,7 @@ import dev.alge.mikage.install.SpecialAccess
 @Composable
 fun SpecialAccessSheet(vm: MainViewModel, item: CloneItem, onDismiss: () -> Unit) {
     val context = LocalContext.current
-    val shizuku = ShizukuInstaller.hasPermission()
+    val shizuku = ShizukuInstaller.isUsable(context)
     ModalBottomSheet(onDismissRequest = onDismiss) {
         Column(Modifier.padding(horizontal = 24.dp).padding(bottom = 32.dp)) {
             Text(stringResource(R.string.special_access), style = MaterialTheme.typography.titleLarge)

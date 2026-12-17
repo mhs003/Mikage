@@ -31,7 +31,6 @@
     <string name="tab_new_clone">নতুন ক্লোন</string>
     <string name="tab_extract">বের করুন</string>
     <string name="tap_to_return">ফিরে যেতে যেকোনো জায়গায় ট্যাপ করুন</string>
-    <string name="credit_made_by">তৈরি করেছেন</string>
     <string name="update_title">আপডেট পাওয়া যাচ্ছে</string>
     <string name="update_versions">Mikage %1$s এসেছে। আপনার কাছে আছে %2$s।</string>
     <string name="update_now">এখনই আপডেট করুন</string>

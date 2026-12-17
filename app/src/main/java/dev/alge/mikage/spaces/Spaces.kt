@@ -105,7 +105,7 @@ object Spaces {
 
     // ---- Changes, through Shizuku
 
-    fun shizukuReady(): Boolean = ShizukuInstaller.hasPermission()
+    fun shizukuReady(context: Context): Boolean = ShizukuInstaller.isUsable(context)
 
     /** 0 if the phone doesn't allow any, -1 if it allows as many as you like. */
     suspend fun limit(context: Context): Int = withContext(Dispatchers.IO) { ShizukuInstaller.shell(context).cloneLimit() }
@@ -174,7 +174,7 @@ object Spaces {
 
     /** Ids of the users that are running now, or null when that can't be told (no Shizuku, or the phone wouldn't say). */
     suspend fun running(context: Context): Set<Int>? = withContext(Dispatchers.IO) {
-        if (!shizukuReady()) return@withContext null
+        if (!shizukuReady(context)) return@withContext null
         val out = runCatching { ShizukuInstaller.shell(context).runningUsers() }.getOrNull() ?: return@withContext null
         if (out.startsWith("Failure")) return@withContext null
         out.split(',').mapNotNull { it.trim().toIntOrNull() }.toSet()

@@ -32,7 +32,6 @@
     <string name="tab_new_clone">New clone</string>
     <string name="tab_extract">Extract</string>
     <string name="tap_to_return">Tap anywhere to return</string>
-    <string name="credit_made_by">Made by</string>
     <string name="update_title">Update available</string>
     <string name="update_versions">Mikage %1$s is out. You have %2$s.</string>
     <string name="update_now">Update now</string>
@@ -60,6 +59,8 @@
     <string name="shizuku_title">Shizuku (optional)</string>
     <string name="shizuku_ready">✓ Ready — clones install without a confirmation dialog.</string>
     <string name="shizuku_unauthorized">Shizuku is running but Mikage isn\'t authorized yet.</string>
+    <string name="shizuku_no_shell">Mikage needs Shizuku\'s shell permission.</string>
+    <string name="shizuku_no_shell_desc">Shizuku lets Mikage install clones silently only when it is run through adb, which asks for this permission when Mikage is installed. Restart Shizuku, or reboot the phone, so it picks Mikage up again. Installs keep working with Android\'s own installer until then.</string>
     <string name="shizuku_not_running">Not running. Install Shizuku and start it with Wireless debugging (no root needed) for prompt-free installs and background auto-updates.</string>
     <string name="shizuku_authorize">Authorize Mikage</string>
     <string name="shizuku_get">Get Shizuku</string>

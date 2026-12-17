@@ -89,14 +89,14 @@ class SpacesViewModel(app: Application) : AndroidViewModel(app) {
 
     /** Reads the phone's space limit when Shizuku is there to ask. */
     fun loadLimit() {
-        if (!Spaces.shizukuReady()) return
+        if (!Spaces.shizukuReady(ctx)) return
         viewModelScope.launch { limit = runCatching { Spaces.limit(ctx) }.getOrNull() }
     }
 
     fun nextNumber(): Int = runCatching { Spaces.nextNumber(ctx) }.getOrDefault(1)
 
     fun refresh() {
-        if (Spaces.shizukuReady()) {
+        if (Spaces.shizukuReady(ctx)) {
             viewModelScope.launch {
                 if (runCatching { Spaces.adopt(ctx) }.getOrDefault(0) > 0) spaces = Spaces.all(ctx)
             }
@@ -126,7 +126,7 @@ class SpacesViewModel(app: Application) : AndroidViewModel(app) {
 
     /** Changes need Shizuku. Asks for its permission if it's running, then carries on with [retry]; otherwise says why it's needed. */
     private fun shizuku(retry: () -> Unit): Boolean {
-        if (Spaces.shizukuReady()) return true
+        if (Spaces.shizukuReady(ctx)) return true
         if (ShizukuInstaller.isRunning()) {
             afterPermission = retry
             ShizukuInstaller.requestPermission()
